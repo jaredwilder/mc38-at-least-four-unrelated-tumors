@@ -1,13 +1,14 @@
 """Conjecture 290: the manuscript figures, drawn only from the frozen tables.
 
-Figure 1   Share of covered published-mutation sites carrying the mutant allele, one study per count, for
+Figure 1   How many MC38-labelled studies carry each tumor (final assignment, frozen/final_assignments.tsv).
+Figure 2   Share of covered published-mutation sites carrying the mutant allele, one study per count, for
            MC38-labelled and B16-F10-labelled studies (studies 1 to 160 per line, the controlled set). The dashed
            line is the registered 10% line: a study to its left lacks its line's published mutations.
-Figure 2   A: MC38-labelled studies per deposit year assigned to the published MC38 and to the KRAS G12C tumor
+Figure 4   A: MC38-labelled studies per deposit year assigned to the published MC38 and to the KRAS G12C tumor
            (the 240 studies with an eligible run). B: the KRAS G12C tumor's share of those two, per year.
 Figure 3   One column per assigned study, one row per defining change, colored by the share of reads carrying it.
            Grey = fewer than 8 reads. Columns grouped by final assignment (frozen/final_assignments.tsv).
-Figure S1  Figure 1 for every readable study: MC38 studies 1 to 240, B16-F10 studies 1 to 160.
+Figure S1  Figure 2 for every readable study: MC38 studies 1 to 240, B16-F10 studies 1 to 160.
 Usage (from the vault root): make_figures.py <frozen/case-counts dir> <out dir>
 """
 import csv
@@ -68,6 +69,43 @@ def histogram(d: Path, files, path: Path, titles) -> None:
     plt.close(fig)
 
 
+def summary(d: Path, out: Path) -> None:
+    """Figure 1: how many MC38-labelled studies carry each tumor (final assignment)."""
+    rows = list(csv.DictReader(open(d.parent / "final_assignments.tsv", encoding="utf-8"), delimiter="\t"))
+    order = (("published MC38", "The published MC38", "Trp53 G242V, Ptpn11 G503V"),
+             ("KRAS G12C tumor", "KRAS G12C tumor", "Kras G12C, Trp53 R245L"),
+             ("KRAS G13R tumor", "KRAS G13R tumor", "Kras G13R"),
+             ("CT26 (BALB/c colon tumor)", "CT26", "a BALB/c colon tumor"),
+             ("APC Q186* tumor", "APC Q186* tumor", "Apc Q186*, Trp53 G263V"),
+             ("Lewis lung carcinoma", "Lewis lung carcinoma", "a lung tumor"),
+             ("B16-F10 melanoma", "B16-F10", "a melanoma"),
+             ("a separate tumor with Trp53 R270C", "Tumor with Trp53 R270C", "not identified"))
+    n = {k: sum(r["final_assignment"] == k for r in rows) for k, _, _ in order}
+    total = sum(n.values())
+    fig, ax = plt.subplots(figsize=(9.2, 4.3))
+    ys = list(range(len(order)))[::-1]
+    for y, (k, name, note) in zip(ys, order):
+        ax.barh(y, n[k], height=0.62, color=BLUE if k == "published MC38" else ORANGE, linewidth=0)
+        ax.text(n[k] + 2.5, y, "%d" % n[k], va="center", ha="left", fontsize=10.5, color=TEXT)
+        ax.text(-3, y + 0.12, name, va="center", ha="right", fontsize=10, color=TEXT)
+        ax.text(-3, y - 0.24, note, va="center", ha="right", fontsize=8, color=TEXT2)
+    ax.set_yticks([])
+    ax.set_ylim(-0.7, len(order) - 0.3)
+    ax.set_xlim(0, max(n.values()) * 1.1)
+    ax.set_xlabel("Public studies labelled MC38")
+    ax.grid(axis="x", color=GRID, linewidth=0.8)
+    ax.set_axisbelow(True)
+    for s in ("top", "right", "left"):
+        ax.spines[s].set_visible(False)
+    ax.set_title("What %d public studies labelled MC38 contain" % total, loc="left", fontsize=11.5, color=TEXT, x=-0.33)
+    ax.text(0.98, 0.52, "Blue: the tumor published as MC38 in 2014\nOrange: a different tumor under the same name (%d studies)" % (total - n["published MC38"]),
+            transform=ax.transAxes, ha="right", va="center", fontsize=9, color=TEXT2, linespacing=1.6)
+    fig.subplots_adjust(left=0.27, right=0.97, top=0.9, bottom=0.14)
+    fig.savefig(out / "figure1_what_mc38_studies_contain.png", dpi=200)
+    plt.close(fig)
+    print("figure 1 bars:", ", ".join("%s %d" % (name, n[k]) for k, name, _ in order), "| total", total, "| not assigned", len(rows) - total)
+
+
 def figure2(d: Path, out: Path) -> None:
     years = list(range(2015, 2027))
     n = {"published MC38": dict.fromkeys(years, 0), "KRAS G12C tumor": dict.fromkeys(years, 0)}
@@ -103,7 +141,7 @@ def figure2(d: Path, out: Path) -> None:
     bx.set_title("B   Share that is the KRAS G12C tumor", loc="left", fontsize=10.5, color=TEXT)
     clean(bx)
     fig.tight_layout(w_pad=2.0)
-    fig.savefig(out / "figure2_tumor_by_deposit_year.png", dpi=200)
+    fig.savefig(out / "figure4_tumor_by_deposit_year.png", dpi=200)
     plt.close(fig)
 
 
@@ -165,10 +203,11 @@ def figure3(d: Path, out: Path) -> None:
 if __name__ == "__main__":
     d, out = Path(sys.argv[1]), Path(sys.argv[2])
     out.mkdir(parents=True, exist_ok=True)
-    histogram(d, ("studies_first80_fulldepth.csv", "studies_81_160.csv"), out / "figure1_mutant_fraction_per_study.png",
+    histogram(d, ("studies_first80_fulldepth.csv", "studies_81_160.csv"), out / "figure2_mutant_fraction_per_study.png",
               ("Studies labelled MC38", "Studies labelled B16-F10 (control)"))
     histogram(d, ("studies_first80_fulldepth.csv", "studies_81_160.csv", "studies_161_240.csv"), out / "figureS1_all_readable_studies.png",
               ("All readable MC38 studies", "All readable B16-F10 studies"))
+    summary(d, out)
     figure2(d, out)
     figure3(d, out)
     print("figures written to", out)

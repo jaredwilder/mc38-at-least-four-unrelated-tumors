@@ -29,7 +29,8 @@ src = re.sub(r"\nDraft \d+, [^\n]*\n[^\n]*repository\.\n", "\n", src, count=1)
 if re.search(r"^Draft \d+", src, re.M):
     sys.exit("the working-copy line is still in the text")
 (out / "MANUSCRIPT.md").write_text(src, encoding="utf-8", newline="\n")
-figs = {"figures/figure1_mutant_fraction_per_study.png": "figure1.png", "figures/figure2_tumor_by_deposit_year.png": "figure2.png",
+figs = {"figures/figure1_what_mc38_studies_contain.png": "figure1.png", "figures/figure2_mutant_fraction_per_study.png": "figure2.png",
+        "figures/figure4_tumor_by_deposit_year.png": "figure4.png",
         "figures/figure3_defining_changes_per_study.png": "figure3.png"}
 for rel, name in figs.items():
     shutil.copyfile(Path("docs") / rel, out / name)
@@ -44,7 +45,7 @@ body = markdown.markdown(html_src, extensions=["tables"])
 css = ("body{font-family:Georgia,'Times New Roman',serif;font-size:11pt;line-height:1.45;max-width:7in;margin:0.6in auto;color:#111}"
        "h1{font-size:18pt;line-height:1.25}h2{font-size:14pt;margin-top:1.4em}h3{font-size:12pt;margin-top:1.2em}"
        "table{border-collapse:collapse;font-size:9.5pt;margin:0.8em 0}th,td{border:1px solid #999;padding:3px 7px;text-align:left;vertical-align:top}"
-       "img{max-width:100%}code{font-family:Consolas,monospace;font-size:9pt}@page{size:Letter;margin:0.8in}")
+       "img{max-width:100%}h2,h3{break-after:avoid}p:has(+table){break-after:avoid}p:has(img){break-after:avoid;break-inside:avoid}tr{break-inside:avoid}code{font-family:Consolas,monospace;font-size:9pt}@page{size:Letter;margin:0.8in}")
 (out / "MANUSCRIPT.html").write_text("<!doctype html><html><head><meta charset='utf-8'><title>MC38 manuscript</title><style>%s</style></head><body>%s</body></html>" % (css, body), encoding="utf-8", newline="\n")
 
 # ---- DOCX -------------------------------------------------------------------------------------------------------

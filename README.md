@@ -9,7 +9,12 @@ the verdicts were signed (Ed25519) by the OracleHope server. None was produced b
 
 The manuscript draft is in [docs/MANUSCRIPT-DRAFT.md](docs/MANUSCRIPT-DRAFT.md).
 
-![Share of published-mutation sites carrying the mutant allele, per study](docs/figures/figure1_mutant_fraction_per_study.png)
+![What 266 public studies labelled MC38 contain](docs/figures/figure1_what_mc38_studies_contain.png)
+
+*Each bar counts public studies labelled MC38 whose reads carry that tumor. Blue is the MC38 published in 2014. Orange is a different
+tumor under the same name: 105 of the 266 studies that could be assigned.*
+
+![Share of published-mutation sites carrying the mutant allele, per study](docs/figures/figure2_mutant_fraction_per_study.png)
 
 *Each count is one study. MC38-labelled studies split in two: 64 carry the published MC38 mutations at under 10% of
 covered sites. B16-F10 studies, the control, carry theirs.*
@@ -157,7 +162,7 @@ The 240 studies whose run names the line, by year of deposit:
 | 2025 | 25 | 8 | 1 | 0 | 3 |
 | 2026 | 23 | 25 | 3 | 1 | 9 |
 
-![MC38-labelled studies per deposit year, by tumor](docs/figures/figure2_tumor_by_deposit_year.png)
+![MC38-labelled studies per deposit year, by tumor](docs/figures/figure4_tumor_by_deposit_year.png)
 
 Every callable study deposited before 2020 is the published MC38. The KRAS G12C tumor first appears in a deposit
 dated February 2020. In 2024 and in 2026 it is in more new studies than the published MC38.

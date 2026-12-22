@@ -2,7 +2,7 @@
 
 **Jared Wilder**, independent researcher
 
-Draft 15, 22 December 2026. Working copy for a preprint. Every number is taken from a frozen table or a signed
+Draft 16, 22 December 2026. Working copy for a preprint. Every number is taken from a frozen table or a signed
 receipt in this repository.
 
 ## Abstract
@@ -31,7 +31,11 @@ its marker mutations or its assignment of studies to groups, so the claim cannot
 
 We set out to test the conjecture independently: with published mutation lists instead of the conjecture's markers,
 with a control line of single origin, with every analysis rule fixed before any read was counted, and with each
-result evaluated and signed by a server that holds the registered claim.
+result evaluated and signed by a server that holds the registered claim. Figure 1 shows what the studies turned out to contain.
+
+![Figure 1](figures/figure1_what_mc38_studies_contain.png)
+
+**Figure 1. What the public studies labelled MC38 contain.** Each bar counts the studies whose reads carry that tumor's defining mutations, which are named under each tumor (final assignment of every study in Supplementary Table 1). Blue is the tumor published as MC38 in 2014; orange is every other tumor found under the name. Of the 380 studies read, 266 have an assignment and are shown; the other 114 had too few reads at the deciding positions or were samples of non-tumor tissue.
 
 ## Results
 
@@ -51,9 +55,13 @@ In the first 80 studies per line, 35 of 75 assessable MC38 studies lacked the pu
 of 75 B16-F10 studies (difference 0.400, 95% interval 0.267 to 0.520, bootstrap over studies). The registered minimum difference was 0.20. The claim, its rule and its minimum were registered at 21:56 UTC on 21 December 2026, before the mutation panels were built (22:05), before the study lists were written (22:08) and before the first run was counted (22:10). Its first signed result, on the first pass of these studies, was 34 of 69 against 4 of 69 (difference 0.435, signed at 23:10). A depth audit then found 61 runs that had been read short. They were re-read in full and the same rule gave the 35 of 75 against 5 of 75 reported here. We report the full-depth reading throughout because it is the complete one and the smaller of the two. In the next 80 studies per line, 29 of 76 MC38 studies lacked the published mutations,
 against 1 of 77 B16-F10 studies (difference 0.369, 0.263 to 0.474). In the remaining 80 eligible MC38 studies, 36 of 74 lacked them. Newcombe score intervals, which use no resampling, give 0.265 to 0.518 for the first batch and 0.253 to 0.482 for the second. Over every assessable study, 100 of 225 MC38 studies lack their line's published mutations against 6 of 152 B16-F10 studies: a difference of 0.405 (0.328 to 0.474) and a ratio of 11.3 (`frozen/review_checks.txt`).
 
-The MC38 studies form separated groups (Figure 1). In the first two batches, 64 studies carry the mutant allele at fewer than
+The MC38 studies form separated groups (Figure 2). In the first two batches, 64 studies carry the mutant allele at fewer than
 10% of covered sites, 84 at 50% or more, and 3 in between. The 54 lacking studies with 50 or more covered sites
 show the mutant allele at 37 of 5,390 covered sites (0.7%), the rate seen in normal C57BL/6 skin (1 of 101 and 1 of 103 sites in two runs).
+
+![Figure 2](figures/figure2_mutant_fraction_per_study.png)
+
+**Figure 2. Published-mutation sites carrying the mutant allele, per study.** A, studies labelled MC38; B, studies labelled B16-F10. These are studies 1 to 160 per line, the two batches in which both lines were read, so 151 of the 225 assessable MC38 studies appear here; Supplementary Figure 1 (`docs/figures/figureS1_all_readable_studies.png`) shows all 225. Each count is one study; the horizontal axis is the share of covered panel sites at which the mutant allele was called, in bins of ten percentage points. A study to the left of the dashed line lacks its line's published mutations under the registered rule.
 
 Three further checks address the method itself. First, the MC38 panel has 155 sites and the B16-F10 panel 49, so the MC38 panel was cut to 49 randomly chosen sites 1,000 times and every study called again: the share of MC38 studies lacking the published mutations was 0.478 at the median and never below 0.448, against 0.444 with all sites and 0.039 for B16-F10 (`frozen/panel_downsample_49.txt`). The larger panel does not create the difference. Second, exact 31-nucleotide matching was checked against ordinary read alignment. The retained driver-gene reads of 20 runs, ten of each main tumor, were aligned with bwa mem and the bases at Kras G12C, Kras G13R, Trp53 G242V, Trp53 R245L and Ptpn11 G503V were counted from the pile-up. The two methods make the same call at all 72 positions covered by both (`frozen/align_check.tsv`). Third, one run stands for each study, so a second run was read from 30 studies. In 26 of the 30 the second run receives a call, and in all 26 it is the tumor of the first run: 13 of 13 for the KRAS G12C tumor and 13 of 13 for the published MC38. Of the four without a call, three are samples of other lines by their own archive records (human HCT116 cells, a B16-F10 tumor and an SA1N tumor in A/J mice) and show no published MC38 mutation at 0 of 4, 0 of 47 and 0 of 6 covered sites, as they should. The fourth is an MC38 tumor with the published mutations at 0 of 24 sites and Kras G12C on both of its two window reads, too few to call (`frozen/second_run_summary.txt`, `frozen/second_run_no_call_notes.txt`).
 
@@ -159,13 +167,11 @@ no call. Across all 380 MC38 studies read, 259 have a tumor call: 161 published 
 
 ### The KRAS G12C tumor entered the public record in 2020 and has overtaken the published MC38
 
-![Figure 1](figures/figure1_mutant_fraction_per_study.png)
+Figure 4 and Table 2 give the tumor assignment by year of deposit.
 
-**Figure 1. Published-mutation sites carrying the mutant allele, per study.** A, studies labelled MC38; B, studies labelled B16-F10. These are studies 1 to 160 per line, the two batches in which both lines were read, so 151 of the 225 assessable MC38 studies appear here; Supplementary Figure 1 (`docs/figures/figureS1_all_readable_studies.png`) shows all 225. Each count is one study; the horizontal axis is the share of covered panel sites at which the mutant allele was called, in bins of ten percentage points. A study to the left of the dashed line lacks its line's published mutations under the registered rule.
+![Figure 4](figures/figure4_tumor_by_deposit_year.png)
 
-![Figure 2](figures/figure2_tumor_by_deposit_year.png)
-
-**Figure 2. MC38-labelled studies per year of deposit assigned to the published MC38 and to the KRAS G12C tumor.** A, studies per year. B, the KRAS G12C tumor as a share of the two, per year, with the counts above each bar. The 240 studies with an eligible run; 2026 runs to 21 December. A deposit follows its experiment by months to years, so the year of first deposit is the latest date by which the tumor was in use.
+**Figure 4. MC38-labelled studies per year of deposit assigned to the published MC38 and to the KRAS G12C tumor.** A, studies per year. B, the KRAS G12C tumor as a share of the two, per year, with the counts above each bar. The 240 studies with an eligible run; 2026 runs to 21 December. A deposit follows its experiment by months to years, so the year of first deposit is the latest date by which the tumor was in use.
 
 **Table 2. Tumor assignment by year of deposit.**
 

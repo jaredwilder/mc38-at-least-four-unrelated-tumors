@@ -9,7 +9,7 @@
  },
  {
   "path": "README.md",
-  "sha256": "f2fa58f82754541fc5ddbc4535f008645d86d78f912cddabd63cde53ac99a997"
+  "sha256": "f6a97aa729f297a2c4e561f1c73c16916ee924f261773eb2882a223610726add"
  },
  {
   "path": "code/align_check.py",
@@ -109,7 +109,7 @@
  },
  {
   "path": "code/make_figures.py",
-  "sha256": "9f11af269ff5306c891fd2f1a88ae09ce6712aea6840f3cc11f45a2f4b1bd571"
+  "sha256": "64ac72d3faace428751a0fce9b250c7515c772e9e5d44a943e1f90c8ef8eff0f"
  },
  {
   "path": "code/make_patterns.py",
@@ -117,7 +117,7 @@
  },
  {
   "path": "code/make_preprint.py",
-  "sha256": "a09280e840ce29339463514b10e548e90244c4a909adaba4414cfdf7ae8faa80"
+  "sha256": "096c55581559f9d1b93d402822f485db7bc5bdd9789c398161ee08a31b4459b7"
  },
  {
   "path": "code/mc38_kras_g12c_adapter.py",
@@ -336,6 +336,10 @@
   "sha256": "4da9f98e7648a6cdfbfb14989508200d0f35d587c419e9e47724a841533a102e"
  },
  {
+  "path": "code/update_public_copy.py",
+  "sha256": "591d9218770f7a6caafe838fe2843ff8dde5308865085d7bd43ba77d29430fee"
+ },
+ {
   "path": "code/verify_refs.py",
   "sha256": "a4c267c840314392c94483205fd3c2ae6ff167b1930408832a95a4bf293df416"
  },
@@ -345,10 +349,18 @@
  },
  {
   "path": "docs/MANUSCRIPT-DRAFT.md",
-  "sha256": "e993be1f97c5c296ea4b152f2a3717a8a1f2ad160cef144b9e84420ac0b1ba87"
+  "sha256": "523b9f83b2dfdcf2dd99410c92fa07d84f3b6f7d7714c782fad7a6fef17f72f8"
  },
  {
   "path": "docs/figures/figure1_mutant_fraction_per_study.png",
+  "sha256": "4e7af7796290309b960d8af6c965e7872bc7b2a5d40fc971fac247395b5e095c"
+ },
+ {
+  "path": "docs/figures/figure1_what_mc38_studies_contain.png",
+  "sha256": "a14c3c4a093f48e87f378c8a0a8ecda4a4eea1cb68eaea81fbb60f524401ddb7"
+ },
+ {
+  "path": "docs/figures/figure2_mutant_fraction_per_study.png",
   "sha256": "4e7af7796290309b960d8af6c965e7872bc7b2a5d40fc971fac247395b5e095c"
  },
  {
@@ -358,6 +370,10 @@
  {
   "path": "docs/figures/figure3_defining_changes_per_study.png",
   "sha256": "a3ae57aa53075b5c9271fa5c0ef2997e19952741246ac0ecb1b9c8b0b4e374c4"
+ },
+ {
+  "path": "docs/figures/figure4_tumor_by_deposit_year.png",
+  "sha256": "09c79c69f4161a20cd3f735339febe9c01cc29f563cbb4c8efe5d2bbbeb67e28"
  },
  {
   "path": "docs/figures/figureS1_all_readable_studies.png",
