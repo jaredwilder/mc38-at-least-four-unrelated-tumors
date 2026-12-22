@@ -1,0 +1,180 @@
+Replay certificate: every number below was recomputed from the frozen tables by code/replay_numbers.py
+176 checks, 176 MATCH, 0 DIFF
+
+MATCH | files matching their recorded sha256 | stated 96 | recomputed 96 | frozen/SHA256SUMS.txt
+MATCH | loop_dd1482f4c78f4478 counts | stated 34/69 vs 4/69 | recomputed 34/69 vs 4/69 | frozen/case-counts/studies_first80_first_pass_mixed_depth.csv + frozen/signed/loop_dd1482f4c78f4478.json
+MATCH | loop_dd1482f4c78f4478 rebuilt case table sha256 equals the signed one | stated f4f5f2e2921bc31f | recomputed f4f5f2e2921bc31f | frozen/case-counts/studies_first80_first_pass_mixed_depth.csv + frozen/signed/loop_dd1482f4c78f4478.json
+MATCH | loop_dd1482f4c78f4478 source table sha256 equals the signed cohort | stated 182ee4fa9be92b95 | recomputed 182ee4fa9be92b95 | frozen/case-counts/studies_first80_first_pass_mixed_depth.csv + frozen/signed/loop_dd1482f4c78f4478.json
+MATCH | loop_dd1482f4c78f4478 difference | stated 0.435 | recomputed 0.435 | frozen/case-counts/studies_first80_first_pass_mixed_depth.csv + frozen/signed/loop_dd1482f4c78f4478.json
+MATCH | loop_dd1482f4c78f4478 served verdict | stated SUPPORTED | recomputed SUPPORTED | frozen/case-counts/studies_first80_first_pass_mixed_depth.csv + frozen/signed/loop_dd1482f4c78f4478.json
+MATCH | loop_dd1482f4c78f4478 signed arm sizes | stated [69, 69] | recomputed [69, 69] | frozen/case-counts/studies_first80_first_pass_mixed_depth.csv + frozen/signed/loop_dd1482f4c78f4478.json
+MATCH | loop_659fdd3831a59741 counts | stated 35/75 vs 5/75 | recomputed 35/75 vs 5/75 | frozen/case-counts/studies_first80_fulldepth.csv + frozen/signed/loop_659fdd3831a59741.json
+MATCH | loop_659fdd3831a59741 rebuilt case table sha256 equals the signed one | stated 9af89526d5c98d1e | recomputed 9af89526d5c98d1e | frozen/case-counts/studies_first80_fulldepth.csv + frozen/signed/loop_659fdd3831a59741.json
+MATCH | loop_659fdd3831a59741 source table sha256 equals the signed cohort | stated ac95a4e130208768 | recomputed ac95a4e130208768 | frozen/case-counts/studies_first80_fulldepth.csv + frozen/signed/loop_659fdd3831a59741.json
+MATCH | loop_659fdd3831a59741 difference | stated 0.400 | recomputed 0.400 | frozen/case-counts/studies_first80_fulldepth.csv + frozen/signed/loop_659fdd3831a59741.json
+MATCH | loop_659fdd3831a59741 served verdict | stated SUPPORTED | recomputed SUPPORTED | frozen/case-counts/studies_first80_fulldepth.csv + frozen/signed/loop_659fdd3831a59741.json
+MATCH | loop_659fdd3831a59741 signed arm sizes | stated [75, 75] | recomputed [75, 75] | frozen/case-counts/studies_first80_fulldepth.csv + frozen/signed/loop_659fdd3831a59741.json
+MATCH | loop_789bdc3f12ff62cc counts | stated 29/76 vs 1/77 | recomputed 29/76 vs 1/77 | frozen/case-counts/studies_81_160.csv + frozen/signed/loop_789bdc3f12ff62cc.json
+MATCH | loop_789bdc3f12ff62cc rebuilt case table sha256 equals the signed one | stated 63f671d842450e29 | recomputed 63f671d842450e29 | frozen/case-counts/studies_81_160.csv + frozen/signed/loop_789bdc3f12ff62cc.json
+MATCH | loop_789bdc3f12ff62cc source table sha256 equals the signed cohort | stated f89e4b2f75bfaf1e | recomputed f89e4b2f75bfaf1e | frozen/case-counts/studies_81_160.csv + frozen/signed/loop_789bdc3f12ff62cc.json
+MATCH | loop_789bdc3f12ff62cc difference | stated 0.369 | recomputed 0.369 | frozen/case-counts/studies_81_160.csv + frozen/signed/loop_789bdc3f12ff62cc.json
+MATCH | loop_789bdc3f12ff62cc served verdict | stated SUPPORTED | recomputed SUPPORTED | frozen/case-counts/studies_81_160.csv + frozen/signed/loop_789bdc3f12ff62cc.json
+MATCH | loop_789bdc3f12ff62cc signed arm sizes | stated [76, 77] | recomputed [76, 77] | frozen/case-counts/studies_81_160.csv + frozen/signed/loop_789bdc3f12ff62cc.json
+MATCH | loop_0f5e1b5ac53f12f1 counts | stated 19/22 vs 0/28 | recomputed 19/22 vs 0/28 | frozen/case-counts/kras_81_160.csv + frozen/signed/loop_0f5e1b5ac53f12f1.json
+MATCH | loop_0f5e1b5ac53f12f1 rebuilt case table sha256 equals the signed one | stated 64e6e73862a8eeb5 | recomputed 64e6e73862a8eeb5 | frozen/case-counts/kras_81_160.csv + frozen/signed/loop_0f5e1b5ac53f12f1.json
+MATCH | loop_0f5e1b5ac53f12f1 source table sha256 equals the signed cohort | stated be1c1b6f36e445f3 | recomputed be1c1b6f36e445f3 | frozen/case-counts/kras_81_160.csv + frozen/signed/loop_0f5e1b5ac53f12f1.json
+MATCH | loop_0f5e1b5ac53f12f1 difference | stated 0.864 | recomputed 0.864 | frozen/case-counts/kras_81_160.csv + frozen/signed/loop_0f5e1b5ac53f12f1.json
+MATCH | loop_0f5e1b5ac53f12f1 served verdict | stated SUPPORTED | recomputed SUPPORTED | frozen/case-counts/kras_81_160.csv + frozen/signed/loop_0f5e1b5ac53f12f1.json
+MATCH | loop_0f5e1b5ac53f12f1 signed arm sizes | stated [22, 28] | recomputed [22, 28] | frozen/case-counts/kras_81_160.csv + frozen/signed/loop_0f5e1b5ac53f12f1.json
+MATCH | loop_4954fb9d7cbe318b counts | stated 20/31 vs 0/24 | recomputed 20/31 vs 0/24 | frozen/case-counts/kras_161_240.csv + frozen/signed/loop_4954fb9d7cbe318b.json
+MATCH | loop_4954fb9d7cbe318b rebuilt case table sha256 equals the signed one | stated ffb5acaf4a1f5395 | recomputed ffb5acaf4a1f5395 | frozen/case-counts/kras_161_240.csv + frozen/signed/loop_4954fb9d7cbe318b.json
+MATCH | loop_4954fb9d7cbe318b source table sha256 equals the signed cohort | stated 26f8a595d6a0d174 | recomputed 26f8a595d6a0d174 | frozen/case-counts/kras_161_240.csv + frozen/signed/loop_4954fb9d7cbe318b.json
+MATCH | loop_4954fb9d7cbe318b difference | stated 0.645 | recomputed 0.645 | frozen/case-counts/kras_161_240.csv + frozen/signed/loop_4954fb9d7cbe318b.json
+MATCH | loop_4954fb9d7cbe318b served verdict | stated SUPPORTED | recomputed SUPPORTED | frozen/case-counts/kras_161_240.csv + frozen/signed/loop_4954fb9d7cbe318b.json
+MATCH | loop_4954fb9d7cbe318b signed arm sizes | stated [31, 24] | recomputed [31, 24] | frozen/case-counts/kras_161_240.csv + frozen/signed/loop_4954fb9d7cbe318b.json
+MATCH | DNA claim state | stated REFUSED | recomputed REFUSED | frozen/signed/loop_0640c54d97f062dc-dna-refused.json
+MATCH | MC38 studies 161 to 240 lacking | stated 36/74 | recomputed 36/74 | frozen/case-counts/studies_161_240.csv
+MATCH | MC38 lacking, all three sets | stated 100/225 | recomputed 100/225 | frozen/case-counts/studies_*.csv
+MATCH | B16-F10 lacking, both sets | stated 6/152 | recomputed 6/152 | frozen/case-counts/studies_*.csv
+MATCH | B16-F10 carrying | stated 146/152 | recomputed 146/152 | frozen/case-counts/studies_*.csv
+MATCH | first two sets: below 10% / between / 50% or more | stated 64/3/84 | recomputed 64/3/84 | frozen/case-counts/studies_*.csv
+MATCH | 240 studies: published MC38 | stated 125 | recomputed 125 | frozen/case-counts/tumor_calls_240.csv
+MATCH | 240 studies: KRAS G12C tumor | stated 68 | recomputed 68 | frozen/case-counts/tumor_calls_240.csv
+MATCH | 240 studies: KRAS G13R tumor | stated 7 | recomputed 7 | frozen/case-counts/tumor_calls_240.csv
+MATCH | 240 studies: APC Q186* tumor | stated 2 | recomputed 2 | frozen/case-counts/tumor_calls_240.csv
+MATCH | 240 studies: lacks, Kras normal | stated 16 | recomputed 16 | frozen/case-counts/tumor_calls_240.csv
+MATCH | 240 studies: lacks, Kras not covered | stated 7 | recomputed 7 | frozen/case-counts/tumor_calls_240.csv
+MATCH | 240 studies: not readable | stated 15 | recomputed 15 | frozen/case-counts/tumor_calls_240.csv
+MATCH | 240 studies: lacking with a Kras codon 12 or 13 change | stated 75 | recomputed 75 | frozen/case-counts/tumor_calls_240.csv
+MATCH | further 140 studies: published MC38 | stated 36 | recomputed 36 | frozen/case-counts/tumor_calls_rest.csv
+MATCH | further 140 studies: KRAS G12C tumor | stated 20 | recomputed 20 | frozen/case-counts/tumor_calls_rest.csv
+MATCH | further 140 studies: KRAS G13R tumor | stated 1 | recomputed 1 | frozen/case-counts/tumor_calls_rest.csv
+MATCH | further 140 studies: no call | stated 83 | recomputed 83 | frozen/case-counts/tumor_calls_rest.csv
+MATCH | all MC38 studies read | stated 380 | recomputed 380 | frozen/case-counts/tumor_calls_*.csv
+MATCH | studies with a tumor call | stated 259 | recomputed 259 | frozen/case-counts/tumor_calls_*.csv
+MATCH | published MC38 / KRAS G12C / KRAS G13R / APC Q186* | stated 161/88/8/2 | recomputed 161/88/8/2 | frozen/case-counts/tumor_calls_*.csv
+MATCH | Trp53 G242V carried / covered per tumor | stated 103/105 0/67 0/7 0/2 | recomputed 103/105 0/67 0/7 0/2 | frozen/case-counts/tumor_calls_240.csv
+MATCH | Ptpn11 G503V carried / covered per tumor | stated 90/90 0/66 0/7 0/2 | recomputed 90/90 0/66 0/7 0/2 | frozen/case-counts/tumor_calls_240.csv
+MATCH | Kras G12C carried / covered per tumor | stated 0/79 68/68 0/5 0/2 | recomputed 0/79 68/68 0/5 0/2 | frozen/case-counts/tumor_calls_240.csv
+MATCH | Trp53 R245L carried / covered per tumor | stated 0/42 64/68 0/7 0/2 | recomputed 0/42 64/68 0/7 0/2 | frozen/case-counts/tumor_calls_240.csv
+MATCH | Kras G13R carried / covered per tumor | stated 0/81 0/46 7/7 0/2 | recomputed 0/81 0/46 7/7 0/2 | frozen/case-counts/tumor_calls_240.csv
+MATCH | Trp53 V170L carried / covered per tumor | stated 0/95 0/68 7/7 0/2 | recomputed 0/95 0/68 7/7 0/2 | frozen/case-counts/tumor_calls_240.csv
+MATCH | Trp53 R178P carried / covered per tumor | stated 0/98 0/68 7/7 0/2 | recomputed 0/98 0/68 7/7 0/2 | frozen/case-counts/tumor_calls_240.csv
+MATCH | Trp53 G263V carried / covered per tumor | stated 0/100 0/68 0/7 2/2 | recomputed 0/100 0/68 0/7 2/2 | frozen/case-counts/tumor_calls_240.csv
+MATCH | studies carrying the drivers of two tumors | stated 0 | recomputed 0 | frozen/case-counts/tumor_calls_*.csv
+MATCH | deposit year 2015 to 2019 | stated 16 0 0 0 0 | recomputed 16 0 0 0 0 | frozen/case-counts/tumor_calls_240.csv
+MATCH | deposit year 2020 | stated 9 2 0 0 1 | recomputed 9 2 0 0 1 | frozen/case-counts/tumor_calls_240.csv
+MATCH | deposit year 2021 | stated 12 3 1 1 2 | recomputed 12 3 1 1 2 | frozen/case-counts/tumor_calls_240.csv
+MATCH | deposit year 2022 | stated 10 6 2 0 2 | recomputed 10 6 2 0 2 | frozen/case-counts/tumor_calls_240.csv
+MATCH | deposit year 2023 | stated 16 6 0 0 2 | recomputed 16 6 0 0 2 | frozen/case-counts/tumor_calls_240.csv
+MATCH | deposit year 2024 | stated 14 18 0 0 4 | recomputed 14 18 0 0 4 | frozen/case-counts/tumor_calls_240.csv
+MATCH | deposit year 2025 | stated 25 8 1 0 3 | recomputed 25 8 1 0 3 | frozen/case-counts/tumor_calls_240.csv
+MATCH | deposit year 2026 | stated 23 25 3 1 9 | recomputed 23 25 3 1 9 | frozen/case-counts/tumor_calls_240.csv
+MATCH | called studies deposited before 2020 that are not the published MC38 | stated 0 | recomputed 0 | frozen/case-counts/tumor_calls_*.csv
+MATCH | first deposit of the KRAS G12C tumor | stated 2020-02 | recomputed 2020-02 | frozen/case-counts/tumor_calls_*.csv
+MATCH | DNA studies: published MC38 of readable | stated 16/17 | recomputed 16/17 | frozen/case-counts/tumor_calls_dna.csv
+MATCH | DNA, published MC38: Ptpn11 G503V | stated 12/12 | recomputed 12/12 | frozen/case-counts/tumor_calls_dna.csv
+MATCH | DNA, published MC38: Trp53 G242V | stated 10/11 | recomputed 10/11 | frozen/case-counts/tumor_calls_dna.csv
+MATCH | DNA, published MC38: Kras G12C | stated 0/11 | recomputed 0/11 | frozen/case-counts/tumor_calls_dna.csv
+MATCH | ATAC DNA reads, six runs pooled: Trp53 R245L | stated 25 of 54 | recomputed 25 of 54 | frozen/atac_dna_summary.txt
+MATCH | ATAC DNA reads, six runs pooled: Trp53 G242V | stated 0 of 30 | recomputed 0 of 30 | frozen/atac_dna_summary.txt
+MATCH | ATAC DNA reads, six runs pooled: Ptpn11 G503V | stated 0 of 20 | recomputed 0 of 20 | frozen/atac_dna_summary.txt
+MATCH | ATAC DNA reads, six runs pooled: Kras G12C | stated 2 of 4 | recomputed 2 of 4 | frozen/atac_dna_summary.txt
+MATCH | studies linked to a paper | stated 257/380 | recomputed 257/380 | frozen/study_tumor_calls_*_papers.tsv
+MATCH | published MC38: studies, linked studies, papers | stated 161 115 113 | recomputed 161 115 113 | frozen/study_tumor_calls_*_papers.tsv
+MATCH | KRAS G12C tumor: studies, linked studies, papers | stated 88 46 45 | recomputed 88 46 45 | frozen/study_tumor_calls_*_papers.tsv
+MATCH | KRAS G13R tumor: studies, linked studies, papers | stated 8 6 6 | recomputed 8 6 6 | frozen/study_tumor_calls_*_papers.tsv
+MATCH | APC Q186* tumor: studies, linked studies, papers | stated 2 1 1 | recomputed 2 1 1 | frozen/study_tumor_calls_*_papers.tsv
+MATCH | titles on either KRAS tumor naming KRAS | stated 0/51 | recomputed 0/51 | frozen/study_tumor_calls_*_papers.tsv
+MATCH | KRAS G12C tumor papers published 2024 to 2026 | stated 34/45 | recomputed 34/45 | frozen/study_tumor_calls_*_papers.tsv
+MATCH | KRAS G12C tumor papers in Nat Commun | stated 7 | recomputed 7 | frozen/study_tumor_calls_*_papers.tsv
+MATCH | KRAS G12C tumor papers in J Immunother Cancer | stated 5 | recomputed 5 | frozen/study_tumor_calls_*_papers.tsv
+MATCH | KRAS G12C tumor papers in Cell Rep Med | stated 4 | recomputed 4 | frozen/study_tumor_calls_*_papers.tsv
+MATCH | KRAS G12C tumor papers in Sci Adv | stated 3 | recomputed 3 | frozen/study_tumor_calls_*_papers.tsv
+MATCH | KRAS G12C tumor papers in J Exp Med | stated 2 | recomputed 2 | frozen/study_tumor_calls_*_papers.tsv
+MATCH | label shuffles reaching the observed difference (10,000 each) | stated 0 0 | recomputed 0 0 | frozen/robustness_*.json
+MATCH | largest shuffled difference | stated 0.32 0.26 | recomputed 0.32 0.26 | frozen/robustness_*.json
+MATCH | Fisher exact p | stated 1.2e-08 1.0e-09 | recomputed 1.2e-08 1.0e-09 | frozen/robustness_*.json
+MATCH | difference at cut-offs 5/10/20/30%, first set | stated 0.413 0.400 0.400 0.387 | recomputed 0.413 0.400 0.400 0.387 | frozen/robustness_first80.json
+MATCH | difference at cut-offs 5/10/20/30%, second set | stated 0.369 0.369 0.343 0.291 | recomputed 0.369 0.369 0.343 0.291 | frozen/robustness_81_160.json
+MATCH | deep lacking studies: studies, mutant sites, covered sites | stated 54 37 5390 | recomputed 54 37 5390 | frozen/robustness_*.json
+MATCH | median covered sites, lacking / carrying, both sets | stated 102/92 103/79 | recomputed 102/92 103/79 | frozen/robustness_*.json
+MATCH | Lewis markers in the KRAS G12C tumor: studies, Nras Q61H, Trp53 R334P | stated 88 1/88 1/88 | recomputed 88 1/88 1/88 | frozen/lewis_lung_check.txt
+MATCH | Lewis markers in the published MC38: Nras Q61H, Trp53 R334P | stated 0/135 0/134 | recomputed 0/135 0/134 | frozen/lewis_lung_check.txt
+MATCH | second Kras reading, KRAS G12C tumor: G12C / covered | stated 88/88 | recomputed 88/88 | frozen/kras_haplotypes_mc38.tsv
+MATCH | second Kras reading, KRAS G13R tumor: G13R / covered | stated 7/7 | recomputed 7/7 | frozen/kras_haplotypes_mc38.tsv
+MATCH | second Kras reading, published MC38: reference only / covered | stated 87/87 | recomputed 87/87 | frozen/kras_haplotypes_mc38.tsv
+MATCH | second Kras reading, no call: reference only / covered | stated 36/36 | recomputed 36/36 | frozen/kras_haplotypes_mc38.tsv
+MATCH | second Kras reading, B16-F10 control: reference only / covered | stated 62/62 | recomputed 62/62 | frozen/kras_haplotypes_b16f10.tsv
+MATCH | MC38-labelled studies carrying the CT26 Kras form | stated PRJNA1129022 PRJNA1176460 PRJNA1226636 PRJNA627790 PRJNA801871 | recomputed PRJNA1129022 PRJNA1176460 PRJNA1226636 PRJNA627790 PRJNA801871 | frozen/kras_haplotypes_mc38.tsv
+MATCH | CT26 form reads / Kras window reads in those five | stated 172/172 50/50 136/136 27/27 44/44 | recomputed 172/172 50/50 136/136 27/27 44/44 | frozen/kras_haplotypes_mc38.tsv
+MATCH | normal Kras reads in those five | stated 0 | recomputed 0 | frozen/kras_haplotypes_mc38.tsv
+MATCH | frozen call of those five | stated lacks, Kras not covered | recomputed lacks, Kras not covered | frozen/kras_haplotypes_mc38.tsv
+MATCH | public CT26 control runs: CT26 form / window reads | stated 45/50 28/33 64/64 | recomputed 45/50 28/33 64/64 | frozen/kras_haplotypes_controls.tsv
+MATCH | public 4T1 control run: reference / window reads | stated 18/18 | recomputed 18/18 | frozen/kras_haplotypes_controls.tsv
+MATCH | runs carrying all three BALB/c Apc differences at 90%+ of reads (5 controls, 5 CT26 studies, 1 further study) | stated 11/11 | recomputed 11/11 | frozen/control_sites.tsv + frozen/ct26_five_sites.tsv
+MATCH | KRAS G12C studies below the call line for Trp53 R245L: mutant reads | stated 0 of 107, 15 of 164, 28 of 333, 8 of 90 | recomputed 0 of 107, 15 of 164, 28 of 333, 8 of 90 | frozen/case-counts/tumor_calls_240.csv
+MATCH | KRAS G12C studies with 2+ reads of Trp53 R245L / covered | stated 86/88 | recomputed 86/88 | frozen/g12c_tumor_marks.tsv
+MATCH | KRAS G12C studies with 2+ reads of Nras A11A / covered | stated 83/85 | recomputed 83/85 | frozen/g12c_tumor_marks.tsv
+MATCH | KRAS G12C studies with 2+ reads of Kras G12C / covered | stated 88/88 | recomputed 88/88 | frozen/g12c_tumor_marks.tsv
+MATCH | KRAS G12C studies with no Trp53 R245L read | stated PRJNA1005920 PRJNA862743 | recomputed PRJNA1005920 PRJNA862743 | frozen/g12c_tumor_marks.tsv
+MATCH | PRJNA1005920 first run, Kras G12C reads | stated 10 of 47 | recomputed 10 of 47 | frozen/prjna1005920_four_runs.tsv
+MATCH | PRJNA1005920 other runs, Trp53 R245L reads | stated 78 of 162, 22 of 22, 10 of 174 | recomputed 78 of 162, 22 of 22, 10 of 174 | frozen/prjna1005920_four_runs.tsv
+MATCH | PRJNA1005920 run SRR25654838, Nras A11A and Pten E201V reads | stated 24 of 54, 17 of 52 | recomputed 24 of 54, 17 of 52 | frozen/prjna1005920_four_runs.tsv
+MATCH | PRJNA1005920, reads of Trp53 G242V or the Lewis lung markers in any run | stated 0 | recomputed 0 | frozen/prjna1005920_four_runs.tsv
+MATCH | Kras coding 96, studies with the tumor-line letter / covered: published MC38 (240 set) | stated 86/86 | recomputed 86/86 | frozen/tumor_share_*.tsv
+MATCH | Kras coding 96, studies with the tumor-line letter / covered: KRAS G12C tumor, both sets | stated 88/88 | recomputed 88/88 | frozen/tumor_share_*.tsv
+MATCH | Kras coding 96, studies with the tumor-line letter / covered: KRAS G13R tumor, both sets | stated 8/8 | recomputed 8/8 | frozen/tumor_share_*.tsv
+MATCH | Kras coding 96, studies with the tumor-line letter / covered: APC Q186* tumor | stated 2/2 | recomputed 2/2 | frozen/tumor_share_*.tsv
+MATCH | Kras coding 96, studies with the tumor-line letter / covered: CT26 control runs | stated 3/3 | recomputed 3/3 | frozen/tumor_share_*.tsv
+MATCH | Kras coding 96, studies with the tumor-line letter / covered: B16-F10 control | stated 75/76 | recomputed 75/76 | frozen/tumor_share_*.tsv
+MATCH | Kras coding 96, studies with the tumor-line letter / covered: normal C57BL/6 tissue | stated 0/2 | recomputed 0/2 | frozen/tumor_share_*.tsv
+MATCH | Kras coding 96, studies with the tumor-line letter / covered: lacking, Kras normal, none of the drivers | stated 9/16 | recomputed 9/16 | frozen/tumor_share_*.tsv
+MATCH | normal C57BL/6 tissue, reads with T | stated 26 52 | recomputed 26 52 | frozen/tumor_share_other.tsv
+MATCH | lacking studies with normal Kras, none of the drivers: accounted for | stated 16/16 | recomputed 16/16 | frozen/lacking_sixteen.tsv
+MATCH | of those: host Kras only | stated 7 | recomputed 7 | frozen/lacking_sixteen.tsv
+MATCH | of those: non-tumor tissue, sorted cells or mostly host library | stated 6 | recomputed 6 | frozen/lacking_sixteen.tsv
+MATCH | of those: B16-F10 / separate Trp53 R270C tumor / BALB/c background | stated 1/1/1 | recomputed 1/1/1 | frozen/lacking_sixteen.tsv
+MATCH | PRJNA1055481: B16-F10 panel and MC38 panel, mutant/covered | stated 40/45 1/105 | recomputed 40/45 1/105 | frozen/lacking_sixteen.tsv
+MATCH | PRJNA1226250 parental x2 and two derivatives: MC38 panel mutant/covered | stated 1/111 1/112 0/112 1/112 | recomputed 1/111 1/112 0/112 1/112 | frozen/prjna1226250_four_runs.tsv
+MATCH | PRJNA1226250: Trp53 R270C share of reads in all four runs between 0.6 and 0.72 | stated 4/4 | recomputed 4/4 | frozen/prjna1226250_four_runs.tsv
+MATCH | PRJNA1226250: Kras window reads that are reference | stated 133/133 | recomputed 133/133 | frozen/prjna1226250_four_runs.tsv
+MATCH | called studies with a country in the record | stated 247/259 | recomputed 247/259 | frozen/study_country.tsv
+MATCH | country China: published MC38, KRAS G12C, KRAS G13R, APC | stated 29 82 3 0 | recomputed 29 82 3 0 | frozen/study_country.tsv
+MATCH | country USA: published MC38, KRAS G12C, KRAS G13R, APC | stated 77 3 4 1 | recomputed 77 3 4 1 | frozen/study_country.tsv
+MATCH | country Canada: published MC38, KRAS G12C, KRAS G13R, APC | stated 6 2 0 0 | recomputed 6 2 0 0 | frozen/study_country.tsv
+MATCH | country Japan: published MC38, KRAS G12C, KRAS G13R, APC | stated 7 0 0 0 | recomputed 7 0 0 0 | frozen/study_country.tsv
+MATCH | country Korea: published MC38, KRAS G12C, KRAS G13R, APC | stated 5 0 0 0 | recomputed 5 0 0 0 | frozen/study_country.tsv
+MATCH | country not in the record: published MC38, KRAS G12C, KRAS G13R, APC | stated 11 1 0 0 | recomputed 11 1 0 0 | frozen/study_country.tsv
+MATCH | KRAS G12C studies with a country that are in China | stated 82/87 | recomputed 82/87 | frozen/study_country.tsv
+MATCH | outside China: KRAS G12C tumor, published MC38 | stated 5 121 | recomputed 5 121 | frozen/study_country.tsv
+MATCH | China, KRAS G12C of both tumors, 2021 to 2026 | stated 3/4 7/9 11/14 18/24 12/21 30/38 | recomputed 3/4 7/9 11/14 18/24 12/21 30/38 | frozen/study_country.tsv
+MATCH | every other country, KRAS G12C of both tumors, 2021 to 2026 | stated 1/18 0/18 0/12 0/10 1/18 2/21 | recomputed 1/18 0/18 0/12 0/10 1/18 2/21 | frozen/study_country.tsv
+MATCH | within-year shuffle of country, 10,000 draws: draws reaching 82, largest value | stated 0 63 | recomputed 0 63 | frozen/study_country_summary.txt
+MATCH | no country set from an accession prefix (every country has a recorded source) | stated 0 | recomputed 0 | frozen/study_country.tsv
+NOTE  | the tables that name each paper's stated source are held by the author and are not in this copy; their five checks are not run here
+MATCH | CT26 pilot: studies read, CT26, not CT26, too few Kras reads | stated 40 27 1 12 | recomputed 40 27 1 12 | frozen/ct26_pilot.tsv
+MATCH | CT26 pilot: the one study that is not CT26 names 4T1 in its own text | stated 1 | recomputed 1 | frozen/ct26_pilot.tsv
+MATCH | signed results whose hash matches and whose Ed25519 signature verifies | stated 5/5 | recomputed 5/5 | frozen/signature_check.txt
+MATCH | loop_dd1482f4c78f4478: sha256 of the result equals the hash that was signed | stated 967af379e7c1ff73 | recomputed 967af379e7c1ff73 | frozen/signed/loop_dd1482f4c78f4478.json
+MATCH | loop_659fdd3831a59741: sha256 of the result equals the hash that was signed | stated e5a01b3a7c8c52bc | recomputed e5a01b3a7c8c52bc | frozen/signed/loop_659fdd3831a59741.json
+MATCH | loop_789bdc3f12ff62cc: sha256 of the result equals the hash that was signed | stated a13c151e870bc3a9 | recomputed a13c151e870bc3a9 | frozen/signed/loop_789bdc3f12ff62cc.json
+MATCH | loop_0f5e1b5ac53f12f1: sha256 of the result equals the hash that was signed | stated 187a938b83721a65 | recomputed 187a938b83721a65 | frozen/signed/loop_0f5e1b5ac53f12f1.json
+MATCH | loop_4954fb9d7cbe318b: sha256 of the result equals the hash that was signed | stated 5167d3b672b1fd1e | recomputed 5167d3b672b1fd1e | frozen/signed/loop_4954fb9d7cbe318b.json
+MATCH | Newcombe 95% interval, first batch | stated 0.265 to 0.518 | recomputed 0.265 to 0.518 | code/review_checks_lib.py
+MATCH | Newcombe 95% interval, second batch | stated 0.253 to 0.482 | recomputed 0.253 to 0.482 | code/review_checks_lib.py
+MATCH | Newcombe 95% interval, Kras G12C, studies 81 to 160 | stated 0.633 to 0.953 | recomputed 0.633 to 0.953 | code/review_checks_lib.py
+MATCH | Newcombe 95% interval, Kras G12C, studies 161 to 240 | stated 0.422 to 0.789 | recomputed 0.422 to 0.789 | code/review_checks_lib.py
+MATCH | share lacking, MC38 over B16-F10, all readable studies | stated 11.3 | recomputed 11.3 | frozen/case-counts
+MATCH | MC38 panel cut to 49 random sites, 1,000 draws: median and lowest share lacking | stated 0.478 0.448 | recomputed 0.478 0.448 | frozen/panel_downsample_49.txt
+MATCH | alignment against 31-mer matching: runs, positions covered by both, same call | stated 20 72 72 | recomputed 20 72 72 | frozen/align_check.tsv
+MATCH | institutions that deposited the KRAS G12C tumor: China, elsewhere | stated 55/72 4/104 | recomputed 55/72 4/104 | frozen/study_country.tsv
+MATCH | final assignments: published MC38, KRAS G12C, KRAS G13R, Apc, CT26, Lewis lung, B16-F10, Trp53 R270C | stated 161 87 8 2 5 1 1 1 | recomputed 161 87 8 2 5 1 1 1 | frozen/final_assignments.tsv
+MATCH | registered calls in the two-layer table equal the signed tables | stated 380 | recomputed 380 | frozen/final_assignments.tsv
+MATCH | published MC38 mutations in the KRAS G12C tumor, summed over its studies: mutant / covered sites | stated 61/8380 | recomputed 61/8380 | frozen/final_assignments.tsv
+MATCH | second runs: read, same tumor, different tumor, no call | stated 30 26 0 4 | recomputed 30 26 0 4 | frozen/second_run_check.tsv
+MATCH | signed results carrying the sha256 of their registered text | stated 5/5 | recomputed 5/5 | frozen/signed/
+MATCH | main claim registered before the panels, the study lists and the first run | stated True True True | recomputed True True True | frozen/server_file_times.tsv
+MATCH | Kras G12C claim registered before any table of studies 81 to 160 and before any run of studies 161 to 240 | stated True True | recomputed True True | frozen/server_file_times.tsv
+MATCH | DNA claim registered before any DNA run was counted | stated True | recomputed True | frozen/server_file_times.tsv
+MATCH | orderings tested by code/chronology.py: tested, PASS, FAIL | stated 10 10 0 | recomputed 10 10 0 | frozen/chronology_summary.txt

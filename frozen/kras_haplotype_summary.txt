@@ -1,0 +1,36 @@
+Kras coding 20 to 50 read as one 31-letter window (code/kras_haplotypes.py)
+covered = 8 or more window reads; carried = 2 or more reads and 10% or more of the window reads
+
+tumor call	runs	covered	reference only	G12C	G13R	V8M+G12D (the CT26 form)
+APC Q186* tumor	2	2	2	0	0	0
+DNA study: lacks, Kras normal	1	1	1	0	0	0
+DNA study: not readable	1	0	0	0	0	0
+DNA study: published MC38	16	11	11	0	0	0
+KRAS G12C tumor	88	88	0	88	0	0
+KRAS G13R tumor	8	7	0	0	7	0
+lacks, Kras normal	16	16	16	0	0	0
+lacks, Kras not covered	7	5	0	0	0	5
+no call	82	36	36	0	0	0
+not readable	14	1	1	0	0	0
+published MC38	161	87	87	0	0	0
+B16-F10 control	113	62	62	0	0	0
+
+Runs carrying the CT26 form
+study	run	tumor call in the frozen table	window reads	reference	V8M+G12D
+PRJNA1129022	SRR29704856	lacks, Kras not covered	44	0	44
+PRJNA1176460	SRR31116205	lacks, Kras not covered	172	0	172
+PRJNA1226636	SRR32432613	lacks, Kras not covered	27	0	27
+PRJNA627790	SRR11602085	lacks, Kras not covered	50	0	50
+PRJNA801871	SRR17818749	lacks, Kras not covered	136	0	136
+
+Runs with CT26-form reads below the rule (fewer than 8 window reads, or under 10%)
+PRJEB33271	ERR3406503	B16-F10 control	6	1	5
+PRJNA750798	SRR15300870	no call	132	131	1
+
+Positive controls: public runs whose own text names CT26 or 4T1 (both BALB/c), read the same way
+run	line named in its text	window reads	reference	V8M+G12D	Apc:5738:T mutant/reads	Apc:6420:A mutant/reads	Apc:6879:A mutant/reads	Ptpn11:1520:T mutant/reads	Trp53:725:T mutant/reads	Trp53:734:T mutant/reads
+SRR41108495	CT26	50	5	45	13/13	27/27	16/16	0/67	0/77	0/80
+SRR41149054	CT26	33	5	28	8/8	9/9	6/6	0/57	1/116	0/113
+SRR41352596	4T1	18	18	0	14/14	36/36	20/20	0/113	0/53	0/52
+SRR41957868	4T1	0	0	0	16/16	4/4	27/27	0/53	0/15	0/15
+SRR42206495	CT26	64	0	64	4/4	12/12	4/4	0/37	0/94	0/80

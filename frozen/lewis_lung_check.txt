@@ -1,0 +1,16 @@
+Lewis lung carcinoma markers (Nras Q61H, Trp53 R334P) by tumor call; mutant reads / reads
+
+tumor call	runs	Nras Q61H carried / covered	Trp53 R334P carried / covered
+APC Q186* tumor	2	0/2	0/2
+KRAS G12C tumor	88	1/88	1/88
+KRAS G13R tumor	8	0/8	0/8
+lacks, Kras normal	17	0/14	0/15
+lacks, Kras not covered	7	0/6	0/7
+no call	82	0/40	0/44
+not an MC38 study in the call tables (control line or set-aside run)	113	0/95	0/99
+not readable	16	0/0	0/0
+published MC38	177	0/135	0/134
+
+Runs carrying either marker
+tumor call	study	run	Nras Q61H	Trp53 R334P	Kras G12C	Trp53 R245L
+KRAS G12C tumor	PRJNA862743	SRR20665880	32/57	55/144	29/45	0/107

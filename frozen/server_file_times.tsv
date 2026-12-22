@@ -1,0 +1,19 @@
+event	utc	detail
+mutation panels built	2026-12-21T22:05:29Z	panels/mc38_kmers.tsv
+study lists written	2026-12-21T22:08:45Z	sel/studies_mc38.tsv
+MC38 studies 1 to 80: first run counted	2026-12-21T22:10:45Z	80 runs
+MC38 studies 1 to 80: last run counted	2026-12-21T23:50:46Z	80 runs
+MC38 studies 81 to 160: first run counted	2026-12-22T00:08:03Z	80 runs
+MC38 studies 81 to 160: last run counted	2026-12-22T00:46:37Z	80 runs
+MC38 studies 161 to 240: first run counted	2026-12-22T02:03:48Z	80 runs
+MC38 studies 161 to 240: last run counted	2026-12-22T02:52:57Z	80 runs
+MC38 DNA studies: first run counted	2026-12-22T02:21:53Z	18 runs
+MC38 DNA studies: last run counted	2026-12-22T03:25:19Z	18 runs
+table scored: studies 1 to 80, first pass	2026-12-21T23:06:42Z	out/studies_first80.csv
+table scored: studies 1 to 80, full depth	2026-12-22T00:09:27Z	out/studies_first80_fulldepth.csv
+driver scan written: studies 1 to 80 (where Kras G12C was first seen)	2026-12-22T00:10:58Z	out/driver_calls_b1.tsv
+table scored: studies 81 to 160	2026-12-22T01:22:51Z	out/studies_81_160.csv
+Kras table written: studies 81 to 160	2026-12-22T01:24:09Z	out/kras_81_160.csv
+table scored: studies 161 to 240	2026-12-22T02:57:24Z	out/studies_161_240.csv
+Kras table written: studies 161 to 240	2026-12-22T03:08:30Z	out/kras_161_240.csv
+table scored: DNA studies	2026-12-22T03:30:54Z	out/studies_dna.csv

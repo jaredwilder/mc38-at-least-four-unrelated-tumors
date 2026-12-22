@@ -1,0 +1,31 @@
+run	folder	window_reads	reference	G12C	G13R	V8M+G12D	V8M alone	G12D alone	other_single_changes	carried
+SRR11826589	counts_second	1	1	0	0	0	0	0		
+SRR13259918	counts_second	49	49	0	0	0	0	0		
+SRR16908269	counts_second	35	15	20	0	0	0	0		G12C
+SRR17023496	counts_second	8	3	5	0	0	0	0		G12C
+SRR17653395	counts_second	0	0	0	0	0	0	0		
+SRR18435412	counts_second	8	8	0	0	0	0	0		
+SRR24108438	counts_second	17	17	0	0	0	0	0		
+SRR25078630	counts_second	10	8	2	0	0	0	0		G12C
+SRR25114109	counts_second	47	12	34	0	0	0	0	c.34G>A=1	G12C
+SRR25388225	counts_second	22	22	0	0	0	0	0		
+SRR27196869	counts_second	86	28	58	0	0	0	0		G12C
+SRR28047935	counts_second	22	5	17	0	0	0	0		G12C
+SRR28429999	counts_second	28	6	22	0	0	0	0		G12C
+SRR28710790	counts_second	0	0	0	0	0	0	0		
+SRR30575580	counts_second	20	20	0	0	0	0	0		
+SRR30637263	counts_second	2	2	0	0	0	0	0		
+SRR30637308	counts_second	0	0	0	0	0	0	0		
+SRR30900196	counts_second	29	10	19	0	0	0	0		G12C
+SRR31093895	counts_second	166	62	104	0	0	0	0		G12C
+SRR31642099	counts_second	33	33	0	0	0	0	0		
+SRR34787417	counts_second	13	3	10	0	0	0	0		G12C
+SRR35240863	counts_second	28	9	19	0	0	0	0		G12C
+SRR36614168	counts_second	2	0	2	0	0	0	0		
+SRR37369569	counts_second	13	13	0	0	0	0	0		
+SRR37846107	counts_second	61	19	42	0	0	0	0		G12C
+SRR38220551	counts_second	25	25	0	0	0	0	0		
+SRR39295786	counts_second	33	32	0	0	0	0	0	c.37G>T=1	
+SRR40703101	counts_second	62	11	51	0	0	0	0		G12C
+SRR7426739	counts_second	15	15	0	0	0	0	0		
+SRR8165438	counts_second	0	0	0	0	0	0	0		

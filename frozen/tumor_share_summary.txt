@@ -1,0 +1,22 @@
+Kras coding 96: C is the letter of every tumor line read here, T is the C57BL/6J reference letter (code/tumor_share.py)
+covered = 8 or more reads; tumor-line letter = 2 or more reads with C; host only = covered with fewer than 2
+
+call	runs	covered	with the tumor-line letter	tumor-line letter on every read	host only
+4T1 control	2	1	1	1	0
+B16-F10 control	113	76	75	66	1
+CT26 control	3	3	3	3	0
+normal C57BL/6 tissue	2	2	0	0	2
+APC Q186* tumor	2	2	2	2	0
+DNA study: lacks, Kras normal	1	1	1	0	0
+DNA study: not readable	1	0	0	0	0
+DNA study: published MC38	16	11	11	9	0
+KRAS G12C tumor	68	68	68	42	0
+KRAS G13R tumor	7	7	7	6	0
+lacks, Kras normal	16	16	9	8	7
+lacks, Kras not covered	7	6	6	6	0
+not readable	15	1	1	1	0
+published MC38	125	86	86	53	0
+sorted cells or other tissue: KRAS G12C tumor	20	20	20	6	0
+sorted cells or other tissue: KRAS G13R tumor	1	1	1	0	0
+sorted cells or other tissue: no call	82	42	24	14	18
+sorted cells or other tissue: published MC38	36	24	20	8	4

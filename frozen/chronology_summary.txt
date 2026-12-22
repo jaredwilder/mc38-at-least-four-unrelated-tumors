@@ -1,0 +1,13 @@
+Orderings the manuscript relies on (earlier time, later time)
+PASS  the main claim was registered before the mutation panels were built  (2026-12-21T21:56:06Z, 2026-12-21T22:05:29Z)
+PASS  the main claim was registered before the study lists were written  (2026-12-21T21:56:06Z, 2026-12-21T22:08:45Z)
+PASS  the main claim was registered before any MC38 run was counted  (2026-12-21T21:56:06Z, 2026-12-21T22:10:45Z)
+PASS  Kras G12C was seen in studies 1 to 80 before the Kras claim was registered (it is the discovery set)  (2026-12-22T00:10:58Z, 2026-12-22T00:13:10Z)
+PASS  the Kras claim was registered before the last run of studies 81 to 160 was counted  (2026-12-22T00:13:10Z, 2026-12-22T00:46:37Z)
+PASS  the Kras claim was registered before any table of studies 81 to 160 existed  (2026-12-22T00:13:10Z, 2026-12-22T01:22:51Z)
+PASS  the Kras claim was registered before the Kras table of studies 81 to 160 existed  (2026-12-22T00:13:10Z, 2026-12-22T01:24:09Z)
+PASS  the Kras claim was registered before any run of studies 161 to 240 was counted  (2026-12-22T00:13:10Z, 2026-12-22T02:03:48Z)
+PASS  the main claim was registered before any run of studies 81 to 160 was counted  (2026-12-21T21:56:06Z, 2026-12-22T00:08:03Z)
+PASS  the DNA claim was registered before any DNA run was counted  (2026-12-22T02:05:36Z, 2026-12-22T02:21:53Z)
+NOTE  downloading of studies 81 to 160 began at 2026-12-22T00:08:03Z, before the Kras claim was registered at 2026-12-22T00:13:10Z; the first table of those studies was written at 2026-12-22T01:22:51Z
+10 orderings, 10 PASS, 0 FAIL

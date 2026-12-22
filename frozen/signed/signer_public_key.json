@@ -1,0 +1,11 @@
+{
+ "keys": [
+  {
+   "alg": "Ed25519",
+   "key_id": "ed25519:5b67ff3363610d91",
+   "public_key_b64": "ti3SQzpio3oE6f+6Wov0gA3PlCfBRl3hNiAn/aGCQ9k=",
+   "status": "active"
+  }
+ ],
+ "read_from": "OracleHope server signer records for ask_2b1e4b684b8a and ask_19c7e6e551c4, 2026-12-22"
+}

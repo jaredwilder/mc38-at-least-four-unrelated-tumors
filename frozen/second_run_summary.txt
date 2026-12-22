@@ -1,0 +1,8 @@
+studies with a second run read: 30
+KRAS G12C tumor on the first run: 15 studies; second run same tumor 13, different tumor 0, no call 2
+published MC38 on the first run: 15 studies; second run same tumor 13, different tumor 0, no call 2
+second runs with a call: 26; same tumor as the first run: 26; different: 0
+  PRJNA1394898  first KRAS G12C tumor | second run SRR36614168: sites 0/24, Kras G12C 2/2 -> no call: lacks the published mutations, Kras G12C not seen (2 of 2 window reads)
+  PRJNA1101055  first KRAS G12C tumor | second run SRR28710790: sites 0/4, Kras G12C 0/0 -> no call: too few covered sites
+  PRJNA1057209  first published MC38 | second run SRR30575580: sites 0/47, Kras G12C 0/20 -> no call: lacks the published mutations, Kras G12C not seen (0 of 20 window reads)
+  PRJNA498671  first published MC38 | second run SRR8165438: sites 0/6, Kras G12C 0/0 -> no call: lacks the published mutations, Kras G12C not seen (0 of 0 window reads)

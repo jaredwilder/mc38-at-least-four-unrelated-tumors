@@ -1,0 +1,7 @@
+loop_0640c54d97f062dc-dna-refused.json	no signed result (state REFUSED)
+loop_0f5e1b5ac53f12f1.json	hyp_4d38b1386f9b	0.863636363636	verdict SUPPORTED	hash matches	signature verifies	key ed25519:5b67ff3363610d91
+loop_4954fb9d7cbe318b.json	hyp_23abb6237754	0.645161290323	verdict SUPPORTED	hash matches	signature verifies	key ed25519:5b67ff3363610d91
+loop_659fdd3831a59741.json	hyp_78a95e912f49	0.4	verdict SUPPORTED	hash matches	signature verifies	key ed25519:5b67ff3363610d91
+loop_789bdc3f12ff62cc.json	hyp_9eaa4ecd19e9	0.368591934381	verdict SUPPORTED	hash matches	signature verifies	key ed25519:5b67ff3363610d91
+loop_dd1482f4c78f4478.json	hyp_c4b12a1c5d11	0.434782608696	verdict SUPPORTED	hash matches	signature verifies	key ed25519:5b67ff3363610d91
+signed results 5, failing 0

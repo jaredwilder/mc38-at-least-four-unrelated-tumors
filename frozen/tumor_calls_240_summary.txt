@@ -1,0 +1,48 @@
+run=SRR36614162 reads=30000000 spots_asked=30000000 rc=0
+run=SRR33604954 reads=17318538 spots_asked=30000000 rc=0
+run=SRR35149633 reads=30000000 spots_asked=30000000 rc=0
+run=SRR31116205 reads=30000000 spots_asked=30000000 rc=0
+run=SRR14108373 reads=30000000 spots_asked=30000000 rc=0
+run=SRR18039180 reads=30000000 spots_asked=30000000 rc=0
+run=SRR11602085 reads=16880054 spots_asked=30000000 rc=0
+run=SRR14244176 reads=23811233 spots_asked=30000000 rc=0
+run=SRR18771622 reads=30000000 spots_asked=30000000 rc=0
+run=SRR32432613 reads=30000000 spots_asked=30000000 rc=0
+run=SRR29704856 reads=26967207 spots_asked=30000000 rc=0
+run=SRR23759454 reads=30000000 spots_asked=30000000 rc=0
+run=SRR13061459 reads=30000000 spots_asked=30000000 rc=0
+run=SRR11917576 reads=30000000 spots_asked=30000000 rc=0
+run=SRR17818749 reads=22684189 spots_asked=30000000 rc=0
+run=SRR37231812 reads=30000000 spots_asked=30000000 rc=0
+run=SRR30494966 reads=30000000 spots_asked=30000000 rc=0
+b1 runs 80 replaced by deeper reads 6
+b2 runs 80 replaced by deeper reads 7
+b3 runs 80 replaced by deeper reads 4
+studies 240
+  published MC38             125
+  KRAS G12C tumor            68
+  lacks, Kras normal         16
+  not readable               15
+  KRAS G13R tumor            7
+  lacks, Kras not covered    7
+  APC Q186* tumor            2
+change carried / studies covered, by tumor call
+  published MC38       Apc:556:T 0/36  Kras:34:T 0/79  Kras:37:C 0/81  Ptpn11:1520:T 90/90  Trp53:508:T 0/95  Trp53:533:C 0/98  Trp53:725:T 103/105  Trp53:734:T 0/42  Trp53:788:T 0/100
+  KRAS G12C tumor      Apc:556:T 0/24  Kras:34:T 68/68  Kras:37:C 0/46  Ptpn11:1520:T 0/66  Trp53:508:T 0/68  Trp53:533:C 0/68  Trp53:725:T 0/67  Trp53:734:T 64/68  Trp53:788:T 0/68
+  KRAS G13R tumor      Apc:556:T 0/4  Kras:34:T 0/5  Kras:37:C 7/7  Ptpn11:1520:T 0/7  Trp53:508:T 7/7  Trp53:533:C 7/7  Trp53:725:T 0/7  Trp53:734:T 0/7  Trp53:788:T 0/7
+  APC Q186* tumor      Apc:556:T 1/1  Kras:34:T 0/2  Kras:37:C 0/2  Ptpn11:1520:T 0/2  Trp53:508:T 0/2  Trp53:533:C 0/2  Trp53:725:T 0/2  Trp53:734:T 0/2  Trp53:788:T 2/2
+  lacks, Kras normal   Apc:556:T 0/4  Kras:34:T 0/16  Kras:37:C 0/16  Ptpn11:1520:T 0/15  Trp53:508:T 1/13  Trp53:533:C 0/13  Trp53:725:T 0/15  Trp53:734:T 0/14  Trp53:788:T 0/15
+by deposit year (published MC38 / KRAS G12C / KRAS G13R / APC Q186* / other lacking)
+  2015  1 / 0 / 0 / 0 / 0
+  2017  3 / 0 / 0 / 0 / 0
+  2018  2 / 0 / 0 / 0 / 0
+  2019  10 / 0 / 0 / 0 / 0
+  2020  9 / 2 / 0 / 0 / 1
+  2021  12 / 3 / 1 / 1 / 2
+  2022  10 / 6 / 2 / 0 / 2
+  2023  16 / 6 / 0 / 0 / 2
+  2024  14 / 18 / 0 / 0 / 4
+  2025  25 / 8 / 1 / 0 / 3
+  2026  23 / 25 / 3 / 1 / 9
+222684db2a37a16d27f6cc8fdc093826f58d11a5d397dd5d5cbc55e8e5b2d38c  out/tumor_calls_240.csv
+DEEP_SCORED

@@ -1,0 +1,22 @@
+1. Differences of proportions with Newcombe (Wilson score) 95% intervals
+comparison	first arm	second arm	difference	95% interval	registered minimum
+lacking own published mutations, MC38 vs B16-F10, studies 1 to 80	35/75	5/75	0.400	0.265 to 0.518	0.20
+same, studies 81 to 160	29/76	1/77	0.369	0.253 to 0.482	0.20
+same, all readable studies	100/225	6/152	0.405	0.328 to 0.474	not registered
+Kras G12C, lacking vs carrying MC38 studies, 81 to 160	19/22	0/28	0.864	0.633 to 0.953	0.30
+same, studies 161 to 240	20/31	0/24	0.645	0.422 to 0.789	0.30
+pooled share lacking: MC38 0.444, B16-F10 0.039, ratio 11.26
+
+2. Country result by depositing institution
+China: 72 institutions; 55 deposited the KRAS G12C tumor, 21 the published MC38, 4 both
+elsewhere: 104 institutions; 4 deposited the KRAS G12C tumor, 100 the published MC38, 0 both
+institutions that deposited the KRAS G12C tumor: China 55 of 72, elsewhere 4 of 104; Fisher one-sided p = 1.8e-25
+
+3. Registration and signing times (UTC), from the signed receipts
+hypothesis	registered	result signed	verdict	registration sha256
+hyp_c4b12a1c5d11	2026-12-21T21:56:06Z	2026-12-21T23:10:21Z	SUPPORTED	564543d6eab4eaea	
+hyp_78a95e912f49	2026-12-22T00:09:46Z	2026-12-22T00:09:56Z	SUPPORTED	8c76a336e9081577	registered after the full-depth table was scored locally; same rule and bar as the pre-data registration hyp_c4b12a1c5d11
+hyp_4d38b1386f9b	2026-12-22T00:13:10Z	2026-12-22T01:24:36Z	SUPPORTED	cf3b809200cbe7f1	registered when 10 or fewer of the 160 second-batch runs had been counted and none had been read
+hyp_7960f2723e8a	2026-12-22T02:05:36Z	2026-12-22T03:32:22Z	REFUSED	c89c08f89d70813f	registered before any DNA run was read; not testable: 16 of 17 readable DNA studies are the published MC38, 1 lacks the published mutations with normal Kras, none is the KRAS G12C tumor
+hyp_9eaa4ecd19e9	2026-12-22T03:16:15Z	2026-12-22T03:16:21Z	SUPPORTED	edf15a6f8ea28bef	registered after the table was scored; same rule and bar as the pre-data registration hyp_c4b12a1c5d11; the same cohort is bound as the replication of hyp_78a95e912f49 (loop_0ad8c9d7a52c71b3), unevaluated by the server sweep (gap_9e198dfc7a27)
+hyp_23abb6237754	2026-12-22T03:16:33Z	2026-12-22T03:16:40Z	SUPPORTED	13e0e5c2d24be820	registered after the table was scored (20 of 31 against 0 of 24); same rule and bar as hyp_4d38b1386f9b, which was registered before these studies were read; also bound as its replication (loop_42e02c7be3221f2a)

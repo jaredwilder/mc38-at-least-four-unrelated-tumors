@@ -1,0 +1,6 @@
+run	folder	window_reads	reference	G12C	G13R	V8M+G12D	V8M alone	G12D alone	other_single_changes	carried
+SRR41108495	counts_ctrl	50	5	0	0	45	0	0		V8M+G12D
+SRR41149054	counts_ctrl	33	5	0	0	28	0	0		V8M+G12D
+SRR41352596	counts_ctrl	18	18	0	0	0	0	0		
+SRR41957868	counts_ctrl	0	0	0	0	0	0	0		
+SRR42206495	counts_ctrl	64	0	0	0	64	0	0		V8M+G12D

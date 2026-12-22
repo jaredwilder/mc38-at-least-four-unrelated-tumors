@@ -1,0 +1,47 @@
+full depth 18 short 0 not counted 0
+  missing 
+panel sites {'mc38': 154, 'b16f10': 49}
+mc38 studies listed 18 assessable 17 lack panel 1
+b16f10 studies listed 0 assessable 0 lack panel 0
+dc6a5d9952f9ba50579fee056155662fec7509da62484ddfb7cbe195b1c72af3  out/studies_dna.csv
+rows 18
+16d0be2c719377ffb2a02659e97495356cd321898b4a2759c4c4f6ff3314b9b2  out/kras_dna.csv
+studies 18
+  published MC38             16
+  not readable               1
+  lacks, Kras normal         1
+change carried / studies covered, by tumor call
+  published MC38       Kras:34:T 0/11  Kras:37:C 0/11  Ptpn11:1520:T 12/12  Trp53:508:T 0/11  Trp53:533:C 0/11  Trp53:725:T 10/11  Trp53:734:T 0/7
+  KRAS G12C tumor      Kras:34:T 0/0  Kras:37:C 0/0  Ptpn11:1520:T 0/0  Trp53:508:T 0/0  Trp53:533:C 0/0  Trp53:725:T 0/0  Trp53:734:T 0/0
+  KRAS G13R tumor      Kras:34:T 0/0  Kras:37:C 0/0  Ptpn11:1520:T 0/0  Trp53:508:T 0/0  Trp53:533:C 0/0  Trp53:725:T 0/0  Trp53:734:T 0/0
+  lacks, Kras normal   Kras:34:T 0/1  Kras:37:C 0/1  Ptpn11:1520:T 0/1  Trp53:508:T 0/1  Trp53:533:C 0/1  Trp53:725:T 0/1  Trp53:734:T 0/1
+by deposit year (published MC38 / KRAS G12C / KRAS G13R / other lacking)
+  2017  3 / 0 / 0 / 0
+  2018  1 / 0 / 0 / 0
+  2019  4 / 0 / 0 / 0
+  2020  2 / 0 / 0 / 0
+  2022  1 / 0 / 0 / 0
+  2023  1 / 0 / 0 / 0
+  2024  1 / 0 / 0 / 0
+  2025  2 / 0 / 0 / 0
+  2026  1 / 0 / 0 / 1
+study run strategy panel(mut/assessable) G12C G13R G242V R245L V170L R178P Ptpn11
+PRJEB22559 ERR2116085 WGS DNA-only | published MC38 | 76/116 0/56 0/53 6/19 0/19 0/16 56/79 0/25
+PRJNA753254 SRR15400743 WXS DNA-only | published MC38 | 23/31 0/4 0/6 0/0 0/4 0/3 3/5 0/2
+PRJEB56522 ERR10322279 WXS also-RNA | published MC38 | 70/105 0/37 0/34 0/0 0/39 0/29 18/41 0/22
+PRJNA1514137 SRR40213036 WXS DNA-only | published MC38 | 115/126 0/75 0/80 27/79 1/80 0/90 33/90 0/54
+PRJNA578549 SRR10314999 WXS DNA-only | published MC38 | 74/114 0/45 0/46 17/35 0/31 0/39 35/41 0/7
+PRJNA1172697 SRR30985666 WXS DNA-only | published MC38 | 121/130 0/48 0/53 55/105 0/104 0/97 44/93 0/51
+PRJNA390554 SRR5684457 WXS also-RNA | published MC38 | 92/103 0/26 0/30 16/23 0/53 0/46 4/8 0/4
+PRJNA564288 SRR10079125 WXS also-RNA | published MC38 | 53/59 0/0 0/0 115/217 0/0 0/0 0/0 0/0
+PRJNA1145300 SRR30159739 WGS DNA-only | published MC38 | 5/9 0/6 0/6 0/1 0/0 0/0 0/8 0/8
+PRJDB30805 DRR819586 WXS DNA-only | published MC38 | 87/128 0/6 0/7 12/39 0/113 0/105 18/25 0/7
+PRJNA1110293 SRR34092698 WGS DNA-only | not readable | 1/2 0/1 0/1 0/0 0/1 0/3 0/1 0/2
+PRJDB9826 DRR231102 WXS also-RNA | published MC38 | 98/114 0/24 0/23 12/54 0/23 0/26 13/34 0/20
+PRJNA551473 SRR9606732 WGS also-RNA | published MC38 | 5/9 0/0 0/0 0/0 0/0 0/0 0/0 0/0
+PRJNA506146 SRR8209100 WXS DNA-only | published MC38 | 87/122 0/35 0/33 11/45 0/75 0/74 2/6 0/4
+PRJNA358389 SRR5133388 WXS DNA-only | published MC38 | 72/81 0/107 0/107 36/78 0/0 0/0 0/0 0/0
+PRJNA543001 SRR9056978 WXS also-RNA | published MC38 | 103/115 0/58 0/62 21/36 0/27 0/30 11/35 0/26
+PRJEB12925 ERR1422175 WXS DNA-only | published MC38 | 71/114 0/32 0/32 27/62 0/13 0/18 12/19 0/6
+PRJDB41227 DRR999828 WXS DNA-only | lacks, Kras normal | 1/126 0/49 0/53 0/64 0/58 0/68 0/77 2/83
+DNA_SCORED

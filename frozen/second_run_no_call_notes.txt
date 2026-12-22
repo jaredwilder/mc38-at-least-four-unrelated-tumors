@@ -1,0 +1,4 @@
+PRJNA1394898	SRR36614168	first run: KRAS G12C tumor	sites 0/24, Kras G12C 2/2	GSM9420300: MC38 (wt) tumor 1; Mus musculus; RNA-Seq	source_name=xenograft tumor; tissue=xenograft tumor; cell line=MC38; cell type=Colon cancer cell
+PRJNA1101055	SRR28710790	first run: KRAS G12C tumor	sites 0/4, Kras G12C 0/0	GSM8212823: HCT116 cells, shCt_1; Homo sapiens; RNA-Seq	source_name=HCT116; cell line=HCT116; cell type=CRC cells
+PRJNA1057209	SRR30575580	first run: published MC38	sites 0/47, Kras G12C 0/20	GSM8502187: B16_mche_pos_12; Mus musculus; RNA-Seq	source_name=tumor (B16F10); tissue=tumor (B16F10)
+PRJNA498671	SRR8165438	first run: published MC38	sites 0/6, Kras G12C 0/0	GSM3448109: EXP-17-AD3951 MM16; Mus musculus; RNA-Seq	source_name=tumor; model=SA1N; strain=A/J

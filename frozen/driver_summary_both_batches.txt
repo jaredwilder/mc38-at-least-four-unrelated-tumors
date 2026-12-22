@@ -1,0 +1,40 @@
+80
+== batch 1, all 80 studies
+Kras c.34>T        lacking 26/29   carrying 0/27
+Ptpn11 c.1520>T    lacking 0/30   carrying 26/26
+Trp53 c.725>T      lacking 0/33   carrying 34/35
+Trp53 c.734>T      lacking 26/33   carrying 0/13
+lacking studies covered at both Kras G12C and Trp53 R245L: 28 carry both 25 one 1 neither 2
+== batch 2
+Kras c.34>T        lacking 19/22   carrying 0/28
+Ptpn11 c.1520>T    lacking 0/26   carrying 37/37
+Trp53 c.725>T      lacking 0/27   carrying 37/37
+Trp53 c.734>T      lacking 18/27   carrying 0/16
+lacking studies covered at both Kras G12C and Trp53 R245L: 22 carry both 18 one 1 neither 3
+== every change called in 5+ studies, batch 1
+studies with driver reads: {'lacking': 35, 'carrying': 40} ungrouped 3
+gene	cds_pos	change	aa	lacking	carrying
+Kras	96	T>C	Y32Y	30/35	32/40
+Trp53	725	G>T	G242V	0/35	34/40
+Kras	34	G>T	G12C	26/35	0/40
+Nras	33	A>T	A11A	25/35	0/40
+Trp53	734	G>T	R245L	25/35	0/40
+Ptpn11	1520	G>T	G507V	0/35	24/40
+Smad4	1051	G>C	G351R	0/35	15/40
+Pten	602	A>T	E201V	12/35	0/40
+Apc	4465	G>T	V1489L	11/35	0/40
+Braf	1461	G>T	W487C	0/35	6/40
+== every change called in 5+ studies, batch 2
+studies with driver reads: {'lacking': 28, 'carrying': 45} ungrouped 4
+gene	cds_pos	change	aa	lacking	carrying
+Kras	96	T>C	Y32Y	26/28	35/45
+Trp53	725	G>T	G242V	0/28	39/45
+Ptpn11	1520	G>T	G507V	0/28	32/45
+Smad4	1051	G>C	G351R	0/28	20/45
+Nras	33	A>T	A11A	19/28	0/45
+Kras	34	G>T	G12C	18/28	0/45
+Trp53	734	G>T	R245L	14/28	0/45
+Pten	602	A>T	E201V	12/28	0/45
+Apc	4465	G>T	V1489L	11/28	0/45
+Braf	1461	G>T	W487C	0/28	6/45
+DRV_ALL_DONE

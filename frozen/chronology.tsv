@@ -1,0 +1,31 @@
+utc	event	detail
+2026-12-21T21:56:06Z	claim registered: hyp_c4b12a1c5d11	REGISTERED BEFORE THE DATA. main claim: MC38 studies lack their published mutations more often than B16-F10 studies, minimum difference 0.20. sha256 of the registered text 564543d6eab4eaea2085de9fbc322f550bb2734f9c8d880422ae18c4fd192ad8
+2026-12-21T22:05:29Z	mutation panels built	panels/mc38_kmers.tsv
+2026-12-21T22:08:45Z	study lists written	sel/studies_mc38.tsv
+2026-12-21T22:10:45Z	MC38 studies 1 to 80: first run counted	80 runs
+2026-12-21T23:06:42Z	table scored: studies 1 to 80, first pass	out/studies_first80.csv
+2026-12-21T23:10:21Z	result signed: hyp_c4b12a1c5d11	estimate 0.435, SUPPORTED
+2026-12-21T23:50:46Z	MC38 studies 1 to 80: last run counted	80 runs
+2026-12-22T00:08:03Z	MC38 studies 81 to 160: first run counted	80 runs
+2026-12-22T00:09:27Z	table scored: studies 1 to 80, full depth	out/studies_first80_fulldepth.csv
+2026-12-22T00:09:46Z	claim registered: hyp_78a95e912f49	registered after its table was scored. same rule and minimum as hyp_c4b12a1c5d11, applied to studies 1 to 80 re-read at full depth. sha256 of the registered text 8c76a336e90815775ba22bef41c162dc6827586b897fe61f153cb127d478bc3f
+2026-12-22T00:09:56Z	result signed: hyp_78a95e912f49	estimate 0.400, SUPPORTED
+2026-12-22T00:10:58Z	driver scan written: studies 1 to 80 (where Kras G12C was first seen)	out/driver_calls_b1.tsv
+2026-12-22T00:13:10Z	claim registered: hyp_4d38b1386f9b	REGISTERED BEFORE THE DATA. Kras G12C is more frequent in studies lacking the published mutations, minimum difference 0.30; tested on studies 81 to 160. sha256 of the registered text cf3b809200cbe7f18534612e9978a395a900417f2f1d8efe9b1722fa14482617
+2026-12-22T00:46:37Z	MC38 studies 81 to 160: last run counted	80 runs
+2026-12-22T01:22:51Z	table scored: studies 81 to 160	out/studies_81_160.csv
+2026-12-22T01:24:09Z	Kras table written: studies 81 to 160	out/kras_81_160.csv
+2026-12-22T01:24:36Z	result signed: hyp_4d38b1386f9b	estimate 0.864, SUPPORTED
+2026-12-22T02:03:48Z	MC38 studies 161 to 240: first run counted	80 runs
+2026-12-22T02:05:36Z	claim registered: hyp_7960f2723e8a	REGISTERED BEFORE THE DATA. the same Kras G12C claim in DNA studies; not testable, no DNA study is the KRAS G12C tumor. sha256 of the registered text c89c08f89d70813f1e2e7f691903249a1a123c43c3bfea4093a8529889b8fbea
+2026-12-22T02:21:53Z	MC38 DNA studies: first run counted	18 runs
+2026-12-22T02:52:57Z	MC38 studies 161 to 240: last run counted	80 runs
+2026-12-22T02:57:24Z	table scored: studies 161 to 240	out/studies_161_240.csv
+2026-12-22T03:08:30Z	Kras table written: studies 161 to 240	out/kras_161_240.csv
+2026-12-22T03:16:15Z	claim registered: hyp_9eaa4ecd19e9	registered after its table was scored. same rule and minimum as hyp_c4b12a1c5d11, applied to studies 81 to 160. sha256 of the registered text edf15a6f8ea28befb9370588360dd9de2d31e57c416659ba8be429c9163f3cb3
+2026-12-22T03:16:21Z	result signed: hyp_9eaa4ecd19e9	estimate 0.369, SUPPORTED
+2026-12-22T03:16:33Z	claim registered: hyp_23abb6237754	registered after its table was scored. same rule and minimum as hyp_4d38b1386f9b, applied to studies 161 to 240, whose runs were first downloaded after hyp_4d38b1386f9b was registered. sha256 of the registered text 13e0e5c2d24be8201cf6a9ecf89ca94a87cee2444372f113313b8ade6653c504
+2026-12-22T03:16:40Z	result signed: hyp_23abb6237754	estimate 0.645, SUPPORTED
+2026-12-22T03:25:19Z	MC38 DNA studies: last run counted	18 runs
+2026-12-22T03:30:54Z	table scored: DNA studies	out/studies_dna.csv
+2026-12-22T03:32:22Z	result signed: hyp_7960f2723e8a	REFUSED

@@ -1,0 +1,14 @@
+Studies called KRAS G12C tumor: 88
+change	studies with 8+ reads	with 2+ mutant reads	with no mutant read	studies with no mutant read
+Kras G12C	88	88	0	
+Trp53 R245L	88	86	2	PRJNA1005920, PRJNA862743
+Nras A11A	85	83	2	PRJNA1005920, PRJNA862743
+Pten E201V	86	71	10	10 studies
+Apc V1489L	46	43	3	PRJNA1005920, PRJNA862743, PRJNA934654
+
+PRJNA1005920, all four runs (cells sorted out of tumors, SMART-seq), first 6,000,000 spots each; mutant reads / reads
+run	Kras G12C	Trp53 R245L	Nras A11A	Pten E201V	Apc V1489L	Trp53 G242V (published MC38)	Nras Q61H (Lewis lung)	Trp53 R334P (Lewis lung)
+SRR25654837	10/47	0/176	0/68	0/24	0/11	0/184	0/77	0/183
+SRR25654838	0/48	22/22	24/54	17/52	0/0	0/1	0/96	0/3
+SRR25654839	6/40	10/174	0/67	0/72	0/0	0/167	0/102	0/243
+SRR25654840	0/30	78/162	0/1	0/89	0/0	0/76	0/0	0/142

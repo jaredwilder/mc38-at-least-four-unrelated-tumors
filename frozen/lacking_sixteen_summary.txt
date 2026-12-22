@@ -1,0 +1,8 @@
+studies 16
+  host animal's Kras only                              7
+  non-tumor sample                                     4
+  B16-F10 melanoma                                     1
+  a separate tumor with Trp53 R270C                    1
+  BALB/c background, normal Kras                       1
+  tumor library with the layout of single-cell sequencing, mostly host cells 1
+  non-tumor tissue                                     1

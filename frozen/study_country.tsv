@@ -1,0 +1,260 @@
+study	run	deposited	tumor	country	organisation	country_source
+PRJNA1314749	SRR35240858	2025-09-03	KRAS G12C tumor	China	Affiliated Jinhua Hospital, Zhejiang University School of Medicine	SRA submitter address
+PRJNA1057209	SRR30575569	2024-11-08	published MC38	Japan	NGS core facility, Research Institute for Microbial Diseases, Osaka University	SRA submitter address
+PRJNA1456417	SRR38220544	2026-04-30	published MC38	USA	ARIA, Amgen	SRA submitter address
+PRJNA990673	SRR25114102	2024-08-08	KRAS G12C tumor	China	Shanghai Institute of Immunology; Department of Immunology and Microbiology, Shanghai Jiao Tong University School of Medicine	SRA submitter address
+PRJNA1394898	SRR36614162	2026-06-30	KRAS G12C tumor	USA	University of Chicago	SRA submitter address
+PRJNA1195571	SRR31642094	2024-12-31	published MC38	China	China pharmaceutical university	SRA submitter address
+PRJNA1176547	SRR31093890	2024-12-25	KRAS G12C tumor	China	Nanjing Drum Tower Hospital	SRA submitter address
+PRJNA1051964	SRR27196864	2023-12-21	KRAS G12C tumor	China	shanghai university of traditional Chinese medicine	SRA submitter address
+PRJNA498671	SRR8165394	2018-11-06	published MC38	USA	Asher Biotherapeutics	GEO sample contact
+PRJNA783079	SRR17023485	2022-12-14	KRAS G12C tumor	China	Zhejiang University	GEO sample contact
+PRJNA1445074	SRR37846102	2026-10-07	KRAS G12C tumor	China	Fudan University	SRA submitter address
+PRJNA1159822	SRR30637303	2025-12-09	published MC38	USA	Genentech	SRA submitter address
+PRJNA997341	SRR25388196	2023-12-06	published MC38	USA	Xilio Therapeutics	SRA submitter address
+PRJNA798222	SRR17653386	2022-01-18	published MC38	Switzerland	University Hospital Zurich	SRA submitter address
+PRJNA685756	SRR13259907	2021-07-22	published MC38	USA	Genentech	GEO sample contact
+PRJNA779424	SRR16908259	2023-10-16	KRAS G12C tumor	China	Institute of Materia Medica	GEO sample contact
+PRJNA818703	SRR18435411	2022-11-10	published MC38	Canada	Princess Margaret Cancer Centre	SRA submitter address
+PRJNA1428597	SRR37369566	2026-04-08	published MC38	USA	Biological Science, Carnegie Mellon University	SRA submitter address
+PRJNA1481422	SRR39295781	2026-08-01	published MC38	China	University of South China	SRA submitter address
+PRJNA477854	SRR7426639	2019-07-25	published MC38	USA	Ignyta	SRA submitter address
+PRJNA953438	SRR24108427	2023-09-11	published MC38	China	Hunan university	SRA submitter address
+PRJNA1101055	SRR28710779	2024-06-21	KRAS G12C tumor	China	Wuhan university	SRA submitter address
+PRJNA1298913	SRR34787409	2026-03-01	KRAS G12C tumor	China	The first affiliated hospital of Sun Yat-sen University	SRA submitter address
+PRJNA634347	SRR11826586	2020-05-22	published MC38	USA	University of Pittsburgh	GEO sample contact
+PRJNA1168672	SRR30900177	2024-10-07	KRAS G12C tumor	China	Shanghai Jiao Tong University	SRA submitter address
+PRJNA1159820	SRR30637258	2025-12-09	published MC38	USA	Genentech	SRA submitter address
+PRJNA1530462	SRR40703087	2026-09-21	KRAS G12C tumor	China	Southern University of Science and Technology	SRA submitter address
+PRJNA744222	SRR15052371	2021-07-25	published MC38	USA	New York University, NYU Langone Medical Center	GEO sample contact
+PRJNA1216609	SRR32153567	2026-03-27	published MC38	USA	Baylor College of Medicine	SRA submitter address
+PRJNA1048463	SRR27045302	2023-12-07	published MC38	USA	Serge Y Fuchs, Biomedical Sceinces, Univeristy of Pennsylvania	SRA submitter address
+PRJNA869659	SRR21051610	2023-07-06	published MC38	Germany	Inst. for Immunology, University Medical Center Mainz	SRA submitter address
+PRJNA989185	SRR25078620	2024-06-29	KRAS G12C tumor	China	Ren Ji Hospital	SRA submitter address
+PRJNA1079245	SRR28047923	2024-02-22	KRAS G12C tumor	China	Fudan Universtiy	SRA submitter address
+PRJNA477829	SRR7421794	2019-07-22	published MC38	USA	Ignyta	SRA submitter address
+PRJNA1091224	SRR28429970	2026-06-12	KRAS G12C tumor	China	South China University of Technology	SRA submitter address
+PRJNA1102878	SRR28759458	2024-12-10	KRAS G12C tumor	China	南京医科大学	SRA submitter address
+PRJNA816563	SRR18335098	2022-03-18	KRAS G12C tumor	China	Xiamen University	SRA submitter address
+PRJEB56522	ERR10322281	2023-03-02	published MC38	not in the record	TRON - TRANSLATIONAL ONCOLOGY AT THE JOHANNES GUTENBERG-UNIVERSITY MAINZ	
+PRJNA1566140	SRR41916155	2026-11-27	KRAS G12C tumor	China	Huazhong University of Science and Technology Tongji Medical College Union Hospital	SRA submitter address
+PRJNA1479002	SRR39183337	2026-10-15	published MC38	Canada	Institute for Research in Immunology and Cancer	SRA submitter address
+PRJDB41097	DRR992145	2026-05-01	KRAS G12C tumor	China	NGDC	SRA submitter organisation NGDC (National Genomics Data Center, China)
+PRJNA1086632	SRR28295101	2024-09-29	published MC38	China	University of Science and Technology of China	SRA submitter address
+PRJNA1059534	SRR27393638	2026-01-01	KRAS G13R tumor	China	Wuhan Union Hospital	SRA submitter address
+PRJDB36291	DRR779387	2025-11-17	published MC38	China	NGDC	SRA submitter organisation NGDC (National Genomics Data Center, China)
+PRJDB36277	DRR774016	2025-11-17	published MC38	China	NGDC	SRA submitter organisation NGDC (National Genomics Data Center, China)
+PRJNA1469797	SRR38809970	2026-07-23	KRAS G12C tumor	China	Huazhong University of Science and Technology	SRA submitter address
+PRJNA1381617	SRR36455237	2026-02-18	KRAS G12C tumor	Canada	University of Alberta	SRA submitter address
+PRJNA1051026	SRR27173207	2024-04-24	KRAS G12C tumor	China	南通市第一人民医院	SRA submitter address
+PRJNA1105101	SRR28818194	2024-05-06	KRAS G12C tumor	China	Fujian university	SRA submitter address
+PRJNA477557	SRR7414685	2019-07-15	published MC38	USA	Ignyta	SRA submitter address
+PRJNA1020834	SRR26170913	2023-10-10	published MC38	China	Hunan university	SRA submitter address
+PRJNA1532096	SRR40760659	2026-10-19	KRAS G12C tumor	China	Nanjing university of Chinese medicine	SRA submitter address
+PRJNA1417626	SRR37070956	2026-06-12	KRAS G12C tumor	China	South China University of Technology	SRA submitter address
+PRJNA723843	SRR14301771	2021-04-23	published MC38	USA	Takeda Pharmaceuticals	GEO sample contact
+PRJNA1142006	SRR30047506	2025-05-05	published MC38	USA	Jackson Laboratory	SRA submitter address
+PRJDB41599	DRR1001600	2026-05-01	published MC38	China	NGDC	SRA submitter organisation NGDC (National Genomics Data Center, China)
+PRJNA1079204	SRR28046638	2025-02-01	published MC38	China	School of Pharmacy, Shanghai Jiao Tong University	SRA submitter address
+PRJNA1465803	SRR38562720	2026-09-09	published MC38	USA	Regeneron Pharmaceuticals, Inc.	SRA submitter address
+PRJNA763400	SRR15902979	2021-12-03	published MC38	Spain	FIMA	GEO sample contact
+PRJNA1252740	SRR33213466	2025-12-01	published MC38	USA	SynDevRx, Inc	SRA submitter address
+PRJNA747799	SRR15183496	2021-07-24	published MC38	USA	Sanofi	GEO sample contact
+PRJNA637469	SRR12045437	2022-05-07	published MC38	France	CRCL	SRA submitter address
+PRJDB34749	DRR764535	2025-11-17	KRAS G12C tumor	China	NGDC	SRA submitter organisation NGDC (National Genomics Data Center, China)
+PRJNA1027773	SRR26377403	2024-01-29	published MC38	Denmark	Biochemistry and Molecular Biology, University of Southern Denmark	SRA submitter address
+PRJNA1016266	SRR26048954	2023-10-16	published MC38	USA	University of Pennsylvania	SRA submitter address
+PRJNA1102383	SRR28747509	2025-09-15	published MC38	USA	Pathology, University of Pittsburgh	SRA submitter address
+PRJNA762565	SRR15859433	2022-03-03	KRAS G12C tumor	China	Shanghai Jiao Tong University School of Medicine	GEO sample contact
+PRJNA1241772	SRR32849570	2025-06-30	published MC38	China	Peking University	SRA submitter address
+PRJNA252570	SRR1382077	2015-06-12	published MC38	not in the record	University of Zurich	
+PRJNA1101982	SRR28737515	2024-10-25	published MC38	USA	Earle A. Chiles Research Institute	SRA submitter address
+PRJNA722267	SRR14244176	2021-04-16	KRAS G12C tumor	China	Nantong university	GEO sample contact
+PRJNA1294882	SRR34660003	2026-03-01	KRAS G12C tumor	China	Shanghai Jiao Tong University	SRA submitter address
+PRJNA1071144	SRR27792525	2024-09-18	KRAS G12C tumor	China	shanghai cancer institute	SRA submitter address
+PRJNA359515	SRR5136275	2017-01-03	published MC38	Austria	Medical University of Innsbruck	GEO sample contact
+PRJNA390554	SRR5684459	2017-06-15	published MC38	USA	Genentech	SRA submitter address
+PRJNA630666	SRR11700321	2020-07-31	published MC38	Canada	University of Toronto	GEO sample contact
+PRJNA900581	SRR27292770	2024-04-06	published MC38	USA	Hargreaves, MCBL, The Salk Institute for Biological Studies	SRA submitter address
+PRJNA564288	SRR10079124	2019-09-13	published MC38	Netherlands	Leiden University Medical Center	SRA submitter address
+PRJNA860806	SRR20339806	2023-05-31	KRAS G12C tumor	China	Department of Immunology, Sun-yat sen University	SRA submitter address
+PRJNA1310450	SRR35131774	2026-12-12	KRAS G12C tumor	China	Sun-Yat san university	SRA submitter address
+PRJNA676031	SRR13023893	2022-02-15	published MC38	USA	Alpine Immune Sciences	GEO sample contact
+PRJNA1378257	SRR36385565	2025-12-10	published MC38	Korea	Systems Physiology Laboratory, Chungnam National University	SRA submitter address
+PRJNA683080	SRR13211976	2021-07-01	published MC38	USA	Fred Hutchinson Cancer Research Center	GEO sample contact
+PRJNA1094412	SRR28507128	2025-03-14	published MC38	China	Sun Yat-sen University Cancer Center	SRA submitter address
+PRJNA898981	SRR22213737	2023-11-06	published MC38	Korea	Yonsei University	SRA submitter address
+PRJNA1553237	SRR41455845	2026-12-01	published MC38	Japan	Okayama University	SRA submitter address
+PRJNA1564709	SRR41864612	2026-11-20	published MC38	United Arab Emirates	BR LAB, CMHS, United Arab Emirates University	SRA submitter address
+PRJNA914991	SRR22862530	2025-11-28	published MC38	USA	CDCB, oregon health &amp; science university	SRA submitter address
+PRJNA1170855	SRR30920462	2024-10-09	published MC38	China	Sichuan University	SRA submitter address
+PRJNA939544	SRR23641936	2023-03-20	published MC38	Belgium	de Duve institute	SRA submitter address
+PRJNA1021506	SRR26192950	2024-10-09	published MC38	Australia	Peter MacCallum Cancer Centre	SRA submitter address
+PRJNA1271699	SRR33821379	2025-08-15	published MC38	China	Crownbio	SRA submitter address
+PRJNA1262380	SRR33542539	2025-05-31	KRAS G12C tumor	China	Tongji Hospital, Huazhong University of Science and Technology	SRA submitter address
+PRJNA1515203	SRR40254573	2026-10-29	published MC38	USA	Johns Hopkins University	SRA submitter address
+PRJNA984609	SRR24949791	2024-06-04	KRAS G12C tumor	China	Key Laboratory of Infection and Immunity, Institute of Biophysics, Chinese Academy of Sciences	SRA submitter address
+PRJNA389686	SRR5658641	2018-01-08	published MC38	Switzerland	F. Hoffmann-La Roche Ltd.	GEO sample contact
+PRJNA762567	SRR15859465	2022-12-01	published MC38	Japan	Kindai University	GEO sample contact
+PRJNA1514842	SRR40240787	2026-09-03	KRAS G12C tumor	China	the First Affiliated Hospital of Guangzhou University of Chinese Medicine	SRA submitter address
+PRJDB9826	DRR231103	2020-06-04	published MC38	not in the record	RIKEN	
+PRJNA675072	SRR12999400	2021-01-02	published MC38	USA	Yale University	GEO sample contact
+PRJNA608453	SRR11171670	2020-02-25	KRAS G12C tumor	USA	University of southern california	GEO sample contact
+PRJDB44181	DRR1118894	2026-09-27	KRAS G12C tumor	China	NGDC	SRA submitter organisation NGDC (National Genomics Data Center, China)
+PRJNA1480207	SRR39242158	2026-06-21	published MC38	China	Guangxi Medical University Cancer Hospital	SRA submitter address
+PRJNA1257275	SRR33384652	2026-10-24	published MC38	UK	Targeted Therapy, The Institute of Cancer Research	SRA submitter address
+PRJNA1187211	SRR31370617	2026-09-19	KRAS G12C tumor	China	******	SRA submitter address
+PRJNA1457124	SRR38251104	2026-04-30	published MC38	USA	ARIA, Amgen	SRA submitter address
+PRJNA1012467	SRR25891318	2023-12-01	published MC38	USA	UT Southwestern Medical Center	SRA submitter address
+PRJNA1415237	SRR37084452	2026-02-03	KRAS G12C tumor	China	Nanjing Medical University	SRA submitter address
+PRJNA886642	SRR21786205	2022-11-08	KRAS G12C tumor	China	Institute of Biophysics, Chinese Academy of Sciences	SRA submitter address
+PRJNA678452	SRR13061459	2021-02-24	KRAS G13R tumor	USA	University of Houston	GEO sample contact
+PRJEB123423	ERR17690381	2026-08-26	published MC38	not in the record	Seoul National University	
+PRJNA1515424	SRR40302033	2026-09-30	published MC38	China	Nankai University	SRA submitter address
+PRJNA1406175	SRR36911252	2026-09-09	published MC38	USA	Regeneron Pharmaceuticals, Inc.	SRA submitter address
+PRJNA1035108	SRR28088770	2024-05-01	published MC38	USA	Stephen T. Smale, MIMG, UCLA	SRA submitter address
+PRJNA1527049	SRR40633472	2026-09-12	KRAS G12C tumor	China	Anhui University of Science and Technology	SRA submitter address
+PRJNA714237	SRR13958632	2022-01-08	published MC38	USA	Merck	GEO sample contact
+PRJNA1151837	SRR30359328	2024-08-24	KRAS G12C tumor	China	Yijishan Hospital of Wannan Medical College	SRA submitter address
+PRJNA1434342	SRR37568556	2026-03-10	published MC38	China	Shanghai Cancer Institute	SRA submitter address
+PRJNA1109522	SRR28974587	2025-01-27	published MC38	USA	CCBR, National Cancer Institute, National Institutes of Health	SRA submitter address
+PRJNA896153	SRR22105821	2023-03-17	published MC38	Germany	Technical University of Munich	SRA submitter address
+PRJNA1337651	SRR35733800	2026-10-01	KRAS G12C tumor	China	Sun Yat-sen University	SRA submitter address
+PRJDB15767	DRR464101	2025-05-09	published MC38	not in the record	OSAKA_CANCER_INST	
+PRJNA1006429	SRR25679269	2024-12-31	published MC38	China	Bohai Rim Advanced Research Institute for Drug Discovery	SRA submitter address
+PRJNA765320	SRR16010377	2021-09-25	published MC38	USA	AbbVie	GEO sample contact
+PRJNA979149	SRR24819294	2023-11-13	published MC38	China	Shanghai Institute of Digestive Diseases, Renji Hospital, Shanghai Jiao-Tong University School of Medicine	SRA submitter address
+PRJNA1142004	SRR30043282	2025-05-05	published MC38	USA	Jackson Laboratory	SRA submitter address
+PRJNA850930	SRR19751383	2022-08-01	published MC38	USA	Manguso, Broad Institute	SRA submitter address
+PRJNA551473	SRR9606734	2019-06-28	published MC38	USA	ImmunityBio	SRA submitter address
+PRJNA1074433	SRR27908604	2024-10-01	KRAS G12C tumor	China	Beijing Tiantan hospital	SRA submitter address
+PRJNA1013965	SRR25944656	2024-12-31	published MC38	China	Bohai Rim Advanced Research Institute for Drug Discovery	SRA submitter address
+PRJNA809396	SRR18104386	2022-02-25	KRAS G12C tumor	China	Nanjing university	SRA submitter address
+PRJNA718882	SRR14121717	2021-12-09	published MC38	USA	Merck	GEO sample contact
+PRJNA1006730	SRR25692652	2023-10-18	published MC38	USA	Research, Seagen Inc.	SRA submitter address
+PRJEB56190	ERR10228769	2023-09-20	published MC38	not in the record	University Of Manchester	
+PRJNA762198	SRR15840370	2021-09-11	KRAS G12C tumor	China	Shanghai Jiao Tong University School of Medicine	SRA submitter address
+PRJNA1151636	SRR30353832	2025-04-22	KRAS G12C tumor	China	Shanghai Jiaotong University School of medicine affiliated Ruijin Hospital	SRA submitter address
+PRJNA637450	SRR11927563	2020-07-08	published MC38	USA	Regeneron Pharmaceuticals, Inc	GEO sample contact
+PRJNA521784	SRR8558688	2019-02-13	published MC38	Japan	Rhelixa, Inc.	GEO sample contact
+PRJNA901359	SRR22272663	2022-12-31	published MC38	Taiwan	Drug Development Center, Institute of New Drug Development, China Medical University	SRA submitter address
+PRJNA984287	SRR24938915	2023-11-02	published MC38	USA	Oncology Biomarker Development, Genentech	SRA submitter address
+PRJNA672678	SRR12914532	2020-10-28	published MC38	USA	Dana-Farber Cancer Institute	GEO sample contact
+PRJNA859788	SRR20283758	2022-11-22	KRAS G13R tumor	France	U932, Center of Immunotherapy, Curie Institute	SRA submitter address
+PRJNA1114460	SRR29141089	2025-06-01	published MC38	China	The Sixth Affiliated Hospital, Sun Yat-sen University	SRA submitter address
+PRJNA647841	SRR12303131	2020-09-01	published MC38	USA	UConn Health	SRA submitter address
+PRJNA1044251	SRR26961089	2023-11-27	KRAS G12C tumor	China	Shenzhen XBiome Biotech Co., Ltd.	SRA submitter address
+PRJNA1462212	SRR38385065	2026-05-08	published MC38	USA	University of Texas MD Anderson Cancer Center	SRA submitter address
+PRJNA770626	SRR16297771	2021-10-14	published MC38	China	School of Pharmacy, Fudan University	SRA submitter address
+PRJNA862743	SRR20665880	2023-12-01	KRAS G12C tumor	China	Renji Hospital, Shanghai Jiao Tong University School of Medicine	SRA submitter address
+PRJNA1434532	SRR37543264	2026-03-18	KRAS G12C tumor	China	Shanghai Jiao Tong University School of Medicine	SRA submitter address
+PRJNA1497911	SRR39727626	2026-10-01	KRAS G12C tumor	China	Sun Yat-Sen University	SRA submitter address
+PRJNA1313482	SRR35267369	2026-07-14	published MC38	Denmark	Technical University of Denmark	SRA submitter address
+PRJDB41032	DRR991591	2026-05-01	KRAS G12C tumor	China	NGDC	SRA submitter organisation NGDC (National Genomics Data Center, China)
+PRJNA990662	SRR25114066	2024-08-08	KRAS G12C tumor	China	Shanghai Institute of Immunology; Department of Immunology and Microbiology, Shanghai Jiao Tong University School of Medicine	SRA submitter address
+PRJNA1445085	SRR37848822	2026-03-30	published MC38	USA	NIBR Oncology	SRA submitter address
+PRJNA745944	SRR15102686	2021-10-07	published MC38	USA	Vanderbilt University Medical Center	GEO sample contact
+PRJNA477845	SRR7425060	2019-07-25	published MC38	USA	Ignyta	SRA submitter address
+PRJNA543001	SRR9056977	2019-05-15	published MC38	Italy	Nouscom	SRA submitter address
+PRJNA984610	SRR24949429	2024-06-04	KRAS G12C tumor	China	Key Laboratory of Infection and Immunity, Institute of Biophysics, Chinese Academy of Sciences	SRA submitter address
+PRJNA1474874	SRR38996718	2026-06-05	KRAS G13R tumor	USA	Advanced Biomedical Computational Science, Frederick National Labroatory for Cancer Research	SRA submitter address
+PRJNA1198112	SRR31713842	2025-03-10	published MC38	Spain	Bristol Myers Squibb	SRA submitter address
+PRJNA1335378	SRR35645991	2025-09-27	KRAS G12C tumor	China	Guangzhou Medical University	SRA submitter address
+PRJNA1013927	SRR25939988	2024-03-06	published MC38	China	Xiamen University	SRA submitter address
+PRJNA1054587	SRR27286594	2025-06-02	KRAS G12C tumor	China	Tianjin medical university	SRA submitter address
+PRJNA719748	SRR14142471	2021-05-01	published MC38	USA	MD Anderson Cancer Center	SRA submitter address
+PRJNA601332	SRR10897438	2020-08-05	published MC38	Netherlands	Amsterdam UMC	GEO sample contact
+PRJNA1136964	SRR29872127	2024-07-18	KRAS G12C tumor	China	Nanjing Chengshi Biopharmaceutical	SRA submitter address
+PRJNA673167	SRR12934958	2020-11-01	published MC38	USA	Dana-Farber Cancer Institute	GEO sample contact
+PRJNA1566770	SRR41949144	2026-12-08	KRAS G12C tumor	China	Wuhan Union Hospital	SRA submitter address
+PRJNA793230	SRR17382804	2022-02-15	published MC38	USA	Biomedical Engineering, Georgia Institute of Technology	SRA submitter address
+PRJNA928680	SRR23252698	2023-05-01	KRAS G12C tumor	China	Department of Immunology, Sun-yat sen University	SRA submitter address
+PRJDB41130	DRR1029844	2026-05-03	KRAS G12C tumor	China	NGDC	SRA submitter organisation NGDC (National Genomics Data Center, China)
+PRJNA657686	SRR12464728	2020-08-18	KRAS G12C tumor	China	National Center for Nanoscience and Technology	SRA submitter address
+PRJNA1330271	SRR35453164	2026-02-02	published MC38	China	Department of Colorectal Surgery, The Sixth Affiliated Hospital of Sun Yat-sen University	SRA submitter address
+PRJNA1184750	SRR31306894	2025-01-22	published MC38	Japan	Eisai Co., Ltd.	SRA submitter address
+PRJNA832275	SRR18925565	2022-08-24	KRAS G12C tumor	China	Department of Minimally Invasive Interventional Therapy, Sun Yat-sen University Cancer Center	SRA submitter address
+PRJNA679894	SRR13092382	2022-11-10	KRAS G13R tumor	USA	University of Houston	GEO sample contact
+PRJNA705879	SRR13824040	2021-10-15	KRAS G12C tumor	China	Shanghai Institute of Immunology; Department of Immunology and Microbiology, Shanghai Jiao Tong University School of Medicine	GEO sample contact
+PRJNA1036129	SRR26678517	2023-11-10	published MC38	Taiwan	Institute of Basic Medical Sciences, National Cheng Kung University	SRA submitter address
+PRJNA356678	SRR5086418	2017-12-01	published MC38	USA	Genentech	SRA submitter address
+PRJEB72744	ERR12664723	2024-07-22	published MC38	not in the record	EBI	
+PRJNA853340	SRR19868732	2022-07-13	published MC38	Canada	University of Ottawa	SRA submitter address
+PRJNA1097279	SRR28579202	2024-04-07	KRAS G12C tumor	China	Nanjing University	SRA submitter address
+PRJNA630665	SRR11699938	2020-07-31	published MC38	Canada	University of Toronto	GEO sample contact
+PRJNA1378553	SRR36390709	2026-05-04	APC Q186* tumor	UK	Storm Therapeutics	SRA submitter address
+PRJNA1496334	SRR39661029	2026-07-31	KRAS G13R tumor	China	Wuhan university	SRA submitter address
+PRJNA1243949	SRR32912976	2025-04-04	published MC38	USA	Oncology, BMS	SRA submitter address
+PRJNA505989	SRR8206152	2019-12-23	published MC38	USA	Pfizer Inc.	SRA submitter address
+PRJNA1346137	SRR35809546	2025-10-16	published MC38	USA	Yale University	SRA submitter address
+PRJNA1557622	SRR41587213	2026-12-17	KRAS G12C tumor	China	South China University of Technology	SRA submitter address
+PRJNA478219	SRR7442329	2019-07-26	published MC38	USA	Ignyta	SRA submitter address
+PRJDB39406	DRR857865	2025-12-12	published MC38	China	NGDC	SRA submitter organisation NGDC (National Genomics Data Center, China)
+PRJNA1232984	SRR32607401	2026-01-09	published MC38	China	Tongji Hospital	SRA submitter address
+PRJNA1268780	SRR33742946	2025-09-04	published MC38	USA	Developmental Biology, Cincinnati Children's Hospital Research Foundation	SRA submitter address
+PRJNA1137861	SRR29890691	2024-10-23	KRAS G12C tumor	China	Chinese Academy of Medical Sciences	SRA submitter address
+PRJNA698537	SRR13594944	2021-02-02	APC Q186* tumor	USA	Duke university	GEO sample contact
+PRJNA1166132	SRR30818221	2025-01-01	KRAS G12C tumor	China	Wuhan university	SRA submitter address
+PRJNA1157863	SRR30576342	2025-09-05	KRAS G13R tumor	USA	MD Anderson	SRA submitter address
+PRJNA1079209	SRR28046725	2025-02-01	published MC38	China	School of Pharmacy, Shanghai Jiao Tong University	SRA submitter address
+PRJNA1312273	SRR35181636	2025-08-29	published MC38	Korea	University of Ulsan College of Medicine, Asan Medical Center, Republic of Korea	SRA submitter address
+PRJNA1154663	SRR30494966	2025-05-11	KRAS G12C tumor	China	Peking University	SRA submitter address
+PRJNA1063763	SRR27496908	2024-09-12	published MC38	Canada	University of Guelph	SRA submitter address
+PRJNA1365318	SRR36067006	2026-05-20	published MC38	USA	Pediatrics, Baylor College of Medicine	SRA submitter address
+PRJNA393130	SRR5804968	2017-08-11	published MC38	USA	MD Anderson Cancer Center	GEO sample contact
+PRJNA1148135	SRR30245964	2024-10-18	published MC38	USA	Stanford University	SRA submitter address
+PRJEB32398	ERR3305757	2019-05-14	published MC38	not in the record	GENENTECH	
+PRJNA809668	SRR18112718	2022-05-02	published MC38	USA	Cantor, Cancer Immunology &amp; Virology, Dana-Farber Cancer Institute	SRA submitter address
+PRJNA1240646	SRR32817002	2025-12-31	KRAS G12C tumor	China	biomedicine	SRA submitter address
+PRJNA556647	SRR9833188	2021-04-27	published MC38	France	CGFL	GEO sample contact
+PRJNA826485	SRR18744007	2022-06-05	published MC38	USA	2.19, Hillman Cancer Center	SRA submitter address
+PRJNA1216283	SRR32144495	2025-03-06	KRAS G12C tumor	China	Peng R. Chen Lab, College of Chemistry and Molecular Engineering, Peking university	SRA submitter address
+PRJNA747708	SRR15182251	2022-04-22	published MC38	USA	Pfizer	GEO sample contact
+PRJEB102705	ERR15840566	2025-12-11	KRAS G12C tumor	not in the record	EBI	
+PRJEB64233	ERR11678567	2025-07-07	published MC38	not in the record	EBI	
+PRJNA692434	SRR13443724	2022-01-02	published MC38	China	Nanjing University	GEO sample contact
+PRJNA1396892	SRR36653025	2026-01-01	KRAS G12C tumor	China	The Second Affiliated Hospital of Army Medical University	SRA submitter address
+PRJNA849623	SRR19664621	2022-06-18	KRAS G13R tumor	China	Southern University of Science and Technology	SRA submitter address
+PRJNA1462604	SRR38399950	2026-10-03	published MC38	Austria	Medical University of Innsbruck	SRA submitter address
+PRJNA1420777	SRR37173635	2026-03-05	KRAS G12C tumor	China	First Affiliated Hospital of Xi'an Jiaotong University	SRA submitter address
+PRJNA934654	SRR23448685	2023-07-23	KRAS G12C tumor	China	Shanghai Jiao Tong University	SRA submitter address
+PRJNA740005	SRR14880017	2021-07-17	published MC38	Japan	Osaka University	GEO sample contact
+PRJNA999754	SRR25452833	2026-03-04	KRAS G12C tumor	China	Shanghai Jiao Tong University School of Medicine	SRA submitter address
+PRJNA670964	SRR12885017	2021-04-08	published MC38	Japan	Osaka univ.	GEO sample contact
+PRJDB20211	DRR640416	2026-06-09	published MC38	not in the record	Nagoya University Graduate School of Medicine	
+PRJNA516065	SRR8466359	2019-02-13	published MC38	USA	Genentech	GEO sample contact
+PRJEB64235	ERR11678598	2025-07-07	published MC38	not in the record	EBI	
+PRJDB43371	DRR1204604	2026-11-04	KRAS G12C tumor	China	NGDC	SRA submitter organisation NGDC (National Genomics Data Center, China)
+PRJNA935419	SRR23852350	2023-03-22	KRAS G12C tumor	China	nanjing medical university	SRA submitter address
+PRJNA974019	SRR24651575	2023-07-28	published MC38	Czech Republic	Department of Experimental Biology, Faculty of Science, Masaryk University	SRA submitter address
+PRJNA1148134	SRR30248827	2024-10-18	published MC38	USA	Stanford University	SRA submitter address
+PRJNA1005920	SRR25654837	2023-08-16	KRAS G12C tumor	China	Tianjin Medical University Cancer Institute and Hospital	SRA submitter address
+PRJDB40839	DRR1009886	2026-05-01	KRAS G12C tumor	China	NGDC	SRA submitter organisation NGDC (National Genomics Data Center, China)
+PRJNA740039	SRR14882775	2021-07-22	KRAS G12C tumor	Canada	University of Alberta	GEO sample contact
+PRJNA492801	SRR7892579	2020-02-24	published MC38	USA	Johns Hopkins University	GEO sample contact
+PRJNA776690	SRR16668028	2022-11-01	published MC38	China	Chinese Academy of Sciences	SRA submitter address
+PRJNA797079	SRR17608167	2022-04-08	published MC38	UK	University of Cambridge	SRA submitter address
+PRJNA779032	SRR16892335	2021-11-10	published MC38	USA	Oncology, Pfizer	SRA submitter address
+PRJNA1037077	SRR26726214	2023-12-20	KRAS G12C tumor	China	Fudan University	SRA submitter address
+PRJNA1289174	SRR34447954	2025-07-10	published MC38	USA	Immunology, University of Pittsburgh	SRA submitter address
+PRJNA1513204	SRR40199907	2026-11-05	published MC38	China	Peking University	SRA submitter address
+PRJNA877360	SRR21456858	2022-10-24	published MC38	Korea	Lab of Molecular Immunology, Life science, Seoul National University	SRA submitter address
+PRJNA648421	SRR12319395	2020-11-09	published MC38	Switzerland	University of Zurich	GEO sample contact
+PRJNA769729	SRR16263442	2022-06-07	published MC38	USA	University of Pittsburgh, School of Medicine	GEO sample contact
+PRJNA827027	SRR18767724	2023-10-15	KRAS G12C tumor	China	Peking Union Medical Collage	SRA submitter address
+PRJNA812010	SRR18206589	2022-04-19	published MC38	USA	Immunology, MD Anderson Cancer Center	SRA submitter address
+PRJNA746580	SRR15136873	2022-04-30	published MC38	USA	University of Kentucky	GEO sample contact
+PRJNA869176	SRR21278317	2025-02-01	KRAS G12C tumor	China	National Center for Nanoscience and Technology, Chinese Academy of Sciences	SRA submitter address
+PRJNA1095827	SRR28538346	2025-04-02	published MC38	USA	Cedars-Sinai Medical Center	SRA submitter address
+PRJNA830984	SRR18906727	2022-04-24	KRAS G12C tumor	China	National Center for Nanoscience and Technology	SRA submitter address
+PRJNA490763	SRR7828164	2020-01-21	published MC38	USA	Genentech Inc.	GEO sample contact
+PRJNA1015132	SRR26015780	2024-07-19	published MC38	USA	Jeff Rathmell Lab, PMI, Vanderbilt University Medical Center	SRA submitter address
+PRJNA700416	SRR13648460	2021-02-09	published MC38	USA	Northwestern University	GEO sample contact
+PRJDB39431	DRR858517	2025-12-12	KRAS G12C tumor	China	NGDC	SRA submitter organisation NGDC (National Genomics Data Center, China)
+PRJNA1537732	SRR40967755	2026-10-01	KRAS G12C tumor	China	Zhejiang University	SRA submitter address
+PRJNA1205712	SRR31872605	2025-01-07	KRAS G12C tumor	USA	Alec Zhang, Physiology, University of Texas Southwestwen Mdeical Center	SRA submitter address
+PRJNA1482653	SRR39343839	2026-07-13	published MC38	USA	University of California, Berkeley	SRA submitter address
+PRJDB45136	DRR1229971	2026-10-28	KRAS G12C tumor	China	NGDC	SRA submitter organisation NGDC (National Genomics Data Center, China)
+PRJNA1289057	SRR34444380	2026-09-09	published MC38	Korea	Seoul National University	SRA submitter address
+PRJNA1476166	SRR39048751	2026-11-12	published MC38	Italy	Center for Omics Sciences, IRCCS San Raffaele Scientific Institute	SRA submitter address
+PRJNA757378	SRR15597460	2021-08-28	published MC38	Australia	Peter MacCallum Cancer Centre	GEO sample contact

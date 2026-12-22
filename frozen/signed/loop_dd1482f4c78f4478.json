@@ -1,0 +1,43 @@
+{
+ "request_id": "loop_dd1482f4c78f4478",
+ "request": {"op": "request", "kind": "run", "hypothesis_id": "hyp_c4b12a1c5d11", "adapter": "cell_line_panel_identity_adapter", "args": {"studies_path": "/srv/data/c290/studies_first80.csv", "cohort": "sra-mc38-b16f10-first80"}},
+ "adapter": "cell_line_panel_identity_adapter",
+ "cohort": "sra-mc38-b16f10-first80:studies:182ee4fa9be92b95",
+ "finished_utc": "2026-12-21T23:10:21Z",
+ "served": "SUPPORTED",
+ "signature": "ed25519:5b67ff3363610d91",
+ "signed_result": {
+  "arm_sizes": [69, 69],
+  "data_sha256": "f4f5f2e2921bc31ff42b48eb72fe2d50dfaba1a80a214accfaa2a007ef67f268",
+  "draws": 10000,
+  "endpoint": "mc38_studies_lacking_published_line_mutations_vs_b16f10_control",
+  "estimand": "risk_difference",
+  "estimate": "0.434782608696",
+  "evidence_basis": "REVIEWED_RETROSPECTIVE_DATA",
+  "hypothesis_id": "hyp_c4b12a1c5d11",
+  "independent_unit": "culture",
+  "interval_95": ["0.304347826087", "0.565217391304"],
+  "level": "cell",
+  "method": "within-arm culture percentile bootstrap",
+  "n": 138,
+  "prereg_sha256": "564543d6eab4eaea2085de9fbc322f550bb2734f9c8d880422ae18c4fd192ad8",
+  "prospective_confirmation": false,
+  "protocol_sha256": "099de7a8456c4343aa6d25a0eccbce76c0ed1fcf57509f606e95b32d6a4a2623",
+  "question_id": "ask_2b1e4b684b8a",
+  "record": "reviewed-hypothesis-result-v1",
+  "seed": 1447379926,
+  "shown_in": "shown in cell lines",
+  "signature": {
+   "alg": "Ed25519",
+   "key_id": "ed25519:5b67ff3363610d91",
+   "sig_b64": "UXFQP1o+Kn1xs1Yxa8R+Ie4EmqbLZAtcXB599i+E14kfaLLWOohHkPkwYLYTjUYMk5BhaH3YsjQjxgzVidEOBw==",
+   "signed_sha256": "967af379e7c1ff73e29ded16495777b3a636ac04282763ddbfd0002c0ce83aa5"
+  },
+  "system": "Mouse cancer cell lines MC38 (colon) and B16-F10 (melanoma, single-origin control), public NCBI SRA RNA-seq runs, one run per independent study",
+  "tested_in": "cultures, not patients",
+  "unit": "fraction",
+  "verdict": "SUPPORTED"
+ },
+ "registration": {"hypothesis_id": "hyp_c4b12a1c5d11", "registered_utc": "2026-12-21T21:56:06Z", "prereg_sha256": "564543d6eab4eaea2085de9fbc322f550bb2734f9c8d880422ae18c4fd192ad8", "min_effect": "0.20", "min_cases": 40},
+ "contract": {"request_id": "loop_0246b35f8e059568", "contract_sha256": "2a106cfa9687d6d5f431392599ae22c2c2e48b7ba64d0b60e2cd68f927f40740"}
+}

@@ -1,0 +1,64 @@
+run=DRR991597 reads=39840707 spots_asked=70000000 rc=0
+run=DRR991598 reads=41756425 spots_asked=70000000 rc=0
+run=DRR991599 reads=41295883 spots_asked=70000000 rc=0
+run=DRR991600 reads=62157224 spots_asked=70000000 rc=0
+run=DRR991601 reads=41053384 spots_asked=70000000 rc=0
+run=DRR991602 reads=42315939 spots_asked=70000000 rc=0
+DRR991597 published MC38 panel: mutant sites 2 of covered 19
+DRR991598 published MC38 panel: mutant sites 2 of covered 18
+DRR991599 published MC38 panel: mutant sites 1 of covered 20
+DRR991600 published MC38 panel: mutant sites 2 of covered 24
+DRR991601 published MC38 panel: mutant sites 1 of covered 16
+DRR991602 published MC38 panel: mutant sites 2 of covered 16
+POOLED six runs, published MC38 panel: mutant sites 3 of covered 107
+DRR991597 Kras c.34>T mutant reads 0 of 0
+DRR991597 Kras c.37>C mutant reads 0 of 0
+DRR991597 Trp53 c.725>T mutant reads 0 of 6
+DRR991597 Trp53 c.734>T mutant reads 6 of 12
+DRR991597 Trp53 c.508>T mutant reads 0 of 5
+DRR991597 Trp53 c.533>C mutant reads 0 of 5
+DRR991597 Ptpn11 c.1520>T mutant reads 0 of 5
+DRR991598 Kras c.34>T mutant reads 0 of 2
+DRR991598 Kras c.37>C mutant reads 0 of 2
+DRR991598 Trp53 c.725>T mutant reads 0 of 4
+DRR991598 Trp53 c.734>T mutant reads 5 of 10
+DRR991598 Trp53 c.508>T mutant reads 0 of 11
+DRR991598 Trp53 c.533>C mutant reads 0 of 9
+DRR991598 Ptpn11 c.1520>T mutant reads 0 of 3
+DRR991599 Kras c.34>T mutant reads 0 of 0
+DRR991599 Kras c.37>C mutant reads 0 of 0
+DRR991599 Trp53 c.725>T mutant reads 0 of 2
+DRR991599 Trp53 c.734>T mutant reads 1 of 3
+DRR991599 Trp53 c.508>T mutant reads 0 of 4
+DRR991599 Trp53 c.533>C mutant reads 0 of 6
+DRR991599 Ptpn11 c.1520>T mutant reads 0 of 0
+DRR991600 Kras c.34>T mutant reads 0 of 0
+DRR991600 Kras c.37>C mutant reads 0 of 0
+DRR991600 Trp53 c.725>T mutant reads 0 of 5
+DRR991600 Trp53 c.734>T mutant reads 3 of 10
+DRR991600 Trp53 c.508>T mutant reads 0 of 4
+DRR991600 Trp53 c.533>C mutant reads 0 of 5
+DRR991600 Ptpn11 c.1520>T mutant reads 0 of 1
+DRR991601 Kras c.34>T mutant reads 2 of 2
+DRR991601 Kras c.37>C mutant reads 0 of 0
+DRR991601 Trp53 c.725>T mutant reads 0 of 7
+DRR991601 Trp53 c.734>T mutant reads 4 of 10
+DRR991601 Trp53 c.508>T mutant reads 0 of 8
+DRR991601 Trp53 c.533>C mutant reads 0 of 6
+DRR991601 Ptpn11 c.1520>T mutant reads 0 of 2
+DRR991602 Kras c.34>T mutant reads 0 of 0
+DRR991602 Kras c.37>C mutant reads 0 of 0
+DRR991602 Trp53 c.725>T mutant reads 0 of 6
+DRR991602 Trp53 c.734>T mutant reads 6 of 9
+DRR991602 Trp53 c.508>T mutant reads 0 of 2
+DRR991602 Trp53 c.533>C mutant reads 0 of 3
+DRR991602 Ptpn11 c.1520>T mutant reads 0 of 9
+POOLED six runs:
+   Kras c.34>T mutant reads 2 of 4
+   Kras c.37>C mutant reads 0 of 2
+   Trp53 c.725>T mutant reads 0 of 30
+   Trp53 c.734>T mutant reads 25 of 54
+   Trp53 c.508>T mutant reads 0 of 34
+   Trp53 c.533>C mutant reads 0 of 34
+   Ptpn11 c.1520>T mutant reads 0 of 20
+ATAC_SCORED

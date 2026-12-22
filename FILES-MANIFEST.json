@@ -1,0 +1,746 @@
+[
+ {
+  "path": ".gitattributes",
+  "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+ },
+ {
+  "path": "README.md",
+  "sha256": "dbe45dd623933f2c9b2cc4bab6036599a42b4487c21b46e0ce7e3d6ba2654564"
+ },
+ {
+  "path": "code/align_check.py",
+  "sha256": "86f6ab27423644194c9b3e22a2e4055519e9d64221376875c02794bce3f6df30"
+ },
+ {
+  "path": "code/audit_depth.py",
+  "sha256": "19c65e7bb39e5b4d8bce661c4e083c527a2f153b2aa294b02ded5a846fb6148b"
+ },
+ {
+  "path": "code/build_driver_kmers.py",
+  "sha256": "55ff433dbfba367c2d0a257438c3a3f538ee2fc527bedf8a7c3c8610d40041c1"
+ },
+ {
+  "path": "code/build_kras_table.py",
+  "sha256": "099d82427a7d65e88f86d46c16a50b72761348ea1bb4bb4192e4b21bf3f40e7c"
+ },
+ {
+  "path": "code/build_panel.py",
+  "sha256": "012f211533fda0ad0d0c104c66bfc704eedf07e2ce70338174b6e9ec84bb92b4"
+ },
+ {
+  "path": "code/cell_line_panel_identity_adapter.py",
+  "sha256": "d0fea6b1cf5eea1f41a7afd96c985c7da9d63904dd3cfed23d8e945fe5da9006"
+ },
+ {
+  "path": "code/chronology.py",
+  "sha256": "96051689103b4207baa083c8b654162ac0c72be71bf0450658ee16e55e29c052"
+ },
+ {
+  "path": "code/count_run.sh",
+  "sha256": "d6d68019c50f0dedebef8ff78dc1195beeb1c834670353d0051bfa38492b6240"
+ },
+ {
+  "path": "code/count_run_ena.sh",
+  "sha256": "526a3e35ca02cb407e0ae7e7a031c091850876c35730dc7a6dfede0e9e464103"
+ },
+ {
+  "path": "code/country_certify.py",
+  "sha256": "dbb1e4b66470e1aa6b1c30cb166117ee58fe21fb8f5f21885139ce2072c0f84b"
+ },
+ {
+  "path": "code/ct26_pilot.py",
+  "sha256": "29c249f80fd5af9148624be33f459b442472fda40880d0c691ebbccd35564bdb"
+ },
+ {
+  "path": "code/dna_in_projects.py",
+  "sha256": "9be38df8e6db69a845092e89a6a4c35e17b9e3413f6d6849b3be2c347ca82cd0"
+ },
+ {
+  "path": "code/doc_replace.py",
+  "sha256": "05778eaba146e22543635ab15a815d76f7bbbb47a7261aacf57d3c81af1c1d08"
+ },
+ {
+  "path": "code/driver_calls.py",
+  "sha256": "7af3708cdf5cfad90554785aa307b6601b41aa26ccfcd13649c878f57825ef6e"
+ },
+ {
+  "path": "code/driver_sites.py",
+  "sha256": "bd0372eeabd83cedfd96f3e957b31c487c366572cf8887c1e4cdb74a51f9a21a"
+ },
+ {
+  "path": "code/driver_summary.py",
+  "sha256": "ae38e133846f95948c49b4ebd3584144f282726d0502d04a89101b3a0b142e06"
+ },
+ {
+  "path": "code/driver_table.py",
+  "sha256": "b6dbd718ac6161cadb62f7d86df842a11afd354ca7abaf97c7946759910e1573"
+ },
+ {
+  "path": "code/final_assignments.py",
+  "sha256": "fbc0165a265eefdf8ab93a91e2ce69a43dd2c8c2e0036745cf8be3e31d0ef890"
+ },
+ {
+  "path": "code/g12c_marks.py",
+  "sha256": "5fe94c0ab1a178576ed2ba69b779dfa382b38eab6266a893d6e3ac757d66c6ea"
+ },
+ {
+  "path": "code/kras_haplotype_summary.py",
+  "sha256": "4a737299f1462e60b8e4e61d5f17829a19c214ff97fe3b852bbd1ae922858a3e"
+ },
+ {
+  "path": "code/kras_haplotypes.py",
+  "sha256": "8d4519d678d4e463430f2ed155d7e8d808699c148c02926a61d46b89de9eadf1"
+ },
+ {
+  "path": "code/lacking_sixteen.py",
+  "sha256": "88fa13c497df8b6b15555e61f1e1e8ee6fa5df2849b041e00d7bf43c23239b88"
+ },
+ {
+  "path": "code/lewis_check.py",
+  "sha256": "44551ae9c6cccfccfd0e7c3ee84a23320b6402b4f94618332b6d5a8b4a054f88"
+ },
+ {
+  "path": "code/make_figures.py",
+  "sha256": "9f11af269ff5306c891fd2f1a88ae09ce6712aea6840f3cc11f45a2f4b1bd571"
+ },
+ {
+  "path": "code/make_patterns.py",
+  "sha256": "e30467adb286995930ef19ed2583fc6d9829e6d2d59cd31d51647a914c565183"
+ },
+ {
+  "path": "code/make_preprint.py",
+  "sha256": "a09280e840ce29339463514b10e548e90244c4a909adaba4414cfdf7ae8faa80"
+ },
+ {
+  "path": "code/mc38_kras_g12c_adapter.py",
+  "sha256": "62a6274681eb3c710d49beb138b533c1508b4b4f49904d9ea05d9bbaa8dd0430"
+ },
+ {
+  "path": "code/normal_runs.py",
+  "sha256": "a45f3b556a13d1c9c887e55ffc51ac4683e5402adcd26013ffe3a9ad53747768"
+ },
+ {
+  "path": "code/panel_sites.py",
+  "sha256": "6cec594f572b34dd39d2d1ed97afc8cdb06517260f198e413372a42f55406a82"
+ },
+ {
+  "path": "code/papers_all.py",
+  "sha256": "943a8e61bdfb8b1af8e4251c873415447b3cfe7c98a8d11e780c40226f72b333"
+ },
+ {
+  "path": "code/papers_summary.py",
+  "sha256": "1dac1b53665ba27bf1b43aacea4661bc46ff656b73ab4567a1babe3d58698d63"
+ },
+ {
+  "path": "code/peek_xlsx.py",
+  "sha256": "987ca765e106114d65bbf0debe926cf132ba79030fd67a69ec07ed50943d3138"
+ },
+ {
+  "path": "code/refresh_paper_calls.py",
+  "sha256": "5f173fa88e452f5f39193021895b7d0aaeacb58a5d24418fe4d53f9f865440f0"
+ },
+ {
+  "path": "code/remote_calls_all.sh",
+  "sha256": "469fa016756855444d71fec3bf5c43bbbe63ccf94a6b9cf32f63d2cee0bb78e2"
+ },
+ {
+  "path": "code/remote_drv_all.sh",
+  "sha256": "c967c15e0119e05f1cd6510cd08225766fc0ab74e2b8e5f3ccec0a3730709a64"
+ },
+ {
+  "path": "code/remote_file_times.sh",
+  "sha256": "bd316e333c7ef9e4a8d13cfb66531cc7a494d3c612f57a8b50d82a2d7e44b166"
+ },
+ {
+  "path": "code/remote_queue.sh",
+  "sha256": "0b82c1af6a15007ba214070bffbde0f3904b3e75b1b961e92bd7e5a8d4e3b79e"
+ },
+ {
+  "path": "code/remote_queue3.sh",
+  "sha256": "09640bf2ef01f33c2dc5db8559fefe36244829280a9ef1230acbeed3d8439715"
+ },
+ {
+  "path": "code/remote_queue4.sh",
+  "sha256": "d458a0d8953de4ae41a2d9a71428c41353aaa1d7bf2a7c992ff9f9cb3f1efa5f"
+ },
+ {
+  "path": "code/remote_queue_atac.sh",
+  "sha256": "628c6b2138c364c52eefa88b00585da0d1b35bcee13f4cc932b6bd85656224f1"
+ },
+ {
+  "path": "code/remote_queue_ct26.sh",
+  "sha256": "89600c72eccf78b42e092a752b5e64e8cab4afbb0772834bc6e59f4cabb684ac"
+ },
+ {
+  "path": "code/remote_queue_ctrl.sh",
+  "sha256": "6a9109e6baf443d231852d966798bd95f43959a1f377311bd65755142d2a50d7"
+ },
+ {
+  "path": "code/remote_queue_deep.sh",
+  "sha256": "9772e8dd8f765f2b6b0127a6d26849f31389c2e891c74a059e696889e962d492"
+ },
+ {
+  "path": "code/remote_queue_dna.sh",
+  "sha256": "0d5664c1434be0dfa80a5d2f4af77216969a8cd5a331246bc204ca288608c6c5"
+ },
+ {
+  "path": "code/remote_queue_normal.sh",
+  "sha256": "93797a030947df16fdd4014fe0aafff1462df990ffb292cf7dbdbde29fa15322"
+ },
+ {
+  "path": "code/remote_queue_rest.sh",
+  "sha256": "1ec2e7340941c9481bfb60073bcb95e42cf6c7eb04fbce5aa9825057082f338c"
+ },
+ {
+  "path": "code/remote_queue_review.sh",
+  "sha256": "361e3f9f4ee04cf31752f73660cf707e5cb4db2cb9626a118f84177afc59d697"
+ },
+ {
+  "path": "code/remote_queue_sex.sh",
+  "sha256": "19d6ac8641959167c8e138ce55addf7fe6513dcfe9f1095846ff7d1205d50380"
+ },
+ {
+  "path": "code/remote_score2.sh",
+  "sha256": "277f57c53d21b4b0b97585395731776778bbe1dc2e1de11fb1a662f0ef3ff52a"
+ },
+ {
+  "path": "code/remote_score3.sh",
+  "sha256": "86c357c7d573e2edf68ffdb0130fefd037ad2b4713a63e834f87b756a8c49d9e"
+ },
+ {
+  "path": "code/remote_score_atac.sh",
+  "sha256": "a7ea10227123b70e95668a0249a5e6c67b5241728e87a63bcd78c4fca8a8ed26"
+ },
+ {
+  "path": "code/remote_score_deep.sh",
+  "sha256": "b0690b9358145e5581d0eae6f2475f146e4ffb6f11e6f946727235cdd390f57e"
+ },
+ {
+  "path": "code/remote_score_dna.sh",
+  "sha256": "3699e3b4a7d9e24eb2f8bca53180ba2f3fe078d90df247fea393fd05fa0a291c"
+ },
+ {
+  "path": "code/remote_score_rest.sh",
+  "sha256": "d3d0703caf25d2ba7cc6de80a2ec72687e0825b375e4494eef43926c0c2657fe"
+ },
+ {
+  "path": "code/remote_step2.sh",
+  "sha256": "1bb72f0f9a59dc880148b24cd7a373a435ee78a32c7520380c222d2c914a4620"
+ },
+ {
+  "path": "code/remote_step3.sh",
+  "sha256": "4db03aa95aa1865984f9951fb6c858db4c5db8e0a07484585b4353a19bb6bbd3"
+ },
+ {
+  "path": "code/remote_step4.sh",
+  "sha256": "7730095028519a5aa6a309d5726dc0d48d5551aa3b1e5f3d2d99d869e03ac2dc"
+ },
+ {
+  "path": "code/replay_numbers.py",
+  "sha256": "3ba60abf9753ca101415a8af9238d673a36c8c82f2e4f72546bc1c30583e16e9"
+ },
+ {
+  "path": "code/reselect.py",
+  "sha256": "b912c632db1a5d619f009d36ff5cab453142f33b9c1f7308708e03fb655c7d86"
+ },
+ {
+  "path": "code/review_checks.py",
+  "sha256": "e740ce4eabe8e47d6469f44cf05adb83e5f6f63ebf5f319353dfe6ea2fa7526c"
+ },
+ {
+  "path": "code/review_checks_lib.py",
+  "sha256": "9f7b6b0a2b3f3272323e389bb40a2e9e18daa446c3292cb4e32936f05dff0de9"
+ },
+ {
+  "path": "code/robustness.py",
+  "sha256": "ecf51b0217efc134836f58dc068c725bddb82c39103080b103b698bdd0847e00"
+ },
+ {
+  "path": "code/schrors_overlap.py",
+  "sha256": "83c73f4d281bc609e8682659e1fc655cc4eeff41219a707910da8fa1737c410f"
+ },
+ {
+  "path": "code/score_runs.py",
+  "sha256": "b99ffdc1fbba4264796dce2d31db75bab086f45b4b7afe8eb7f7fcc457bf1f31"
+ },
+ {
+  "path": "code/second_run_check.py",
+  "sha256": "f6a44cf7937844228532d51fa22c8b165f216b401b8166137040f585bcecaf30"
+ },
+ {
+  "path": "code/second_run_notes.py",
+  "sha256": "294ab6c1fae43f6aa4bfb0e9a75b36501cc12bde842cf38543b08a24b5cbc38d"
+ },
+ {
+  "path": "code/section_replace.py",
+  "sha256": "8bfb9683b6ea194ddda599851d1bd1fdcc7d9793efb6d1f921c3a93e9b694627"
+ },
+ {
+  "path": "code/select_dna.py",
+  "sha256": "2559642f266214d6d93d5591ba620f69fe9644c98c0d9cffd5a971c3096826a0"
+ },
+ {
+  "path": "code/select_rest.py",
+  "sha256": "8b184ff1f59a7a09f2799f3f9e88ca76abc1cabe98ae1c89643e8f54a5f9f7d2"
+ },
+ {
+  "path": "code/select_second_runs.py",
+  "sha256": "7025141ef82288031cabb483d6a34c265bafd0db381251e95e1eff73e435c827"
+ },
+ {
+  "path": "code/select_studies.py",
+  "sha256": "e937b7fcfc5f7a710836d3d0ee984301d8f7e65b7d5e57cc7d6d0ca8ea3007c0"
+ },
+ {
+  "path": "code/source_sentences.py",
+  "sha256": "005f7d6c6941fbc1132bb498c40912637b7653b1921771174b4b479a793ef57a"
+ },
+ {
+  "path": "code/study_country.py",
+  "sha256": "5fa1e1fbf36e89db987db08f631ed768406566a1b0468245f1d7358aa3227a38"
+ },
+ {
+  "path": "code/study_papers.py",
+  "sha256": "125abb0469d422b3896ec6848ed6c57d203cc52d631a303aaaf8aa99f9ce078c"
+ },
+ {
+  "path": "code/study_papers_epmc.py",
+  "sha256": "01770af41b964fa6bcb47e7d5dcff96ac12454aa0ad8a412bec5aa8c144cfeca"
+ },
+ {
+  "path": "code/study_papers_geo.py",
+  "sha256": "0fff7362216c361cdb8b18d4aaeacff6841225e478c4fdd2d8de26150829361d"
+ },
+ {
+  "path": "code/three_way.py",
+  "sha256": "0a5065bd12e8e4307211a99b7d021abcb4892f99f2bf9a11317603eeb2a8ad61"
+ },
+ {
+  "path": "code/tumor_calls_all.py",
+  "sha256": "a027462ac54d5bac45630b9fc4a13e9eda1f2698dd5c624c4223e2330d44c4f1"
+ },
+ {
+  "path": "code/tumor_share.py",
+  "sha256": "4da9f98e7648a6cdfbfb14989508200d0f35d587c419e9e47724a841533a102e"
+ },
+ {
+  "path": "code/verify_refs.py",
+  "sha256": "a4c267c840314392c94483205fd3c2ae6ff167b1930408832a95a4bf293df416"
+ },
+ {
+  "path": "code/verify_signatures.py",
+  "sha256": "60c43e603c6630e376ae77acc2aa4deb1a996f94897f9c9fbcd117882999cc96"
+ },
+ {
+  "path": "docs/MANUSCRIPT-DRAFT.md",
+  "sha256": "1613b04eaf11392c0211df9ca13e0aed4976e6988e0645aff299871172772ccf"
+ },
+ {
+  "path": "docs/figures/figure1_mutant_fraction_per_study.png",
+  "sha256": "4e7af7796290309b960d8af6c965e7872bc7b2a5d40fc971fac247395b5e095c"
+ },
+ {
+  "path": "docs/figures/figure2_tumor_by_deposit_year.png",
+  "sha256": "09c79c69f4161a20cd3f735339febe9c01cc29f563cbb4c8efe5d2bbbeb67e28"
+ },
+ {
+  "path": "docs/figures/figure3_defining_changes_per_study.png",
+  "sha256": "a3ae57aa53075b5c9271fa5c0ef2997e19952741246ac0ecb1b9c8b0b4e374c4"
+ },
+ {
+  "path": "docs/figures/figureS1_all_readable_studies.png",
+  "sha256": "19d904567018c4ff4cdfe05c88e169312f9b250fd807cf304d86b17f65003cd2"
+ },
+ {
+  "path": "frozen/SHA256SUMS.txt",
+  "sha256": "18e5fdc21aa1948fe29cde86bd0f3c0718973b92b4ec05f4b221382e7823aadf"
+ },
+ {
+  "path": "frozen/align_check.tsv",
+  "sha256": "d84e5ffd07ac68e1e74ed320cc790bd58b088878f9be04169c09d280525d9240"
+ },
+ {
+  "path": "frozen/atac_dna_summary.txt",
+  "sha256": "f400c5addc1262080f7a1831b27d0093199e180cf92e1bfc603dfde1876ed87f"
+ },
+ {
+  "path": "frozen/case-counts/kras_161_240.csv",
+  "sha256": "26f8a595d6a0d17462458005c981575901aec2b6b90a2f00a1f8369f4c6cb203"
+ },
+ {
+  "path": "frozen/case-counts/kras_81_160.csv",
+  "sha256": "be1c1b6f36e445f3635b6ff2b67e07555dce05ddcfe943543ee27ea91d607405"
+ },
+ {
+  "path": "frozen/case-counts/kras_dna.csv",
+  "sha256": "16d0be2c719377ffb2a02659e97495356cd321898b4a2759c4c4f6ff3314b9b2"
+ },
+ {
+  "path": "frozen/case-counts/studies_161_240.csv",
+  "sha256": "1399fafcd2a32b3b5fa49231da91320e6ebab5c62fd4e76f1ad0bc86b742b66d"
+ },
+ {
+  "path": "frozen/case-counts/studies_81_160.csv",
+  "sha256": "f89e4b2f75bfaf1e848130480108cfc090afb3daea3d2495650c0768050d68eb"
+ },
+ {
+  "path": "frozen/case-counts/studies_dna.csv",
+  "sha256": "dc6a5d9952f9ba50579fee056155662fec7509da62484ddfb7cbe195b1c72af3"
+ },
+ {
+  "path": "frozen/case-counts/studies_first80_first_pass_mixed_depth.csv",
+  "sha256": "182ee4fa9be92b957b3c41daa1c901742cfaee55a84c583129c9c463d6335506"
+ },
+ {
+  "path": "frozen/case-counts/studies_first80_fulldepth.csv",
+  "sha256": "ac95a4e130208768f32ccae17425e2b90981295c5a2041fa0ed1ebb42f0e7bb7"
+ },
+ {
+  "path": "frozen/case-counts/studies_rest.csv",
+  "sha256": "2f69c9961955a601f52f1fa7ed27ad1c3d3f0d74425fc1dc8ace86fda49dd2c8"
+ },
+ {
+  "path": "frozen/case-counts/three_way_81_160.csv",
+  "sha256": "ef1c324e2cc126392e7aa93e73123516db2000cca11e216d8277c68bf8b3e1b1"
+ },
+ {
+  "path": "frozen/case-counts/three_way_first80.csv",
+  "sha256": "f849d806d7a076e742f99c56d1bdc7d23a131e5ef60f28cde6aaa55a42265c0d"
+ },
+ {
+  "path": "frozen/case-counts/tumor_calls_240.csv",
+  "sha256": "222684db2a37a16d27f6cc8fdc093826f58d11a5d397dd5d5cbc55e8e5b2d38c"
+ },
+ {
+  "path": "frozen/case-counts/tumor_calls_dna.csv",
+  "sha256": "95f5abaa7f846ad5d954eaf192ede2f9ad44d52fa836badcaef0552c96690e39"
+ },
+ {
+  "path": "frozen/case-counts/tumor_calls_rest.csv",
+  "sha256": "6057f420e186f580eb99dc9f38c6906bfbd07ea65cbcb11696ab480747536714"
+ },
+ {
+  "path": "frozen/chronology.tsv",
+  "sha256": "c9bce5550b378a059372f1e6890a6a85ff1caa4fd266f4d22c19b61cdf520482"
+ },
+ {
+  "path": "frozen/chronology_summary.txt",
+  "sha256": "7a36fc13eebf37fad84f4485c9d30b0275d362d4b59b1a7736ccec77b5eaa8de"
+ },
+ {
+  "path": "frozen/control_sites.tsv",
+  "sha256": "7070b873d2e51dec4c7901277027a8db14800b61929ac9b71a554468253ce282"
+ },
+ {
+  "path": "frozen/ct26_five_sites.tsv",
+  "sha256": "38dceddd16dffb48bd03d45cb8fb3e919af2c65858355316c91bf9593c030d7d"
+ },
+ {
+  "path": "frozen/ct26_pilot.tsv",
+  "sha256": "05ae6acb9d09c95ffa6cd4fd79a8bd9c10c7b55422887c6260c2037173af4ddc"
+ },
+ {
+  "path": "frozen/ct26_pilot_sites.tsv",
+  "sha256": "d6b06bb6ef751db8c11fb39bcb72bd18aaf62f03a526258bd1852a4557047f29"
+ },
+ {
+  "path": "frozen/ct26_pilot_summary.txt",
+  "sha256": "4cd43367464f25022fadfb0f8e5d71f2c9fa1841a2bfc1e84f25ee471fb2af9d"
+ },
+ {
+  "path": "frozen/dna_in_g12c_projects.tsv",
+  "sha256": "61f735d3030a22fff9f0978fa89f0de8afcd254a3c492498571e24f1d5766930"
+ },
+ {
+  "path": "frozen/dna_summary.txt",
+  "sha256": "ce7e7e45c2526a8e9edad0b85b22bb7cd5250f45552bc1969b41be92f917972b"
+ },
+ {
+  "path": "frozen/driver_calls_b1.tsv",
+  "sha256": "3f5c8a8c0f0c2a153bcede60f9d6ad1f6ef62dfc6aafc84163637feaf099796e"
+ },
+ {
+  "path": "frozen/driver_calls_b1_all.tsv",
+  "sha256": "34800a86d619c0eb7af2c85dcb4c733315eed9310ae01551ff371318dbbc554a"
+ },
+ {
+  "path": "frozen/driver_calls_b2.tsv",
+  "sha256": "9f177d62a131cd4302a97cef4179d182ef6074ab14e3e5641b8639198045d3cd"
+ },
+ {
+  "path": "frozen/driver_calls_b3.tsv",
+  "sha256": "1466746d846354590926278e1c63f478f4b9422026de48b8df55d4ab1a2b4c14"
+ },
+ {
+  "path": "frozen/driver_sites_b1.tsv",
+  "sha256": "eee52bb9587c8f8dd72a8ce426979b04784889b38f8ad264b1ad76bf36652c59"
+ },
+ {
+  "path": "frozen/driver_sites_b1_all.tsv",
+  "sha256": "422ed73e9ef12805ef930c08007d8aac2229ebc583eecaa5012b133822cca27d"
+ },
+ {
+  "path": "frozen/driver_sites_b2.tsv",
+  "sha256": "988152aeb39926a874e18b4263967a9fef0ad1251ea4dedfb01005b24ace6c27"
+ },
+ {
+  "path": "frozen/driver_summary_both_batches.txt",
+  "sha256": "98103b9b89a3b48cd16331dfba4a12e69653b2cb57e9144deb7ac861cca7d02f"
+ },
+ {
+  "path": "frozen/final_assignments.tsv",
+  "sha256": "5e3521c738a17d66ba8c9cace3be75a331c46299b17cb7d4183c8da74c883187"
+ },
+ {
+  "path": "frozen/final_assignments_summary.txt",
+  "sha256": "d48a384653050521342479b64ed7ad5e8774961c358289cbff94a9a075472980"
+ },
+ {
+  "path": "frozen/g12c_tumor_marks.tsv",
+  "sha256": "7a45672d3237013a0ba146fc62c1aac75c7e3adf42ab5936a3a0bb92d20d93b9"
+ },
+ {
+  "path": "frozen/g12c_tumor_marks_summary.txt",
+  "sha256": "f036d60a7fdba8a46cf2c287b51a7918fe60e73ed6e3675448e596c9d7243840"
+ },
+ {
+  "path": "frozen/kras_haplotype_summary.txt",
+  "sha256": "4841df5c0ab2e8a88283adb14ae21a87e11f08ee24f952c720bddb179043e3b1"
+ },
+ {
+  "path": "frozen/kras_haplotypes_b16f10.tsv",
+  "sha256": "bc137252e8b2fa0aab1136c07e7ec0d366fd3d92334249507372f1997fbc4787"
+ },
+ {
+  "path": "frozen/kras_haplotypes_controls.tsv",
+  "sha256": "13236534f8106fb0ca4360420292cf392e202c6a87345404f62f57d855047492"
+ },
+ {
+  "path": "frozen/kras_haplotypes_ct26.tsv",
+  "sha256": "3a351f771880c1429eb758c3934de930f085f1437bd92564a046d4ceb555011e"
+ },
+ {
+  "path": "frozen/kras_haplotypes_mc38.tsv",
+  "sha256": "4e340db519d03b144df5d9c429542170bfee063f5d79c241aa58739a38ad5d66"
+ },
+ {
+  "path": "frozen/kras_haplotypes_second.tsv",
+  "sha256": "da1d9e1143e4019164796c8575d54fb194a660d44b85319b2a65c41a74f27710"
+ },
+ {
+  "path": "frozen/lacking_sixteen.tsv",
+  "sha256": "1f659d8877ea15bb06f1277c9933e8118cc718e3ddea088efbac485676625e12"
+ },
+ {
+  "path": "frozen/lacking_sixteen_summary.txt",
+  "sha256": "43189e366559c948f0338f19cded322290874f5caa74bd3000b4e8e7c4f946c9"
+ },
+ {
+  "path": "frozen/lewis_lung_check.txt",
+  "sha256": "8d7d8248ecf78b131ff1293df620f8c3d59657d6d074770bbc3a631abf3ce466"
+ },
+ {
+  "path": "frozen/panel_downsample_49.txt",
+  "sha256": "6bca78a491ade5cafd4c17323e2fa334109f68ec4f7638090be95fe814a0a54d"
+ },
+ {
+  "path": "frozen/panels/b16f10_castle2012_validated.tsv",
+  "sha256": "fab32743d75a7e980ecd9883cbeba820e13033b883734f64aec577cd764734d0"
+ },
+ {
+  "path": "frozen/panels/b16f10_kmers.tsv",
+  "sha256": "2d0a520ef70425bc694bea0b9bb858f898b975be13afa28c28f578fac23d20cc"
+ },
+ {
+  "path": "frozen/panels/b16f10_sites.tsv",
+  "sha256": "2f9ef53b277f4fc27c73f8638107d57aa79425dc08bfcbcc970be2c1b3a477e2"
+ },
+ {
+  "path": "frozen/panels/driver_kmers.tsv.gz",
+  "sha256": "a5cbd25e86e0abc41a2b3098cdfb2ea584edae2e823d64cc6658c8510fbb8071"
+ },
+ {
+  "path": "frozen/panels/mc38_kmers.tsv",
+  "sha256": "aca51d267d0e83ea66e2d90f0d16ea985087457efc8fb4b7eca6b8b4b9510161"
+ },
+ {
+  "path": "frozen/panels/mc38_sites.tsv",
+  "sha256": "73cdf5104fc85be35f0b1ff169837517a259d8d1df0cc43cdc3621a17e1a1b85"
+ },
+ {
+  "path": "frozen/panels/mc38_sites_schrors.tsv",
+  "sha256": "dc1cd7c10925e19e889bcb6f041d5a9135b8de0c04f11c6474f2528a73edd427"
+ },
+ {
+  "path": "frozen/prjna1005920_four_runs.tsv",
+  "sha256": "41e1a360105fc6d864c3224fbb77547a7d76c6d2d6e4347c0a3d469de761443e"
+ },
+ {
+  "path": "frozen/prjna1226250_four_runs.tsv",
+  "sha256": "40fea7f65f20ae740bc2f030636f9ead37cde3b9a9c52be3fcb95289095f6dc6"
+ },
+ {
+  "path": "frozen/reference_check_pubmed.tsv",
+  "sha256": "92c22ce13980528e122595e3d04170402ec601713d13f127acf77884fa9ba7ce"
+ },
+ {
+  "path": "frozen/replay_certificate.txt",
+  "sha256": "83d366ddb8a667c5fa81da8182d0a2b2f7c24b62e4bace218eb866a29d6262c0"
+ },
+ {
+  "path": "frozen/review_checks.txt",
+  "sha256": "9ea785087e82ab98f642b2a412aaa1cbd05865589374351fde30c7cdc75cf4d7"
+ },
+ {
+  "path": "frozen/robustness_81_160.json",
+  "sha256": "0c3148ec4fc0b11e0acbec557183e9be144014046a3f3aade63c870933b3096f"
+ },
+ {
+  "path": "frozen/robustness_first80.json",
+  "sha256": "8a92293497496b63cf846d156caeee613d8fd90f9b2568d457eb819006dcfa81"
+ },
+ {
+  "path": "frozen/second_run_check.tsv",
+  "sha256": "747a6441c83085d76b4e2116279aa07c487028b864f92622c3fd0dc8ec2e5abd"
+ },
+ {
+  "path": "frozen/second_run_no_call_notes.txt",
+  "sha256": "8f4f11ea3039f79b9142dc35e08dd2dbfcaf69e335b57a4d4065d4d4703eab2c"
+ },
+ {
+  "path": "frozen/second_run_panel_calls.tsv",
+  "sha256": "96c33085031d539324a227af6d17b13b16803ecc8db049ade009158054104bdc"
+ },
+ {
+  "path": "frozen/second_run_summary.txt",
+  "sha256": "368d2d092f5f2021909e436987c2a9de410214f3c44f7338db5b03c94c5aac66"
+ },
+ {
+  "path": "frozen/second_runs.tsv",
+  "sha256": "c4594a4660a73b0b323a8a8eabe31fd6f91c92a7e3d6dff01d654cf0e99b32c2"
+ },
+ {
+  "path": "frozen/server_file_times.tsv",
+  "sha256": "24dbeac61612be9f6bc4b19bba9159331f50931d6689bbeb2369e518d95621dc"
+ },
+ {
+  "path": "frozen/signature_check.txt",
+  "sha256": "50c26a68bbec6c43153ca3bdcd54824ebb966f05267d0679c8b7c09d080c2a3f"
+ },
+ {
+  "path": "frozen/signed/loop_0640c54d97f062dc-dna-refused.json",
+  "sha256": "0e3d57afeedc4fa7b6981b37a2fffbbc882b710c385a1b23e686bd31f9b723e2"
+ },
+ {
+  "path": "frozen/signed/loop_0f5e1b5ac53f12f1.json",
+  "sha256": "70cdddeb936fb290903583d4df6e6b8aa5327d7c64b2111a8372fda5a34aadee"
+ },
+ {
+  "path": "frozen/signed/loop_4954fb9d7cbe318b.json",
+  "sha256": "99879e6f45ffc221561bf0cf65a9c0aba36c737e7daa4c45e38cdce25f20163b"
+ },
+ {
+  "path": "frozen/signed/loop_659fdd3831a59741.json",
+  "sha256": "88de1970ca518cb0332985f0ca06c3c738709f04e26d5302d697bd22ea6bce0a"
+ },
+ {
+  "path": "frozen/signed/loop_789bdc3f12ff62cc.json",
+  "sha256": "6dea383bdb702c7801e285f116b910a5c9873871a446d55146a59f2b48f8be8d"
+ },
+ {
+  "path": "frozen/signed/loop_dd1482f4c78f4478.json",
+  "sha256": "3cfbe434550425304cdbffe6d1eaa1ffca4647f2f8df92790982483d5b3ea397"
+ },
+ {
+  "path": "frozen/signed/signer_public_key.json",
+  "sha256": "86d59701ceac543f549c8b5c5c9b804358b331b9a93d4c2b1ed1ceb5691289c8"
+ },
+ {
+  "path": "frozen/sources/castle2012_supp_table2_figshare39840987.xlsx",
+  "sha256": "cb02ea222b3079c9582542b806c4362cce79b968c3608adf5edbb450f2f386a0"
+ },
+ {
+  "path": "frozen/sources/schrors2023_fimmu_1102282_table_S1.xlsx",
+  "sha256": "bdc5b69a30bb35225aee51a12a72379def0a22b0e379224c4c4f39f6240db7bd"
+ },
+ {
+  "path": "frozen/sources/yadav2014_nature14001_supp_table1.xls",
+  "sha256": "12a5e62042c32270e94ca32977840d4a8f37643525c4cbca2444a300bb019010"
+ },
+ {
+  "path": "frozen/study-lists/final_studies_b16f10.tsv",
+  "sha256": "75499b4bab414fe97811e0e7756a6b4e69bea868455849c834cbfa6750fb990a"
+ },
+ {
+  "path": "frozen/study-lists/final_studies_b16f10_81_160.tsv",
+  "sha256": "3cd322edf1c72a327cd68a88779a74cf17dcd0b4aa0255f27ec8cb506abad4a0"
+ },
+ {
+  "path": "frozen/study-lists/final_studies_mc38.tsv",
+  "sha256": "ef2955fbc03f76d168c7428caa6a1f2e04315032da43fcb2d432c1d38f4af4a3"
+ },
+ {
+  "path": "frozen/study-lists/final_studies_mc38_81_160.tsv",
+  "sha256": "c20df16e707070797f41643a7f20b143e06904e04748e3e25ac93da24373a8e9"
+ },
+ {
+  "path": "frozen/study-lists/final_studies_mc38_dna.tsv",
+  "sha256": "3c6ea7bffcf9439b98f8c2eb4b4c8db39830ebae093ed3d910106e29aae15e9e"
+ },
+ {
+  "path": "frozen/study-lists/final_studies_mc38_rest.tsv",
+  "sha256": "59acf94f99a70edb4daf6b0cae5d4afd42fdf649df0fd84802932210d187a9e2"
+ },
+ {
+  "path": "frozen/study-lists/normal_runs.tsv",
+  "sha256": "c5c2afc41281e46ea1955733458ff6f65fd9e939c40101fa72a9f77e3d9463d7"
+ },
+ {
+  "path": "frozen/study-lists/studies_b16f10.tsv",
+  "sha256": "273766d1e8ac62027cb2512c9c5d3b01ef2e362799b44d51e3e1fa100cd1fce1"
+ },
+ {
+  "path": "frozen/study-lists/studies_ct26.tsv",
+  "sha256": "5e5e55c50a603844873e12a65e28fb4724697d14a5b2d281cc1c0849b452a3f4"
+ },
+ {
+  "path": "frozen/study-lists/studies_mc38.tsv",
+  "sha256": "a5e0ea8f3a45d2753c3298c138da8233ebdd4119b8ebe17817fbb3ab0bfcfe2e"
+ },
+ {
+  "path": "frozen/study_country.tsv",
+  "sha256": "f49960651e23db55b9c261778b46137e29865920587a75e237214da0121a7947"
+ },
+ {
+  "path": "frozen/study_country_summary.txt",
+  "sha256": "94a06b451f8b870425de43c50f01ddb6788aba8a4949dcf92eeb148c96e50b4d"
+ },
+ {
+  "path": "frozen/study_tumor_calls_240_papers.tsv",
+  "sha256": "12618ca22245ceaa37817372413282d89a1b8ff2b2c8e84890dd9d8041c16fc4"
+ },
+ {
+  "path": "frozen/study_tumor_calls_rest_papers.tsv",
+  "sha256": "35635a0dc96f716dc9e6757940a6affbb9df412b30efc36d99b28269dfe8b6d1"
+ },
+ {
+  "path": "frozen/tumor_calls_240_summary.txt",
+  "sha256": "773a1fd630fe1612becdcc3d9cc72d21d118ecdf0dac5f4681994813c21d7708"
+ },
+ {
+  "path": "frozen/tumor_calls_rest_summary.txt",
+  "sha256": "0530e777a98c955979e74ca9ef095c9bfa426667439a538819851e7e862f9fcd"
+ },
+ {
+  "path": "frozen/tumor_share_mc38.tsv",
+  "sha256": "aac4bb2f5e1b6fc9f0b89ea61a83682b9b450a988a153b3652094456f3d25d06"
+ },
+ {
+  "path": "frozen/tumor_share_other.tsv",
+  "sha256": "affe101540b012034268a99da4d72622235eec6954a6e3a642cd8541b4e61a4c"
+ },
+ {
+  "path": "frozen/tumor_share_summary.txt",
+  "sha256": "7a9b09da23411e1618ab740b69cd4ea6d20987e7aedee8016869f99d1b2be975"
+ }
+]

@@ -1,0 +1,5 @@
+sample	run	mc38_panel_mutant	mc38_panel_covered	b16f10_panel_mutant	b16f10_panel_covered	trp53_r270c_mutant	trp53_r270c_reads	kras_window_reads	kras_window_reference
+MC38-P-1	SRR32418657	1	111	3	45	196	285	34	34
+MC38-P-2	SRR32418656	1	112	1	45	235	356	26	26
+MC38-LM3a-1	SRR32418654	0	112	3	45	254	371	39	39
+MC38-LM3b-1	SRR32418651	1	112	2	46	216	333	34	34

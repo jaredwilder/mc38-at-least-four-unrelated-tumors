@@ -1,0 +1,41 @@
+study	run	kras_window_reads	reference	V8M+G12D	balbc_apc_sites_of_3	call	sample_text
+PRJDB43390	DRR1205539	20	0	20	3	CT26	CT26_WT1 (CRX1035207) | CT26_WT1 (SAMC3547745) | missing | sample_name=SAMC3547745_CT26_WT1 | age=missing | biomaterial_provider=Key Laboratory of Tumor Immunol
+PRJDB43623	DRR1218656	14	0	14	3	CT26	CT26_cell_0Gy_1 (CRX1546269) | CT26_cell_0Gy_1 (SAMC4814831) | missing | sample_name=SAMC4814831_CT26_cell_0Gy_1 | age=6 Week | biomaterial_provider=Division of
+PRJDB7818	DRR163412	18	1	17	3	CT26	Illumina HiSeq 2000 paired end sequencing of SAMD00155014 | CT26 | cell line | CT26 | sample_name=CT26
+PRJEB5797	ERR454052	15	15	0	3	not CT26	Illumina HiSeq 2000 paired end sequencing; 4T1 RNA-Seq | 4T1-luc2-tdTomato rep1 | Protocols: 4T1 breast tumor cells were purchased from Caliper Life Sciences (p
+PRJEB46253	ERR6290053	8	0	8	2	CT26	NextSeq 500 sequencing; RNA-seq of CT26 cells expressing TRE-GNA13 Q226L | Sample 1 | Protocols: CT26 with TRE-GNA13 Q226L transgene were untreated or treated w
+PRJEB46347	ERR6294333	3	0	3	1	Kras window under 8 reads	NextSeq 500 sequencing; RNA-seq of CT26 cells expressing control or Gna13 targeting sgRNAs | Sample 1 | Protocols: CT26 with expressing Cas9 and either control 
+PRJNA230647	SRR1043123	1	0	1	0	Kras window under 8 reads	GSM1280019: CT26WT-control-rep1; Mus musculus; RNA-Seq | CT26WT-control-rep1 | source_name=murine colorectal carcinoma | passage=7 | tissue=CT26WT tumor | infec
+PRJNA723843	SRR14301765	12	0	12	3	CT26	GSM5260249: CT26-veh-4; Mus musculus; RNA-Seq | CT26-veh-4 | source_name=cell line | cell line=CT26 | treatment=DMSO | dosage=missing | timepoint=16h
+PRJNA734642	SRR14714220	0	0	0	0	Kras window under 8 reads	GSM5354158: VV empty-treated tumours D11 rep6; Mus musculus; RNA-Seq | VV empty-treated tumours D11 rep6 | source_name=CT26-induced tumour | strain=BALB/c | tis
+PRJNA757407	SRR15598320	0	0	0	2	Kras window under 8 reads	GSM5534527: CT26; Mus musculus; RNA-Seq | CT26 | source_name=AB1-HA tumor | tissue=tumor | strain=BALB/c | age=8-10 weeks | gender=male | response=PR | timepoin
+PRJNA767389	SRR16119434	12	1	11	3	CT26	GSM5603510: CT26_A1 - 100mm^3_Tumor [R18070562RN01]; Mus musculus; RNA-Seq | CT26_A1 - 100mm^3_Tumor [R18070562RN01] | source_name=Tumor | tumor size=A1 - 100mm
+PRJNA774353	SRR16570235	13	2	11	0	CT26	GSM5655534: Tumor_PBS; Mus musculus; RNA-Seq | Tumor_PBS | source_name=tumor | genotype=Balb/c | organ=subcutaneous CT26 tumor | cells=Cancer and Stromal/vascul
+PRJNA811139	SRR18165599	12	4	8	1	CT26	GSM5923349: CT26_IMC_sgMen1-3_7; Mus musculus; RNA-Seq | CT26_IMC_sgMen1-3_7 | GSM5923349 | source_name=CT26 tumor | cell type=colon | growth=in vitro | geo_loc
+PRJNA816563	SRR18335094	12	0	12	3	CT26	RNA-Seq of mus musculus: CT26 cells | CT26_FDG_1 | strain=missing | isolate=missing | breed=missing | cultivar=missing | ecotype=missing | age=24h | sex=missing
+PRJNA886412	SRR21781157	13	2	11	2	CT26	GSM6613211: MR_PDL3; Mus musculus; RNA-Seq | MR_PDL3 | GSM6613211 | source_name=cecum orthotopic CT26 tumors treated with amino acid restriction diet (SARD) and
+PRJNA926630	SRR23194271	20	5	15	3	CT26	GSM6957900: CT26_rep3; Mus musculus; RNA-Seq | CT26_rep3 | GSM6957900 | source_name=CT26 Tumor | tissue=CT26 Tumor | condition=Inoculated with CT26 colon cancer
+PRJNA937670	SRR23770286	4	4	0	0	Kras window under 8 reads	GSM7057015: CT26 cells, iRhom KO,  Rep2; Mus musculus; RNA-Seq | CT26 cells, iRhom KO, Rep2 | GSM7057015 | source_name=Colon cancer cells | tissue=Colon cancer 
+PRJNA976757	SRR24750762	40	0	40	3	CT26	sequences of mRNA | C1CT26 | transcriptomics CT26-01 | strain=CT26 | age=not applicable | dev_stage=not applicable | sex=not applicable | tissue=not applicable 
+PRJNA992524	SRR25204646	42	0	42	3	CT26	GSM7578093: KO3; Mus musculus; RNA-Seq | KO3 | GSM7578093 | source_name=colon carcinoma | tissue=colon carcinoma | cell line=CT26 | cell type=colon carcinoma ce
+PRJNA996908	SRR25366038	3	0	3	1	Kras window under 8 reads	RNA-Seq of CT26-KSA tumor | m9657_ct26_ksa_day 14_G11-7 | m9657_ct26_ksa_day 14_G11-7 | strain=BALB/c | isolate=mouse G11-7 tumor | dev_stage=adult | collection
+PRJNA1046561	SRR26991258	14	0	14	0	CT26	GSM7924489: 4th round ICB resistant CT26 cells, IFNγ treated [C4th4-Y]; Mus musculus; RNA-Seq | 4th round ICB resistant CT26 cells, IFNγ treated [C4th4-Y] | GSM
+PRJNA1140531	SRR30041338	0	0	0	0	Kras window under 8 reads	Tumor tissue from of 1 dpi (rep4) | Tumor tissue from of 1 dpi (rep4) | Tumor tissue from of 1 dpi (rep4) | Day1tumor_4 | strain=BALB/c mice | isolate=Tumor tis
+PRJNA1183898	SRR31294166	23	4	19	3	CT26	GSM8621198: CT26NYESO1_OK432_3; Mus musculus; RNA-Seq | CT26NYESO1_OK432_3 | GSM8621198 | source_name=TME of CT26-NY-ESO-1 tumor | tissue=TME of CT26-NY-ESO-1 t
+PRJNA1211066	SRR32009849	16	0	16	3	CT26	GSM8737673: sgCdk10_3, replicate 3, RNAseq; Mus musculus; RNA-Seq | sgCdk10_3, replicate 3, RNAseq | GSM8737673 | source_name=cell line | tissue=cell line | cel
+PRJNA1254115	SRR33247794	26	4	22	3	CT26	GSM8944908: tp18_3; Mus musculus; RNA-Seq | tp18_3 | GSM8944908 | source_name=Tumor | tissue=Tumor | cell line=CT26 | cell type=murine colorectal cancer cell li
+PRJNA1269447	SRR33757250	44	0	44	3	CT26	GSM9014265: ct26_mLJZDs_rep2; Mus musculus; RNA-Seq | ct26_mLJZDs_rep2 | GSM9014265 | source_name=colorectal cancer | tissue=colorectal cancer | cell line=ct26 
+PRJNA1285287	SRR34335280	7	7	0	2	Kras window under 8 reads	GSM9083689: MP3; Mus musculus; RNA-Seq | MP3 | GSM9083689 | source_name=muscle | tissue=muscle | host strain=Six-week-old male BALB/c nude | cell line=CT-26 | c
+PRJNA1400487	SRR36791977	8	0	8	3	CT26	GSM9443552: FAST_CTRL_3; Mus musculus; RNA-Seq | FAST_CTRL_3 | GSM9443552 | source_name=tumor tissue | tissue=tumor tissue | cell line=CT26 | cell type=colon ca
+PRJNA1416862	SRR37051755	8	0	8	3	CT26	GSM9488742: CT26 E1_3; Mus musculus; RNA-Seq | CT26 E1_3 | GSM9488742 | source_name=cultured cells | tissue=cultured cells | cell line=CT26 | cell type=Colon ca
+PRJNA1472481	SRR38898152	21	4	17	3	CT26	CT26_PBS_1 | CT26_PBS_1 | CT26 syngeneic tumor treated with PBS; replicate 1 | CT26_PBS_1 | strain=BALB/c | isolate=replicate_1 | biological_replicate=1 | age=n
+PRJNA1489328	SRR39444902	10	0	10	3	CT26	RNA-seq of CT26 control rep3 | CT26 cells (BALB/c mouse colon adenocarcinoma) | C-3 | strain=BALB/c | age=not collected | dev_stage=cell line | collection_date=
+PRJNA1507402	SRR40004787	0	0	0	0	Kras window under 8 reads	GSM9928990: RNASeq_144 06_60_T_d23; Mus musculus; RNA-Seq | RNASeq_144 06_60_T_d23 | GSM9928990 | source_name=Tumor | tissue=Tumor | cell line=CT26 | genotype=B
+PRJNA1523899	SRR40523271	3	0	3	3	Kras window under 8 reads	GSM10025619: Pre-injection CT26 cells 3; Mus musculus; RNA-Seq | Pre-injection CT26 cells 3 | GSM10025619 | source_name=CT26 | cell line=CT26 | cell type=Colon 
+PRJNA1528666	SRR40644056	28	3	25	3	CT26	GSM10045796: D292; Mus musculus; RNA-Seq | D292 | GSM10045796 | source_name=CT26 subcutaneous tumor | tissue=CT26 subcutaneous tumor | genotype=BALB/c | treatme
+PRJNA1542725	SRR41143508	67	0	67	3	CT26	GSM10114792: CPAN-3; Mus musculus; RNA-Seq | CPAN-3 | GSM10114792 | source_name=colon | tissue=colon | cell line=CT26 | cell type=colorectal carcinoma cells | t
+PRJNA1553453	SRR41460934	29	2	27	3	CT26	RNA seq | A_ibLymCAR_3 | strain=C57BL/6 | age=6-8 weeks | collection_date=2025-12-20 | geo_loc_name=China:Beijing | sex=female | tissue=Tumor | cell_line=CT26 |
+PRJNA1566140	SRR41916148	17	6	11	3	CT26	GSM10220079: CT26 CeO2-NP-treated subcutaneous tumor, replicate5; Mus musculus; RNA-Seq | CT26 CeO2-NP-treated subcutaneous tumor, replicate5 | GSM10220079 | so
+PRJNA1576297	SRR42273840	31	0	31	3	CT26	GSM10278140: GMP3; Mus musculus; RNA-Seq | GMP3 | GSM10278140 | source_name=Tumor | tissue=Tumor | cell line=CT26 | genotype=WT | treatment=GS-Mn-PPM | geo_loc_
+PRJNA481681	SRR7535546	0	0	0	0	Kras window under 8 reads	GSM3290585: CT26; Mus musculus; RNA-Seq | CT26 | source_name=suprachiasmatic nucleus | strain=C57BL/6 | tissue=suprachiasmatic nucleus | age=8 weeks | sampling 
+PRJNA498671	SRR8165390	0	0	0	0	Kras window under 8 reads	GSM3448086: EXP-17-AD3950 S1; Mus musculus; RNA-Seq | EXP-17-AD3950 S1 | source_name=tumor | model=CT26 | mouse_id=1 | strain=BALB/c | seeding_density=1x106 | p

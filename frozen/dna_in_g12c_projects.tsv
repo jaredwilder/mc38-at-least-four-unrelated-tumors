@@ -1,0 +1,9 @@
+study	tumor	run	strategy	spots	title
+PRJNA1415237	KRAS G12C tumor	SRR37027310	WGA	6446911	WGS of Bacillus licheniformis: isolated from elephant gut microbiota (Illumina)
+PRJNA1415237	KRAS G12C tumor	SRR37027311	WGS	169686	WGS of Bacillus licheniformis: isolated from elephant gut microbiota (Nanopore)
+PRJDB41032	KRAS G12C tumor	DRR991602	ATAC-seq	42315939	atacseq_sgC9orf50-3 (CRX1184203)
+PRJDB41032	KRAS G12C tumor	DRR991601	ATAC-seq	41053384	atacseq_sgC9orf50-2 (CRX1184202)
+PRJDB41032	KRAS G12C tumor	DRR991600	ATAC-seq	62157224	atacseq_sgC9orf50-1 (CRX1184201)
+PRJDB41032	KRAS G12C tumor	DRR991599	ATAC-seq	41295883	atacseq_sgNTC-3 (CRX1184200)
+PRJDB41032	KRAS G12C tumor	DRR991598	ATAC-seq	41756425	atacseq_sgNTC-2 (CRX1184199)
+PRJDB41032	KRAS G12C tumor	DRR991597	ATAC-seq	39840707	atacseq_sgNTC-1 (CRX1184198)

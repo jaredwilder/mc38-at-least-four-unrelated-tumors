@@ -1,0 +1,3 @@
+runs 238, panel sites seen 155
+all sites: lacks 100, carries 125, too few covered sites 13, share lacking 0.444
+49 random sites, 1000 draws (seed 290): share lacking median 0.478, lowest 0.448, highest 0.503, 2.5% to 97.5% 0.463 to 0.492; readable runs median 197, lowest 183

@@ -1,0 +1,104 @@
+{
+ "counts": {
+  "mc38": [
+   29,
+   76
+  ],
+  "b16f10": [
+   1,
+   77
+  ],
+  "difference": 0.3685919343814081
+ },
+ "fisher_exact_one_sided_p": 1.0402940890054768e-09,
+ "label_shuffle": {
+  "draws": 10000,
+  "seed": 290,
+  "reached_observed": 0,
+  "largest_shuffled_difference": 0.2640123034859877
+ },
+ "studies_per_tenth_of_mutant_fraction_mc38": [
+  29,
+  0,
+  0,
+  0,
+  0,
+  9,
+  10,
+  6,
+  18,
+  4
+ ],
+ "studies_per_tenth_of_mutant_fraction_b16f10": [
+  1,
+  2,
+  4,
+  1,
+  1,
+  2,
+  4,
+  14,
+  19,
+  29
+ ],
+ "mc38_median_assessable_sites": {
+  "lacking": 103,
+  "carrying": 79
+ },
+ "mc38_deep_studies_50plus_sites": {
+  "n": 53,
+  "lacking": 24,
+  "lacking_total_mutant_sites": 12,
+  "lacking_total_assessable_sites": 2414
+ },
+ "b16f10_deep_studies_25plus_sites": {
+  "n": 60,
+  "lacking": 0
+ },
+ "difference_at_other_cutoffs": {
+  "0.05": 0.3686,
+  "0.1": 0.3686,
+  "0.2": 0.3426,
+  "0.3": 0.2907
+ },
+ "published_before_2024": {
+  "mc38_lacking": 12,
+  "mc38_studies": 35
+ },
+ "published_2024_or_later": {
+  "mc38_lacking": 17,
+  "mc38_studies": 41
+ },
+ "cross_panel_mutant_sites": {
+  "mc38": [
+   72,
+   2414
+  ],
+  "b16f10": [
+   38,
+   5249
+  ]
+ },
+ "normal_tissue": {
+  "SRR40228064": {
+   "mc38": {
+    "assessable": 101,
+    "mutant": 1
+   },
+   "b16f10": {
+    "assessable": 47,
+    "mutant": 0
+   }
+  },
+  "SRR40081357": {
+   "mc38": {
+    "assessable": 103,
+    "mutant": 1
+   },
+   "b16f10": {
+    "assessable": 37,
+    "mutant": 0
+   }
+  }
+ }
+}

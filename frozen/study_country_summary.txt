@@ -1,0 +1,38 @@
+MC38 studies with a tumor call: 259; with a country in the record: 247
+
+1. tumor by country of the depositing laboratory
+country	published MC38	KRAS G12C tumor	KRAS G13R tumor	APC Q186* tumor
+China	29	82	3	0
+USA	77	3	4	1
+not in the record	11	1	0	0
+Canada	6	2	0	0
+Japan	7	0	0	0
+Korea	5	0	0	0
+14 other countries	26	0	1	1
+
+2. China: 82 KRAS G12C tumor, 29 published MC38. Every other stated country: 5 KRAS G12C tumor, 121 published MC38. Fisher one-sided p = 4.2e-32
+   KRAS G12C studies with a country: 87; of them in China: 82
+
+3. inside each deposit year (KRAS G12C tumor / KRAS G12C tumor + published MC38)
+year	China	every other country
+2017	0/0	0/4
+2018	0/0	0/2
+2019	0/0	0/11
+2020	1/1	1/12
+2021	3/4	1/18
+2022	7/9	0/18
+2023	11/14	0/12
+2024	18/24	0/10
+2025	12/21	1/18
+2026	30/38	2/21
+
+4. country labels shuffled within deposit year, 10,000 draws: reached the observed 82 in 0 draws; largest shuffled value 63
+
+5. each source of the country alone (KRAS G12C tumor / both tumors)
+SRA submitter address or organisation	China 77/105	every other country 3/87
+GEO sample contact	China 5/6	every other country 2/39
+
+6. earliest KRAS G12C tumor deposit per country
+USA	2020-02-25	PRJNA608453	University of southern california
+China	2020-08-18	PRJNA657686	National Center for Nanoscience and Technology
+Canada	2021-07-22	PRJNA740039	University of Alberta

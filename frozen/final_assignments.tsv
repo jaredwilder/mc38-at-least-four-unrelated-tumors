@@ -1,0 +1,381 @@
+study	run	deposited	set	registered_call	final_assignment	evidence	assigned_after_registration	published_MC38_sites_mutant/covered
+PRJNA1314749	SRR35240858	2025-09-03	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/90
+PRJNA1057209	SRR30575569	2024-11-08	eligible run	published MC38	published MC38	registered rule	no	8/38
+PRJNA1456417	SRR38220544	2026-04-30	eligible run	published MC38	published MC38	registered rule	no	89/102
+PRJNA612301	SRR23948100	2023-04-17	eligible run	not readable	not assigned (too few covered sites)	registered rule	no	0/1
+PRJNA990673	SRR25114102	2024-08-08	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/110
+PRJDB38485	DRR812521	2025-12-06	eligible run	lacks, Kras normal	host animal's Kras only	Kras c.96 host letter, sample description, and the mutation panels of other lines (frozen/lacking_sixteen.tsv)	yes	1/15
+PRJNA1394898	SRR36614162	2026-06-30	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/20
+PRJNA1195571	SRR31642094	2024-12-31	eligible run	published MC38	published MC38	registered rule	no	93/106
+PRJNA1176547	SRR31093890	2024-12-25	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/61
+PRJNA1051964	SRR27196864	2023-12-21	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/119
+PRJNA498671	SRR8165394	2018-11-06	eligible run	published MC38	published MC38	registered rule	no	7/9
+PRJNA783079	SRR17023485	2022-12-14	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/76
+PRJNA1445074	SRR37846102	2026-10-07	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/106
+PRJNA1159822	SRR30637303	2025-12-09	eligible run	published MC38	published MC38	registered rule	no	6/7
+PRJNA997341	SRR25388196	2023-12-06	eligible run	published MC38	published MC38	registered rule	no	60/108
+PRJNA798222	SRR17653386	2022-01-18	eligible run	published MC38	published MC38	registered rule	no	16/29
+PRJNA849218	SRR19654311	2022-11-13	eligible run	not readable	not assigned (too few covered sites)	registered rule	no	0/0
+PRJNA685756	SRR13259907	2021-07-22	eligible run	published MC38	published MC38	registered rule	no	99/105
+PRJNA1263868	SRR33604954	2026-03-06	eligible run	lacks, Kras normal	host animal's Kras only	Kras c.96 host letter, sample description, and the mutation panels of other lines (frozen/lacking_sixteen.tsv)	yes	0/86
+PRJNA779424	SRR16908259	2023-10-16	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/62
+PRJNA818703	SRR18435411	2022-11-10	eligible run	published MC38	published MC38	registered rule	no	1/10
+PRJNA1428597	SRR37369566	2026-04-08	eligible run	published MC38	published MC38	registered rule	no	52/82
+PRJNA1481422	SRR39295781	2026-08-01	eligible run	published MC38	published MC38	registered rule	no	90/103
+PRJNA477854	SRR7426639	2019-07-25	eligible run	published MC38	published MC38	registered rule	no	56/98
+PRJNA953438	SRR24108427	2023-09-11	eligible run	published MC38	published MC38	registered rule	no	69/102
+PRJNA1101055	SRR28710779	2024-06-21	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/110
+PRJNA1298913	SRR34787409	2026-03-01	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/72
+PRJNA634347	SRR11826586	2020-05-22	eligible run	published MC38	published MC38	registered rule	no	2/6
+PRJNA1168672	SRR30900177	2024-10-07	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/113
+PRJNA1159820	SRR30637258	2025-12-09	eligible run	published MC38	published MC38	registered rule	no	7/8
+PRJNA1530462	SRR40703087	2026-09-21	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/110
+PRJNA744222	SRR15052371	2021-07-25	eligible run	published MC38	published MC38	registered rule	no	5/7
+PRJNA1216609	SRR32153567	2026-03-27	eligible run	published MC38	published MC38	registered rule	no	60/87
+PRJNA1048463	SRR27045302	2023-12-07	eligible run	published MC38	published MC38	registered rule	no	40/62
+PRJNA869659	SRR21051610	2023-07-06	eligible run	published MC38	published MC38	registered rule	no	61/98
+PRJNA989185	SRR25078620	2024-06-29	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/103
+PRJNA663599	SRR12644339	2020-12-19	eligible run	not readable	not assigned (too few covered sites)	registered rule	no	2/2
+PRJNA1079245	SRR28047923	2024-02-22	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/94
+PRJNA477829	SRR7421794	2019-07-22	eligible run	published MC38	published MC38	registered rule	no	56/99
+PRJNA1091224	SRR28429970	2026-06-12	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	2/99
+PRJNA1102878	SRR28759458	2024-12-10	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/114
+PRJNA816563	SRR18335098	2022-03-18	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/121
+PRJEB56522	ERR10322281	2023-03-02	eligible run	published MC38	published MC38	registered rule	no	59/92
+PRJNA1566140	SRR41916155	2026-11-27	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/102
+PRJNA907008	SRR22467012	2023-11-01	eligible run	not readable	not assigned (too few covered sites)	registered rule	no	1/2
+PRJNA1479002	SRR39183337	2026-10-15	eligible run	published MC38	published MC38	registered rule	no	36/60
+PRJDB41097	DRR992145	2026-05-01	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	2/106
+PRJNA1086632	SRR28295101	2024-09-29	eligible run	published MC38	published MC38	registered rule	no	88/101
+PRJNA1059534	SRR27393638	2026-01-01	eligible run	KRAS G13R tumor	KRAS G13R tumor	registered rule	no	1/99
+PRJNA1311353	SRR35149633	2026-08-26	eligible run	lacks, Kras normal	non-tumor sample: sorted intratumoral MHCII+ CD19- cells	Kras c.96 host letter, sample description, and the mutation panels of other lines (frozen/lacking_sixteen.tsv)	yes	0/21
+PRJDB36291	DRR779387	2025-11-17	eligible run	published MC38	published MC38	registered rule	no	90/106
+PRJNA997211	SRR25382444	2023-09-14	eligible run	not readable	not assigned (too few covered sites)	registered rule	no	0/0
+PRJDB36277	DRR774016	2025-11-17	eligible run	published MC38	published MC38	registered rule	no	94/112
+PRJNA1469797	SRR38809970	2026-07-23	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/117
+PRJNA1381617	SRR36455237	2026-02-18	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/110
+PRJNA1571827	SRR42115741	2026-12-11	eligible run	lacks, Kras normal	host animal's Kras only	Kras c.96 host letter, sample description, and the mutation panels of other lines (frozen/lacking_sixteen.tsv)	yes	1/90
+PRJNA1051026	SRR27173207	2024-04-24	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	2/106
+PRJNA1105101	SRR28818194	2024-05-06	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/95
+PRJNA1176460	SRR31116205	2026-10-01	eligible run	lacks, Kras not covered	CT26 (BALB/c colon tumor)	Kras V8M and G12D together on every read spanning codons 8 to 13; three BALB/c Apc differences on every read	yes	1/107
+PRJNA477557	SRR7414685	2019-07-15	eligible run	published MC38	published MC38	registered rule	no	56/94
+PRJNA1020834	SRR26170913	2023-10-10	eligible run	published MC38	published MC38	registered rule	no	62/104
+PRJNA1532096	SRR40760659	2026-10-19	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/59
+PRJNA1417626	SRR37070956	2026-06-12	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/112
+PRJNA723843	SRR14301771	2021-04-23	eligible run	published MC38	published MC38	registered rule	no	89/103
+PRJNA1142006	SRR30047506	2025-05-05	eligible run	published MC38	published MC38	registered rule	no	76/92
+PRJDB41599	DRR1001600	2026-05-01	eligible run	published MC38	published MC38	registered rule	no	46/78
+PRJNA1079204	SRR28046638	2025-02-01	eligible run	published MC38	published MC38	registered rule	no	91/103
+PRJNA1465803	SRR38562720	2026-09-09	eligible run	published MC38	published MC38	registered rule	no	5/9
+PRJNA718568	SRR14108373	2021-04-01	eligible run	lacks, Kras normal	tumor library with the layout of single-cell sequencing, mostly host cells	Kras c.96 host letter, sample description, and the mutation panels of other lines (frozen/lacking_sixteen.tsv)	yes	0/11
+PRJNA763400	SRR15902979	2021-12-03	eligible run	published MC38	published MC38	registered rule	no	96/110
+PRJNA1252740	SRR33213466	2025-12-01	eligible run	published MC38	published MC38	registered rule	no	90/99
+PRJNA747799	SRR15183496	2021-07-24	eligible run	published MC38	published MC38	registered rule	no	13/24
+PRJNA637469	SRR12045437	2022-05-07	eligible run	published MC38	published MC38	registered rule	no	24/27
+PRJDB34749	DRR764535	2025-11-17	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/116
+PRJNA1027773	SRR26377403	2024-01-29	eligible run	published MC38	published MC38	registered rule	no	20/38
+PRJNA807316	SRR18039180	2024-03-29	eligible run	lacks, Kras not covered	lacks the published MC38 mutations; Kras not read	registered rule	no	0/7
+PRJNA1016266	SRR26048954	2023-10-16	eligible run	published MC38	published MC38	registered rule	no	26/41
+PRJNA1102383	SRR28747509	2025-09-15	eligible run	published MC38	published MC38	registered rule	no	20/28
+PRJNA762565	SRR15859433	2022-03-03	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/111
+PRJNA1241772	SRR32849570	2025-06-30	eligible run	published MC38	published MC38	registered rule	no	47/60
+PRJNA627790	SRR11602085	2021-05-03	eligible run	lacks, Kras not covered	CT26 (BALB/c colon tumor)	Kras V8M and G12D together on every read spanning codons 8 to 13; three BALB/c Apc differences on every read	yes	0/88
+PRJNA252570	SRR1382077	2015-06-12	eligible run	published MC38	published MC38	registered rule	no	21/30
+PRJNA1101982	SRR28737515	2024-10-25	eligible run	published MC38	published MC38	registered rule	no	47/79
+PRJNA722267	SRR14244176	2021-04-16	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/7
+PRJNA1294882	SRR34660003	2026-03-01	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/102
+PRJNA1071144	SRR27792525	2024-09-18	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/109
+PRJNA857898	SRR20089842	2023-08-01	eligible run	lacks, Kras normal	host animal's Kras only	Kras c.96 host letter, sample description, and the mutation panels of other lines (frozen/lacking_sixteen.tsv)	yes	0/73
+PRJNA359515	SRR5136275	2017-01-03	eligible run	published MC38	published MC38	registered rule	no	7/8
+PRJNA390554	SRR5684459	2017-06-15	eligible run	published MC38	published MC38	registered rule	no	87/92
+PRJNA1240671	SRR32816598	2026-03-27	eligible run	not readable	not assigned (too few covered sites)	registered rule	no	1/1
+PRJNA630666	SRR11700321	2020-07-31	eligible run	published MC38	published MC38	registered rule	no	51/80
+PRJNA900581	SRR27292770	2024-04-06	eligible run	published MC38	published MC38	registered rule	no	10/17
+PRJNA564288	SRR10079124	2019-09-13	eligible run	published MC38	published MC38	registered rule	no	21/26
+PRJNA860806	SRR20339806	2023-05-31	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/103
+PRJNA1310450	SRR35131774	2026-12-12	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/103
+PRJNA827172	SRR18771622	2022-08-03	eligible run	lacks, Kras not covered	lacks the published MC38 mutations; Kras not read	registered rule	no	0/22
+PRJNA1226636	SRR32432613	2026-09-03	eligible run	lacks, Kras not covered	CT26 (BALB/c colon tumor)	Kras V8M and G12D together on every read spanning codons 8 to 13; three BALB/c Apc differences on every read	yes	0/86
+PRJNA676031	SRR13023893	2022-02-15	eligible run	published MC38	published MC38	registered rule	no	7/8
+PRJNA1378257	SRR36385565	2025-12-10	eligible run	published MC38	published MC38	registered rule	no	4/8
+PRJNA683080	SRR13211976	2021-07-01	eligible run	published MC38	published MC38	registered rule	no	61/97
+PRJNA1094412	SRR28507128	2025-03-14	eligible run	published MC38	published MC38	registered rule	no	93/108
+PRJNA898981	SRR22213737	2023-11-06	eligible run	published MC38	published MC38	registered rule	no	57/100
+PRJNA1553237	SRR41455845	2026-12-01	eligible run	published MC38	published MC38	registered rule	no	43/61
+PRJNA1564709	SRR41864612	2026-11-20	eligible run	published MC38	published MC38	registered rule	no	68/104
+PRJNA445398	SRR6884914	2018-04-02	eligible run	not readable	not assigned (too few covered sites)	registered rule	no	0/2
+PRJNA914991	SRR22862530	2025-11-28	eligible run	published MC38	published MC38	registered rule	no	53/83
+PRJNA1170855	SRR30920462	2024-10-09	eligible run	published MC38	published MC38	registered rule	no	96/109
+PRJNA939544	SRR23641936	2023-03-20	eligible run	published MC38	published MC38	registered rule	no	41/66
+PRJNA1021506	SRR26192950	2024-10-09	eligible run	published MC38	published MC38	registered rule	no	3/6
+PRJNA1271699	SRR33821379	2025-08-15	eligible run	published MC38	published MC38	registered rule	no	88/103
+PRJNA1262380	SRR33542539	2025-05-31	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/111
+PRJNA1515203	SRR40254573	2026-10-29	eligible run	published MC38	published MC38	registered rule	no	106/113
+PRJNA984609	SRR24949791	2024-06-04	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/122
+PRJNA389686	SRR5658641	2018-01-08	eligible run	published MC38	published MC38	registered rule	no	18/20
+PRJNA762567	SRR15859465	2022-12-01	eligible run	published MC38	published MC38	registered rule	no	84/87
+PRJNA1514842	SRR40240787	2026-09-03	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/108
+PRJNA1129022	SRR29704856	2025-07-31	eligible run	lacks, Kras not covered	CT26 (BALB/c colon tumor)	Kras V8M and G12D together on every read spanning codons 8 to 13; three BALB/c Apc differences on every read	yes	0/87
+PRJDB9826	DRR231103	2020-06-04	eligible run	published MC38	published MC38	registered rule	no	64/73
+PRJNA675072	SRR12999400	2021-01-02	eligible run	published MC38	published MC38	registered rule	no	63/92
+PRJNA608453	SRR11171670	2020-02-25	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/100
+PRJDB44181	DRR1118894	2026-09-27	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/96
+PRJNA561346	SRR10009995	2019-08-28	eligible run	not readable	not assigned (too few covered sites)	registered rule	no	3/3
+PRJNA1480207	SRR39242158	2026-06-21	eligible run	published MC38	published MC38	registered rule	no	78/107
+PRJNA1257275	SRR33384652	2026-10-24	eligible run	published MC38	published MC38	registered rule	no	6/7
+PRJNA942622	SRR23759454	2023-10-03	eligible run	lacks, Kras normal	non-tumor tissue: omentum of tumor-bearing mice	Kras c.96 host letter, sample description, and the mutation panels of other lines (frozen/lacking_sixteen.tsv)	yes	0/22
+PRJNA1187211	SRR31370617	2026-09-19	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/104
+PRJNA1457124	SRR38251104	2026-04-30	eligible run	published MC38	published MC38	registered rule	no	78/90
+PRJNA1012467	SRR25891318	2023-12-01	eligible run	published MC38	published MC38	registered rule	no	25/38
+PRJNA1415237	SRR37084452	2026-02-03	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	2/110
+PRJNA886642	SRR21786205	2022-11-08	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/111
+PRJNA678452	SRR13061459	2021-02-24	eligible run	KRAS G13R tumor	KRAS G13R tumor	registered rule	no	1/37
+PRJEB123423	ERR17690381	2026-08-26	eligible run	published MC38	published MC38	registered rule	no	59/92
+PRJNA1515424	SRR40302033	2026-09-30	eligible run	published MC38	published MC38	registered rule	no	92/109
+PRJNA1406175	SRR36911252	2026-09-09	eligible run	published MC38	published MC38	registered rule	no	5/9
+PRJNA898282	SRR22190013	2022-11-09	eligible run	lacks, Kras normal	non-tumor sample: stromal vascular fraction	Kras c.96 host letter, sample description, and the mutation panels of other lines (frozen/lacking_sixteen.tsv)	yes	0/70
+PRJNA1035108	SRR28088770	2024-05-01	eligible run	published MC38	published MC38	registered rule	no	8/11
+PRJNA1527049	SRR40633472	2026-09-12	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/107
+PRJNA714237	SRR13958632	2022-01-08	eligible run	published MC38	published MC38	registered rule	no	11/19
+PRJNA1151837	SRR30359328	2024-08-24	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/107
+PRJNA1434342	SRR37568556	2026-03-10	eligible run	published MC38	published MC38	registered rule	no	95/109
+PRJNA1109522	SRR28974587	2025-01-27	eligible run	published MC38	published MC38	registered rule	no	45/72
+PRJNA896153	SRR22105821	2023-03-17	eligible run	published MC38	published MC38	registered rule	no	7/10
+PRJNA1337651	SRR35733800	2026-10-01	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/104
+PRJNA510825	SRR8354894	2019-02-04	eligible run	not readable	not assigned (too few covered sites)	registered rule	no	2/3
+PRJDB15767	DRR464101	2025-05-09	eligible run	published MC38	published MC38	registered rule	no	92/107
+PRJNA1006429	SRR25679269	2024-12-31	eligible run	published MC38	published MC38	registered rule	no	84/102
+PRJNA765320	SRR16010377	2021-09-25	eligible run	published MC38	published MC38	registered rule	no	4/7
+PRJNA979149	SRR24819294	2023-11-13	eligible run	published MC38	published MC38	registered rule	no	87/104
+PRJNA1142004	SRR30043282	2025-05-05	eligible run	published MC38	published MC38	registered rule	no	83/103
+PRJNA850930	SRR19751383	2022-08-01	eligible run	published MC38	published MC38	registered rule	no	6/7
+PRJNA551473	SRR9606734	2019-06-28	eligible run	published MC38	published MC38	registered rule	no	21/26
+PRJNA1074433	SRR27908604	2024-10-01	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/110
+PRJNA1013965	SRR25944656	2024-12-31	eligible run	published MC38	published MC38	registered rule	no	90/104
+PRJNA809396	SRR18104386	2022-02-25	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/18
+PRJNA718882	SRR14121717	2021-12-09	eligible run	published MC38	published MC38	registered rule	no	16/27
+PRJNA1006730	SRR25692652	2023-10-18	eligible run	published MC38	published MC38	registered rule	no	69/106
+PRJEB56190	ERR10228769	2023-09-20	eligible run	published MC38	published MC38	registered rule	no	61/77
+PRJNA762198	SRR15840370	2021-09-11	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/113
+PRJNA1067665	SRR27685574	2024-08-28	eligible run	lacks, Kras normal	host animal's Kras only	Kras c.96 host letter, sample description, and the mutation panels of other lines (frozen/lacking_sixteen.tsv)	yes	1/78
+PRJNA1151636	SRR30353832	2025-04-22	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/112
+PRJDB33099	DRR865932	2025-12-16	eligible run	not readable	not assigned (too few covered sites)	registered rule	no	0/1
+PRJNA637450	SRR11927563	2020-07-08	eligible run	published MC38	published MC38	registered rule	no	17/33
+PRJNA521784	SRR8558688	2019-02-13	eligible run	published MC38	published MC38	registered rule	no	35/55
+PRJNA901359	SRR22272663	2022-12-31	eligible run	published MC38	published MC38	registered rule	no	60/104
+PRJNA984287	SRR24938915	2023-11-02	eligible run	published MC38	published MC38	registered rule	no	14/16
+PRJNA672678	SRR12914532	2020-10-28	eligible run	published MC38	published MC38	registered rule	no	5/18
+PRJNA859788	SRR20283758	2022-11-22	eligible run	KRAS G13R tumor	KRAS G13R tumor	registered rule	no	0/81
+PRJNA1114460	SRR29141089	2025-06-01	eligible run	published MC38	published MC38	registered rule	no	95/110
+PRJNA647841	SRR12303131	2020-09-01	eligible run	published MC38	published MC38	registered rule	no	64/104
+PRJNA1044251	SRR26961089	2023-11-27	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/102
+PRJNA1462212	SRR38385065	2026-05-08	eligible run	published MC38	published MC38	registered rule	no	37/47
+PRJNA770626	SRR16297771	2021-10-14	eligible run	published MC38	published MC38	registered rule	no	71/108
+PRJNA862743	SRR20665880	2023-12-01	eligible run	KRAS G12C tumor	Lewis lung carcinoma	Kras G12C without Trp53 R245L or the Nras c.33A>T change; carries the Lewis lung changes	yes	1/96
+PRJNA507017	SRR8245064	2019-01-17	eligible run	not readable	not assigned (too few covered sites)	registered rule	no	0/1
+PRJNA637036	SRR11917576	2020-08-14	eligible run	lacks, Kras normal	host animal's Kras only	Kras c.96 host letter, sample description, and the mutation panels of other lines (frozen/lacking_sixteen.tsv)	yes	0/10
+PRJNA1434532	SRR37543264	2026-03-18	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/92
+PRJNA1497911	SRR39727626	2026-10-01	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/94
+PRJNA1313482	SRR35267369	2026-07-14	eligible run	published MC38	published MC38	registered rule	no	69/118
+PRJDB41032	DRR991591	2026-05-01	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/116
+PRJNA990662	SRR25114066	2024-08-08	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/95
+PRJNA445399	SRR6884938	2018-04-02	eligible run	not readable	not assigned (too few covered sites)	registered rule	no	2/3
+PRJNA1303573	SRR34920546	2026-06-16	eligible run	lacks, Kras normal	non-tumor sample: muscle	Kras c.96 host letter, sample description, and the mutation panels of other lines (frozen/lacking_sixteen.tsv)	yes	0/53
+PRJNA1445085	SRR37848822	2026-03-30	eligible run	published MC38	published MC38	registered rule	no	26/41
+PRJNA745944	SRR15102686	2021-10-07	eligible run	published MC38	published MC38	registered rule	no	8/28
+PRJNA477845	SRR7425060	2019-07-25	eligible run	published MC38	published MC38	registered rule	no	48/85
+PRJNA543001	SRR9056977	2019-05-15	eligible run	published MC38	published MC38	registered rule	no	77/84
+PRJNA984610	SRR24949429	2024-06-04	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	2/110
+PRJNA1474874	SRR38996718	2026-06-05	eligible run	KRAS G13R tumor	KRAS G13R tumor	registered rule	no	0/95
+PRJNA1198112	SRR31713842	2025-03-10	eligible run	published MC38	published MC38	registered rule	no	92/104
+PRJNA1335378	SRR35645991	2025-09-27	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/119
+PRJNA1013927	SRR25939988	2024-03-06	eligible run	published MC38	published MC38	registered rule	no	90/101
+PRJNA1054587	SRR27286594	2025-06-02	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/55
+PRJNA719748	SRR14142471	2021-05-01	eligible run	published MC38	published MC38	registered rule	no	1/9
+PRJNA601332	SRR10897438	2020-08-05	eligible run	published MC38	published MC38	registered rule	no	12/16
+PRJNA1136964	SRR29872127	2024-07-18	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/72
+PRJNA673167	SRR12934958	2020-11-01	eligible run	published MC38	published MC38	registered rule	no	5/6
+PRJNA1566770	SRR41949144	2026-12-08	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/112
+PRJNA793230	SRR17382804	2022-02-15	eligible run	published MC38	published MC38	registered rule	no	91/104
+PRJNA928680	SRR23252698	2023-05-01	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/86
+PRJDB41130	DRR1029844	2026-05-03	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/107
+PRJNA657686	SRR12464728	2020-08-18	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/114
+PRJNA1330271	SRR35453164	2026-02-02	eligible run	published MC38	published MC38	registered rule	no	103/119
+PRJNA1184750	SRR31306894	2025-01-22	eligible run	published MC38	published MC38	registered rule	no	52/81
+PRJNA832275	SRR18925565	2022-08-24	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/83
+PRJNA679894	SRR13092382	2022-11-10	eligible run	KRAS G13R tumor	KRAS G13R tumor	registered rule	no	1/109
+PRJNA705879	SRR13824040	2021-10-15	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	2/110
+PRJNA1036129	SRR26678517	2023-11-10	eligible run	published MC38	published MC38	registered rule	no	70/116
+PRJNA801871	SRR17818749	2024-12-10	eligible run	lacks, Kras not covered	CT26 (BALB/c colon tumor)	Kras V8M and G12D together on every read spanning codons 8 to 13; three BALB/c Apc differences on every read	yes	1/100
+PRJNA356678	SRR5086418	2017-12-01	eligible run	published MC38	published MC38	registered rule	no	5/6
+PRJNA1423661	SRR37231812	2026-07-03	eligible run	lacks, Kras normal	host animal's Kras only	Kras c.96 host letter, sample description, and the mutation panels of other lines (frozen/lacking_sixteen.tsv)	yes	0/58
+PRJEB72744	ERR12664723	2024-07-22	eligible run	published MC38	published MC38	registered rule	no	14/15
+PRJNA853340	SRR19868732	2022-07-13	eligible run	published MC38	published MC38	registered rule	no	10/25
+PRJNA1097279	SRR28579202	2024-04-07	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/72
+PRJNA630665	SRR11699938	2020-07-31	eligible run	published MC38	published MC38	registered rule	no	24/39
+PRJNA1378553	SRR36390709	2026-05-04	eligible run	APC Q186* tumor	APC Q186* tumor	registered rule	no	0/89
+PRJNA1496334	SRR39661029	2026-07-31	eligible run	KRAS G13R tumor	KRAS G13R tumor	registered rule	no	1/104
+PRJNA769702	SRR16249445	2024-08-28	eligible run	not readable	not assigned (too few covered sites)	registered rule	no	2/3
+PRJNA1243949	SRR32912976	2025-04-04	eligible run	published MC38	published MC38	registered rule	no	45/67
+PRJNA1534888	SRR40841910	2026-10-02	eligible run	lacks, Kras normal	BALB/c background, normal Kras	Kras c.96 host letter, sample description, and the mutation panels of other lines (frozen/lacking_sixteen.tsv)	yes	0/95
+PRJNA505989	SRR8206152	2019-12-23	eligible run	published MC38	published MC38	registered rule	no	63/91
+PRJNA1346137	SRR35809546	2025-10-16	eligible run	published MC38	published MC38	registered rule	no	91/103
+PRJNA1557622	SRR41587213	2026-12-17	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/107
+PRJNA478219	SRR7442329	2019-07-26	eligible run	published MC38	published MC38	registered rule	no	64/94
+PRJDB39406	DRR857865	2025-12-12	eligible run	published MC38	published MC38	registered rule	no	82/94
+PRJNA1232984	SRR32607401	2026-01-09	eligible run	published MC38	published MC38	registered rule	no	57/62
+PRJNA1268780	SRR33742946	2025-09-04	eligible run	published MC38	published MC38	registered rule	no	62/92
+PRJNA1137861	SRR29890691	2024-10-23	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/101
+PRJNA698537	SRR13594944	2021-02-02	eligible run	APC Q186* tumor	APC Q186* tumor	registered rule	no	2/103
+PRJNA1166132	SRR30818221	2025-01-01	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/107
+PRJNA1157863	SRR30576342	2025-09-05	eligible run	KRAS G13R tumor	KRAS G13R tumor	registered rule	no	1/111
+PRJNA1079209	SRR28046725	2025-02-01	eligible run	published MC38	published MC38	registered rule	no	7/9
+PRJNA1242793	SRR32893346	2025-07-20	eligible run	not readable	not assigned (too few covered sites)	registered rule	no	0/4
+PRJNA770076	SRR16286666	2024-08-28	eligible run	not readable	not assigned (too few covered sites)	registered rule	no	1/1
+PRJNA1312273	SRR35181636	2025-08-29	eligible run	published MC38	published MC38	registered rule	no	52/83
+PRJNA1154663	SRR30494966	2025-05-11	eligible run	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/8
+PRJNA1495836	SRR39645343	2026-07-18	eligible run	lacks, Kras normal	non-tumor sample: Schwann cells	Kras c.96 host letter, sample description, and the mutation panels of other lines (frozen/lacking_sixteen.tsv)	yes	0/81
+PRJNA1063763	SRR27496908	2024-09-12	eligible run	published MC38	published MC38	registered rule	no	80/87
+PRJNA1365318	SRR36067006	2026-05-20	eligible run	published MC38	published MC38	registered rule	no	64/104
+PRJNA1055481	SRR27318391	2024-12-20	eligible run	lacks, Kras normal	B16-F10 melanoma	Kras c.96 host letter, sample description, and the mutation panels of other lines (frozen/lacking_sixteen.tsv)	yes	1/105
+PRJNA1226250	SRR32418649	2025-09-10	eligible run	lacks, Kras normal	a separate tumor with Trp53 R270C	Kras c.96 host letter, sample description, and the mutation panels of other lines (frozen/lacking_sixteen.tsv)	yes	0/109
+PRJEB56191	ERR10228787	2023-09-20	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/67
+PRJNA393130	SRR5804968	2017-08-11	sorted cells or other tissue	published MC38	published MC38	registered rule	no	2/7
+PRJNA1148135	SRR30245964	2024-10-18	sorted cells or other tissue	published MC38	published MC38	registered rule	no	11/51
+PRJNA1021538	SRR26194057	2023-09-30	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/49
+PRJNA818189	SRR18396339	2022-11-04	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/13
+PRJNA1087112	SRR28327319	2026-09-01	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/11
+PRJEB32398	ERR3305757	2019-05-14	sorted cells or other tissue	published MC38	published MC38	registered rule	no	6/20
+PRJNA1268402	SRR33727143	2026-04-23	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/3
+PRJNA1271554	SRR33813626	2025-06-07	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	1/15
+PRJNA809668	SRR18112718	2022-05-02	sorted cells or other tissue	published MC38	published MC38	registered rule	no	3/16
+PRJNA1240646	SRR32817002	2025-12-31	sorted cells or other tissue	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/113
+PRJNA556647	SRR9833188	2021-04-27	sorted cells or other tissue	published MC38	published MC38	registered rule	no	2/19
+PRJNA826485	SRR18744007	2022-06-05	sorted cells or other tissue	published MC38	published MC38	registered rule	no	10/12
+PRJNA663595	SRR12644311	2020-12-19	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/0
+PRJNA1216283	SRR32144495	2025-03-06	sorted cells or other tissue	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/90
+PRJNA561347	SRR10009999	2019-08-26	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	1/4
+PRJNA821444	SRR18533701	2022-04-02	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/47
+PRJNA747708	SRR15182251	2022-04-22	sorted cells or other tissue	published MC38	published MC38	registered rule	no	3/15
+PRJNA1415152	SRR37001218	2026-02-03	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/3
+PRJNA1067714	SRR27685901	2025-06-11	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/0
+PRJNA718255	SRR14094273	2021-07-27	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	2/2
+PRJNA1034148	SRR26621488	2025-02-26	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/14
+PRJNA607697	SRR11119477	2020-10-22	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/34
+PRJEB102705	ERR15840566	2025-12-11	sorted cells or other tissue	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/75
+PRJEB64233	ERR11678567	2025-07-07	sorted cells or other tissue	published MC38	published MC38	registered rule	no	59/105
+PRJNA1357383	SRR35946696	2026-12-11	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/89
+PRJNA692434	SRR13443724	2022-01-02	sorted cells or other tissue	published MC38	published MC38	registered rule	no	10/12
+PRJNA1396892	SRR36653025	2026-01-01	sorted cells or other tissue	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	2/119
+PRJNA849623	SRR19664621	2022-06-18	sorted cells or other tissue	KRAS G13R tumor	KRAS G13R tumor	registered rule	no	1/111
+PRJNA1302144	SRR34877982	2026-09-30	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	1/90
+PRJNA1462604	SRR38399950	2026-10-03	sorted cells or other tissue	published MC38	published MC38	registered rule	no	93/107
+PRJEB82069	ERR13925029	2024-12-06	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/11
+PRJNA836911	SRR23937201	2023-09-19	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/51
+PRJNA1420777	SRR37173635	2026-03-05	sorted cells or other tissue	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/107
+PRJNA1129011	SRR29606864	2024-07-02	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	1/95
+PRJNA1185799	SRR31348060	2024-11-20	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/94
+PRJNA934654	SRR23448685	2023-07-23	sorted cells or other tissue	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/97
+PRJNA740005	SRR14880017	2021-07-17	sorted cells or other tissue	published MC38	published MC38	registered rule	no	4/25
+PRJNA1138765	SRR29920545	2025-01-22	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/8
+PRJNA827171	SRR18771572	2022-08-03	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/10
+PRJNA762698	SRR15862318	2021-12-13	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/8
+PRJNA999754	SRR25452833	2026-03-04	sorted cells or other tissue	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/100
+PRJDB44915	DRR1194626	2026-10-09	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/17
+PRJNA1145987	SRR30176314	2024-12-01	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/17
+PRJNA670964	SRR12885017	2021-04-08	sorted cells or other tissue	published MC38	published MC38	registered rule	no	28/42
+PRJDB20211	DRR640416	2026-06-09	sorted cells or other tissue	published MC38	published MC38	registered rule	no	53/90
+PRJNA516065	SRR8466359	2019-02-13	sorted cells or other tissue	published MC38	published MC38	registered rule	no	1/8
+PRJNA758080	SRR15624225	2022-01-02	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	1/89
+PRJNA663604	SRR12645847	2020-12-19	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/3
+PRJNA700456	SRR13649029	2021-02-23	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/25
+PRJEB64235	ERR11678598	2025-07-07	sorted cells or other tissue	published MC38	published MC38	registered rule	no	57/100
+PRJNA980623	SRR24835246	2023-12-30	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	2/97
+PRJNA687820	SRR13308034	2021-03-04	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	1/98
+PRJNA769684	SRR16249886	2021-12-21	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/51
+PRJNA750798	SRR15300870	2021-12-22	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/11
+PRJDB43371	DRR1204604	2026-11-04	sorted cells or other tissue	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/117
+PRJNA591030	SRR10511937	2022-11-21	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/24
+PRJNA714649	SRR13966682	2021-04-01	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/16
+PRJNA630465	SRR11691912	2023-05-01	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	1/85
+PRJNA796815	SRR17603485	2023-11-01	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/8
+PRJNA716988	SRR14061900	2021-09-03	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/1
+PRJNA935419	SRR23852350	2023-03-22	sorted cells or other tissue	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/96
+PRJNA789844	SRR17262415	2022-07-15	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/3
+PRJNA974019	SRR24651575	2023-07-28	sorted cells or other tissue	published MC38	published MC38	registered rule	no	3/5
+PRJNA1148134	SRR30248827	2024-10-18	sorted cells or other tissue	published MC38	published MC38	registered rule	no	12/13
+PRJNA1005920	SRR25654837	2023-08-16	sorted cells or other tissue	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/73
+PRJNA1067713	SRR27687036	2025-06-11	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/0
+PRJNA658002	SRR12474904	2020-10-20	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/5
+PRJNA1148133	SRR30246158	2024-10-18	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	2/60
+PRJDB40839	DRR1009886	2026-05-01	sorted cells or other tissue	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/77
+PRJEB34105	ERR3507074	2020-02-09	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/13
+PRJNA707545	SRR13892608	2022-07-15	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/11
+PRJNA751600	SRR15327913	2021-09-28	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/1
+PRJNA925166	SRR23111083	2024-05-14	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	2/62
+PRJNA734933	SRR14718146	2021-06-06	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/1
+PRJNA740039	SRR14882775	2021-07-22	sorted cells or other tissue	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/48
+PRJNA1043055	SRR26886774	2023-11-21	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/53
+PRJNA1198118	SRR31714764	2025-11-14	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	1/87
+PRJNA492801	SRR7892579	2020-02-24	sorted cells or other tissue	published MC38	published MC38	registered rule	no	20/34
+PRJNA776690	SRR16668028	2022-11-01	sorted cells or other tissue	published MC38	published MC38	registered rule	no	11/20
+PRJNA960856	SRR24279223	2024-02-16	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/6
+PRJNA797079	SRR17608167	2022-04-08	sorted cells or other tissue	published MC38	published MC38	registered rule	no	29/42
+PRJNA1029646	SRR26425905	2024-10-16	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/9
+PRJNA494886	SRR7971721	2018-11-04	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/11
+PRJNA779032	SRR16892335	2021-11-10	sorted cells or other tissue	published MC38	published MC38	registered rule	no	3/14
+PRJNA1543518	SRR41162661	2026-11-12	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	1/102
+PRJNA1333816	SRR35580201	2026-01-24	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/35
+PRJNA800465	SRR17750870	2022-03-09	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	2/3
+PRJNA757384	SRR15597852	2021-08-28	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/3
+PRJNA1037077	SRR26726214	2023-12-20	sorted cells or other tissue	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/112
+PRJNA1289174	SRR34447954	2025-07-10	sorted cells or other tissue	published MC38	published MC38	registered rule	no	2/8
+PRJNA1513204	SRR40199907	2026-11-05	sorted cells or other tissue	published MC38	published MC38	registered rule	no	59/105
+PRJNA1246209	SRR32971191	2025-08-13	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/15
+PRJEB42741	ERR5206866	2021-03-15	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/2
+PRJNA1268438	SRR33724013	2025-05-28	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/15
+PRJNA877360	SRR21456858	2022-10-24	sorted cells or other tissue	published MC38	published MC38	registered rule	no	8/18
+PRJNA646554	SRR13889644	2021-09-09	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/24
+PRJNA648421	SRR12319395	2020-11-09	sorted cells or other tissue	published MC38	published MC38	registered rule	no	38/50
+PRJNA769729	SRR16263442	2022-06-07	sorted cells or other tissue	published MC38	published MC38	registered rule	no	49/72
+PRJNA891219	SRR21930023	2022-11-23	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/0
+PRJNA827027	SRR18767724	2023-10-15	sorted cells or other tissue	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/93
+PRJNA758079	SRR15624223	2022-01-02	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	2/83
+PRJNA662105	SRR12605095	2020-10-02	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/8
+PRJNA1543581	SRR41168540	2026-11-13	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	2/96
+PRJNA812010	SRR18206589	2022-04-19	sorted cells or other tissue	published MC38	published MC38	registered rule	no	36/68
+PRJNA746580	SRR15136873	2022-04-30	sorted cells or other tissue	published MC38	published MC38	registered rule	no	6/11
+PRJNA869176	SRR21278317	2025-02-01	sorted cells or other tissue	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	0/92
+PRJNA513067	SRR8397801	2019-12-03	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/8
+PRJNA665505	SRR12706944	2021-01-13	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/8
+PRJNA1095827	SRR28538346	2025-04-02	sorted cells or other tissue	published MC38	published MC38	registered rule	no	7/19
+PRJNA700455	SRR13649031	2021-02-23	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	2/38
+PRJNA613073	SRR11336213	2021-10-19	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/5
+PRJNA830984	SRR18906727	2022-04-24	sorted cells or other tissue	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/86
+PRJNA656253	SRR12422819	2021-09-21	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/12
+PRJEB127440	ERR18000544	2026-11-19	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/88
+PRJNA632003	SRR11780181	2020-12-07	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/6
+PRJEB52507	ERR9660037	2023-01-31	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/10
+PRJNA490763	SRR7828164	2020-01-21	sorted cells or other tissue	published MC38	published MC38	registered rule	no	1/8
+PRJNA1423262	SRR37220473	2026-11-14	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	1/89
+PRJNA1156164	SRR30535272	2025-04-23	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/49
+PRJNA874066	SRR21227470	2026-05-01	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/9
+PRJNA1015132	SRR26015780	2024-07-19	sorted cells or other tissue	published MC38	published MC38	registered rule	no	40/96
+PRJNA637451	SRR11927610	2020-07-08	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/0
+PRJNA700416	SRR13648460	2021-02-09	sorted cells or other tissue	published MC38	published MC38	registered rule	no	1/6
+PRJDB39431	DRR858517	2025-12-12	sorted cells or other tissue	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/116
+PRJNA1537732	SRR40967755	2026-10-01	sorted cells or other tissue	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/121
+PRJNA1520461	SRR40407450	2026-08-29	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	1/69
+PRJNA673313	SRR12931599	2021-09-25	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/15
+PRJNA1205712	SRR31872605	2025-01-07	sorted cells or other tissue	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/104
+PRJNA556671	SRR9833866	2019-07-28	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/14
+PRJNA741385	SRR14910981	2022-01-12	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/25
+PRJNA762555	SRR15859280	2022-11-10	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/83
+PRJNA956951	SRR24206888	2025-04-30	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/69
+PRJNA1482653	SRR39343839	2026-07-13	sorted cells or other tissue	published MC38	published MC38	registered rule	no	8/41
+PRJDB45136	DRR1229971	2026-10-28	sorted cells or other tissue	KRAS G12C tumor	KRAS G12C tumor	registered rule	no	1/111
+PRJDB45267	DRR1241993	2026-10-31	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	1/75
+PRJNA1289057	SRR34444380	2026-09-09	sorted cells or other tissue	published MC38	published MC38	registered rule	no	4/7
+PRJNA1476166	SRR39048751	2026-11-12	sorted cells or other tissue	published MC38	published MC38	registered rule	no	59/84
+PRJNA757378	SRR15597460	2021-08-28	sorted cells or other tissue	published MC38	published MC38	registered rule	no	3/14
+PRJNA759780	SRR15697720	2021-09-05	sorted cells or other tissue	no call	not assigned (too few covered sites)	registered rule	no	0/1

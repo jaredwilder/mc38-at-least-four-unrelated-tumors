@@ -1,0 +1,6 @@
+CT26-labelled studies read: 40
+  CT26                         27
+  not CT26                     1
+  Kras window under 8 reads    12
+covered studies that are CT26: 27 of 28
+not CT26: PRJEB5797 ERR454052 window 15 reference 15; sample text: Illumina HiSeq 2000 paired end sequencing; 4T1 RNA-Seq | 4T1-luc2-tdTomato rep1 | Protocol

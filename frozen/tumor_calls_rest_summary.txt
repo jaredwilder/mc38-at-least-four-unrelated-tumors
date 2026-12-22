@@ -1,0 +1,23 @@
+full depth 140 short 0 not counted 0
+  missing 
+panel sites {'mc38': 154, 'b16f10': 49}
+mc38 studies listed 140 assessable 122 lack panel 86
+b16f10 studies listed 0 assessable 0 lack panel 0
+studies read 140
+  no call            83
+  published MC38     36
+  KRAS G12C tumor    20
+  KRAS G13R tumor    1
+by deposit year (published MC38 / KRAS G12C / KRAS G13R / APC Q186*)
+   2017 1 / 0 / 0 / 0
+   2018 0 / 0 / 0 / 0
+   2019 2 / 0 / 0 / 0
+   2020 3 / 0 / 0 / 0
+   2021 6 / 1 / 0 / 0
+   2022 10 / 1 / 1 / 0
+   2023 1 / 5 / 0 / 0
+   2024 3 / 0 / 0 / 0
+   2025 4 / 6 / 0 / 0
+   2026 6 / 7 / 0 / 0
+6057f420e186f580eb99dc9f38c6906bfbd07ea65cbcb11696ab480747536714  out/tumor_calls_rest.csv
+REST_SCORED
