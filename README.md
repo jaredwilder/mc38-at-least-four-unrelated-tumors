@@ -136,8 +136,11 @@ positive evidence, and is never counted as lacking anything (`code/select_rest.p
 | KRAS G13R tumor | 1 |
 | No tumor call | 83 |
 
-**Across all 380 MC38 studies read, 259 have a tumor call: 161 are the published MC38, 88 the KRAS G12C tumor,
-8 the KRAS G13R tumor and 2 the APC Q186\* tumor.**
+**Across all 380 MC38 studies read, 259 have a tumor call: 161 are the published MC38, 88 carry Kras G12C,
+8 are the KRAS G13R tumor and 2 the APC Q186\* tumor.** One of the 88 is Lewis lung carcinoma under the MC38 label
+(shown below), so the KRAS G12C tumor itself is 87 studies. On this page 88 always counts every study carrying
+Kras G12C, and 87 always counts the KRAS G12C tumor alone; every total is given both ways in
+`frozen/count_layers.txt` (`code/count_layers.py`).
 
 ## Where the KRAS G12C tumor came from in the record
 
@@ -159,7 +162,8 @@ The 240 studies whose run names the line, by year of deposit:
 Every callable study deposited before 2020 is the published MC38. The KRAS G12C tumor first appears in a deposit
 dated February 2020. In 2024 and in 2026 it is in more new studies than the published MC38.
 
-**82 of the 87 KRAS G12C studies with a known country were deposited by laboratories in China.** The archive
+**Of the 88 studies carrying Kras G12C, 87 have a known country, and 82 of those were deposited by laboratories in
+China.** The Lewis lung carcinoma study is one of the 82, so the KRAS G12C tumor alone is 81 of 86. The archive
 records the depositing laboratory's address for 247 of the 259 studies with a tumor call (`code/study_country.py`,
 `frozen/study_country.tsv`).
 
@@ -200,7 +204,7 @@ Europe PMC: 257 of the 380 studies link to a paper (`frozen/study_tumor_calls_24
 | Tumor | Studies | Studies linked to a paper | Papers |
 |---|---|---|---|
 | Published MC38 | 161 | 115 | 113 |
-| KRAS G12C tumor | 88 | 46 | 45 |
+| Carrying Kras G12C: the KRAS G12C tumor (87) and Lewis lung carcinoma (1) | 88 | 46 | 45 |
 | KRAS G13R tumor | 8 | 6 | 6 |
 | APC Q186\* tumor | 2 | 1 | 1 |
 
@@ -224,7 +228,8 @@ registered before any DNA run was read (`hyp_7960f2723e8a`).
   published MC38 mutations show at 3 of 107 covered sites. Kras codon 12 is thinly covered by ATAC: 2 of 4 reads
   carry G12C (`frozen/atac_dna_summary.txt`).
 - The laboratories that sequenced MC38 exomes hold the published MC38. An exome of a KRAS G12C stock is the one
-  measurement still missing.
+  measurement still missing, and it is the direct confirmation any laboratory holding that stock can produce in a
+  single run. The prediction for it is fixed here: Kras G12C and Trp53 R245L present, Trp53 G242V and Ptpn11 G503V absent, and the published MC38 mutations at fewer than 10% of covered sites.
 
 ## Everything we threw at it
 
@@ -270,14 +275,14 @@ registered before any DNA run was read (`hyp_7960f2723e8a`).
   and none of the drivers, 7 show T only: no Kras read from any of these tumor lines
   (`code/tumor_share.py`, `frozen/tumor_share_summary.txt`).
 - **The KRAS G12C tumor is one tumor.** Its studies share more than Kras. Reads carrying Trp53 R245L are in 86 of
-  the 88 studies, and reads carrying its silent Nras change are in 83 of the 85 covered there. The same two studies
+  the 88 studies carrying Kras G12C, and reads carrying its silent Nras change are in 83 of the 85 covered there. The same two studies
   are the exceptions both times. One is the Lewis lung carcinoma study. The other, PRJNA1005920, sequenced immune
   cells sorted out of tumors, so each sample holds only a few tumor cells: its first run shows Kras G12C alone (10
   of 47 reads), and its three other runs show Trp53 R245L (78 of 162, 22 of 22 and 10 of 174 reads), the Nras
   change (24 of 54) and Pten E201V (17 of 52). It is the KRAS G12C tumor (`code/g12c_marks.py`,
   `frozen/g12c_tumor_marks_summary.txt`).
 - **Kras was read a second way and gave the same answer.** The first reading counts single-letter changes. The
-  second counts the whole 31-letter stretch over Kras codons 8 to 13 in each form. All 88 KRAS G12C studies carry
+  second counts the whole 31-letter stretch over Kras codons 8 to 13 in each form. All 88 studies carrying Kras G12C show
   G12C on it, all 7 covered KRAS G13R studies carry G13R, and all 87 covered studies of the published MC38, all 62
   covered B16-F10 studies and all 36 covered studies with no tumor call show normal Kras only
   (`frozen/kras_haplotypes_mc38.tsv`, `frozen/kras_haplotypes_b16f10.tsv`).
@@ -359,7 +364,7 @@ The checks were run on the frozen study tables (`code/robustness.py`, `frozen/ro
    the Kras letter that separates tumor line from host; `code/lacking_sixteen.py` writes the account of the sixteen
    lacking studies with normal Kras; `code/study_country.py` and `code/country_certify.py` give the country of each
    study and its checks; `code/source_sentences.py` extracts each paper's sentence about where its MC38 came from;
-   `code/remote_queue_ct26.sh` and `code/ct26_pilot.py` read the CT26 studies; `code/final_assignments.py` writes the registered call and the final assignment of every study side by side (`frozen/final_assignments.tsv`); `code/review_checks.py`, `code/panel_sites.py`, `code/align_check.py`, `code/select_second_runs.py` and `code/second_run_check.py` are the interval, panel-size, alignment and second-run checks (`code/remote_queue_review.sh` runs them); `code/make_figures.py` draws the figures and `code/make_preprint.py` builds the submission files.
+   `code/remote_queue_ct26.sh` and `code/ct26_pilot.py` read the CT26 studies; `code/final_assignments.py` writes the registered call and the final assignment of every study side by side (`frozen/final_assignments.tsv`); `code/count_layers.py` gives every total for the 88 studies carrying Kras G12C and for the 87 of the KRAS G12C tumor (`frozen/count_layers.txt`); `code/review_checks.py`, `code/panel_sites.py`, `code/align_check.py`, `code/select_second_runs.py` and `code/second_run_check.py` are the interval, panel-size, alignment and second-run checks (`code/remote_queue_review.sh` runs them); `code/make_figures.py` draws the figures and `code/make_preprint.py` builds the submission files.
 10. `python code/replay_numbers.py` recomputes every number on this page from the frozen tables, with no network.
 
 Sources, with checksums in `frozen/SHA256SUMS.txt`: Yadav et al. 2014 Supplementary Table 1
@@ -370,3 +375,6 @@ NCBI RefSeq GRCm39 coding sequences (GCF_000001635.27).
 OracleHope: question [ask_2b1e4b684b8a](https://oraclehope.com/question/ask_2b1e4b684b8a), Kras question
 [ask_19c7e6e551c4](https://oraclehope.com/question/ask_19c7e6e551c4), finds `fnd_732ba9907971` and
 `fnd_18bb4926d8de`.
+
+Licence: everything here is released under Creative Commons Attribution 4.0 (`LICENSE`). Copy it, check it and
+build on it, with credit to Jared Wilder.

@@ -1,0 +1,10 @@
+studies carrying Kras G12C (registered call): 88
+  of these, PRJNA862743 is Lewis lung carcinoma (Kras G12C without Trp53 R245L or the Nras c.33A>T change; carries the Lewis lung changes)
+studies of the KRAS G12C tumor (final assignment): 87
+
+count	all 88 carrying Kras G12C	the 87 of the KRAS G12C tumor
+studies	88	87
+country of the depositing laboratory	82 of 87 in China; elsewhere 5 against 121 published MC38; p = 4.2e-32	81 of 86 in China; elsewhere 5 against 121 published MC38; p = 8.5e-32
+by depositing institution	China 55 of 72 institutions, elsewhere 4 of 104; p = 1.8e-25	China 54 of 71 institutions, elsewhere 4 of 104; p = 4.0e-25
+papers	46 studies linked to a paper, 45 papers	46 studies linked to a paper, 45 papers
+first deposit	2020-02-25	2020-02-25

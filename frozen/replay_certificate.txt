@@ -1,7 +1,7 @@
 Replay certificate: every number below was recomputed from the frozen tables by code/replay_numbers.py
-176 checks, 176 MATCH, 0 DIFF
+178 checks, 178 MATCH, 0 DIFF
 
-MATCH | files matching their recorded sha256 | stated 96 | recomputed 96 | frozen/SHA256SUMS.txt
+MATCH | files matching their recorded sha256 | stated 97 | recomputed 97 | frozen/SHA256SUMS.txt
 MATCH | loop_dd1482f4c78f4478 counts | stated 34/69 vs 4/69 | recomputed 34/69 vs 4/69 | frozen/case-counts/studies_first80_first_pass_mixed_depth.csv + frozen/signed/loop_dd1482f4c78f4478.json
 MATCH | loop_dd1482f4c78f4478 rebuilt case table sha256 equals the signed one | stated f4f5f2e2921bc31f | recomputed f4f5f2e2921bc31f | frozen/case-counts/studies_first80_first_pass_mixed_depth.csv + frozen/signed/loop_dd1482f4c78f4478.json
 MATCH | loop_dd1482f4c78f4478 source table sha256 equals the signed cohort | stated 182ee4fa9be92b95 | recomputed 182ee4fa9be92b95 | frozen/case-counts/studies_first80_first_pass_mixed_depth.csv + frozen/signed/loop_dd1482f4c78f4478.json
@@ -147,6 +147,8 @@ MATCH | country Japan: published MC38, KRAS G12C, KRAS G13R, APC | stated 7 0 0 
 MATCH | country Korea: published MC38, KRAS G12C, KRAS G13R, APC | stated 5 0 0 0 | recomputed 5 0 0 0 | frozen/study_country.tsv
 MATCH | country not in the record: published MC38, KRAS G12C, KRAS G13R, APC | stated 11 1 0 0 | recomputed 11 1 0 0 | frozen/study_country.tsv
 MATCH | KRAS G12C studies with a country that are in China | stated 82/87 | recomputed 82/87 | frozen/study_country.tsv
+MATCH | Kras G12C carriers and KRAS G12C tumor studies | stated 88 87 | recomputed 88 87 | frozen/count_layers.txt
+MATCH | KRAS G12C tumor alone, studies with a country that are in China | stated 81 of 86 | recomputed 81 of 86 | frozen/count_layers.txt
 MATCH | outside China: KRAS G12C tumor, published MC38 | stated 5 121 | recomputed 5 121 | frozen/study_country.tsv
 MATCH | China, KRAS G12C of both tumors, 2021 to 2026 | stated 3/4 7/9 11/14 18/24 12/21 30/38 | recomputed 3/4 7/9 11/14 18/24 12/21 30/38 | frozen/study_country.tsv
 MATCH | every other country, KRAS G12C of both tumors, 2021 to 2026 | stated 1/18 0/18 0/12 0/10 1/18 2/21 | recomputed 1/18 0/18 0/12 0/10 1/18 2/21 | frozen/study_country.tsv

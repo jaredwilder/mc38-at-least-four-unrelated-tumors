@@ -158,7 +158,7 @@ tot = c240 + crest
 called = sum(tot[c] for c in ("published MC38", "KRAS G12C tumor", "KRAS G13R tumor", "APC Q186* tumor"))
 check("all MC38 studies read", 380, len(t240) + len(trest), "frozen/case-counts/tumor_calls_*.csv", "Across all 380 MC38 studies read, 259 have a tumor call")
 check("studies with a tumor call", 259, called, "frozen/case-counts/tumor_calls_*.csv")
-check("published MC38 / KRAS G12C / KRAS G13R / APC Q186*", "161/88/8/2", "%d/%d/%d/%d" % (tot["published MC38"], tot["KRAS G12C tumor"], tot["KRAS G13R tumor"], tot["APC Q186* tumor"]), "frozen/case-counts/tumor_calls_*.csv", "161 are the published MC38, 88 the KRAS G12C tumor, 8 the KRAS G13R tumor and 2 the APC Q186\\* tumor")
+check("published MC38 / KRAS G12C / KRAS G13R / APC Q186*", "161/88/8/2", "%d/%d/%d/%d" % (tot["published MC38"], tot["KRAS G12C tumor"], tot["KRAS G13R tumor"], tot["APC Q186* tumor"]), "frozen/case-counts/tumor_calls_*.csv", "161 are the published MC38, 88 carry Kras G12C, 8 are the KRAS G13R tumor and 2 the APC Q186\\* tumor")
 
 CHANGES = [("Trp53 G242V", "Trp53:725:T", "103/105 0/67 0/7 0/2"), ("Ptpn11 G503V", "Ptpn11:1520:T", "90/90 0/66 0/7 0/2"),
            ("Kras G12C", "Kras:34:T", "0/79 68/68 0/5 0/2"), ("Trp53 R245L", "Trp53:734:T", "0/42 64/68 0/7 0/2"),
@@ -244,7 +244,7 @@ def window_tally(table, call):
     return sub, collections.Counter(r["carried"] or "reference only" for r in sub)
 
 
-for call, form, stated, phrase in (("KRAS G12C tumor", "G12C", "88/88", "All 88 KRAS G12C studies carry G12C on it"),
+for call, form, stated, phrase in (("KRAS G12C tumor", "G12C", "88/88", "All 88 studies carrying Kras G12C show G12C on it"),
                                    ("KRAS G13R tumor", "G13R", "7/7", "all 7 covered KRAS G13R studies carry G13R"),
                                    ("published MC38", "reference only", "87/87", "all 87 covered studies of the published MC38"),
                                    ("no call", "reference only", "36/36", "all 36 covered studies with no tumor call")):
@@ -336,7 +336,10 @@ for country, stated in (("China", "29 82 3 0"), ("USA", "77 3 4 1"), ("Canada", 
     check("country %s: published MC38, KRAS G12C, KRAS G13R, APC" % country, stated, "%d %d %d %d" % (k[PT], k[GT], k["KRAS G13R tumor"], k["APC Q186* tumor"]), "frozen/study_country.tsv",
           "| %s | %s |" % ("Not in the record" if country == "not in the record" else country, " | ".join(stated.split())))
 rest = [c for c in cc if c not in ("China", "not in the record")]
-check("KRAS G12C studies with a country that are in China", "82/87", "%d/%d" % (cc["China"][GT], cc["China"][GT] + sum(cc[c][GT] for c in rest)), "frozen/study_country.tsv", "82 of the 87 KRAS G12C studies with a known country")
+check("KRAS G12C studies with a country that are in China", "82/87", "%d/%d" % (cc["China"][GT], cc["China"][GT] + sum(cc[c][GT] for c in rest)), "frozen/study_country.tsv", "87 have a known country, and 82 of those were deposited by laboratories in China")
+cl = (F / "count_layers.txt").read_text(encoding="utf-8")
+check("Kras G12C carriers and KRAS G12C tumor studies", "88 87", " ".join(re.search(r"studies\t(\d+)\t(\d+)", cl).groups()), "frozen/count_layers.txt", "so the KRAS G12C tumor itself is 87 studies")
+check("KRAS G12C tumor alone, studies with a country that are in China", "81 of 86", re.search(r"\t(\d+ of \d+) in China[^\t]*$", cl, re.M).group(1), "frozen/count_layers.txt", "the KRAS G12C tumor alone is 81 of 86")
 check("outside China: KRAS G12C tumor, published MC38", "5 121", "%d %d" % (sum(cc[c][GT] for c in rest), sum(cc[c][PT] for c in rest)), "frozen/study_country.tsv", "5 studies hold the KRAS G12C tumor and 121 hold the published MC38")
 two = [r for r in sc if r["tumor"] in (GT, PT) and r["country"] != "not in the record"]
 ch = collections.Counter()

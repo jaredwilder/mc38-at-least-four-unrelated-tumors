@@ -4,8 +4,12 @@
   "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
  },
  {
+  "path": "LICENSE",
+  "sha256": "ccabc3b7d37da63d9ae70c35e647d8efc7b1117ca28fc711d44feb0d75caa0c9"
+ },
+ {
   "path": "README.md",
-  "sha256": "dbe45dd623933f2c9b2cc4bab6036599a42b4487c21b46e0ce7e3d6ba2654564"
+  "sha256": "f2fa58f82754541fc5ddbc4535f008645d86d78f912cddabd63cde53ac99a997"
  },
  {
   "path": "code/align_check.py",
@@ -34,6 +38,10 @@
  {
   "path": "code/chronology.py",
   "sha256": "96051689103b4207baa083c8b654162ac0c72be71bf0450658ee16e55e29c052"
+ },
+ {
+  "path": "code/count_layers.py",
+  "sha256": "95d1371b68009dae2630a898cb3d373939f70c23647790d0c0159e73d1885288"
  },
  {
   "path": "code/count_run.sh",
@@ -134,6 +142,10 @@
  {
   "path": "code/peek_xlsx.py",
   "sha256": "987ca765e106114d65bbf0debe926cf132ba79030fd67a69ec07ed50943d3138"
+ },
+ {
+  "path": "code/publish_public_copy.py",
+  "sha256": "796812ca7a77992f7d140abafc24ca563aab158698b5270609a422449e17209d"
  },
  {
   "path": "code/refresh_paper_calls.py",
@@ -237,7 +249,7 @@
  },
  {
   "path": "code/replay_numbers.py",
-  "sha256": "3ba60abf9753ca101415a8af9238d673a36c8c82f2e4f72546bc1c30583e16e9"
+  "sha256": "3a62c7f45bc88987f6beeefda5c3409b7b0fdead3fe5256555005b6b7cb9f568"
  },
  {
   "path": "code/reselect.py",
@@ -333,7 +345,7 @@
  },
  {
   "path": "docs/MANUSCRIPT-DRAFT.md",
-  "sha256": "1613b04eaf11392c0211df9ca13e0aed4976e6988e0645aff299871172772ccf"
+  "sha256": "e993be1f97c5c296ea4b152f2a3717a8a1f2ad160cef144b9e84420ac0b1ba87"
  },
  {
   "path": "docs/figures/figure1_mutant_fraction_per_study.png",
@@ -353,7 +365,7 @@
  },
  {
   "path": "frozen/SHA256SUMS.txt",
-  "sha256": "18e5fdc21aa1948fe29cde86bd0f3c0718973b92b4ec05f4b221382e7823aadf"
+  "sha256": "7e56f9fe9bb94a6e8c04ea68e627afe56235ee76de5ea5e361cb3089f3209fd4"
  },
  {
   "path": "frozen/align_check.tsv",
@@ -430,6 +442,10 @@
  {
   "path": "frozen/control_sites.tsv",
   "sha256": "7070b873d2e51dec4c7901277027a8db14800b61929ac9b71a554468253ce282"
+ },
+ {
+  "path": "frozen/count_layers.txt",
+  "sha256": "173949da2349f3c16be93a3a7bc8d306646684387a92602b50c5fc7a76ecb985"
  },
  {
   "path": "frozen/ct26_five_sites.tsv",
@@ -585,7 +601,7 @@
  },
  {
   "path": "frozen/replay_certificate.txt",
-  "sha256": "83d366ddb8a667c5fa81da8182d0a2b2f7c24b62e4bace218eb866a29d6262c0"
+  "sha256": "191eb5653cb2838efbf98d0f2758680a6c5f48d779b89d624a2f4be7b5e6a9e4"
  },
  {
   "path": "frozen/review_checks.txt",
