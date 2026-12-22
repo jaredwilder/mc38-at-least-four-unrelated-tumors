@@ -45,7 +45,7 @@ body = markdown.markdown(html_src, extensions=["tables"])
 css = ("body{font-family:Georgia,'Times New Roman',serif;font-size:11pt;line-height:1.45;max-width:7in;margin:0.6in auto;color:#111}"
        "h1{font-size:18pt;line-height:1.25}h2{font-size:14pt;margin-top:1.4em}h3{font-size:12pt;margin-top:1.2em}"
        "table{border-collapse:collapse;font-size:9.5pt;margin:0.8em 0}th,td{border:1px solid #999;padding:3px 7px;text-align:left;vertical-align:top}"
-       "img{max-width:100%}h2,h3{break-after:avoid}p:has(+table){break-after:avoid}p:has(img){break-after:avoid;break-inside:avoid}tr{break-inside:avoid}code{font-family:Consolas,monospace;font-size:9pt}@page{size:Letter;margin:0.8in}")
+       "img{max-width:100%}img[alt='Figure 1']{width:80%;display:block;margin:0 auto}h2,h3{break-after:avoid}p:has(+table){break-after:avoid}p:has(img){break-after:avoid;break-inside:avoid}tr{break-inside:avoid}code{font-family:Consolas,monospace;font-size:9pt}@page{size:Letter;margin:0.8in}")
 (out / "MANUSCRIPT.html").write_text("<!doctype html><html><head><meta charset='utf-8'><title>MC38 manuscript</title><style>%s</style></head><body>%s</body></html>" % (css, body), encoding="utf-8", newline="\n")
 
 # ---- DOCX -------------------------------------------------------------------------------------------------------

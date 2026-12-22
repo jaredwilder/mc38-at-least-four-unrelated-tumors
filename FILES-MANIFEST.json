@@ -117,7 +117,7 @@
  },
  {
   "path": "code/make_preprint.py",
-  "sha256": "096c55581559f9d1b93d402822f485db7bc5bdd9789c398161ee08a31b4459b7"
+  "sha256": "5fce656e53f455dc652ce28a0f4064de1ea208da0a2c7b144bac910da8b38105"
  },
  {
   "path": "code/mc38_kras_g12c_adapter.py",
@@ -349,7 +349,7 @@
  },
  {
   "path": "docs/MANUSCRIPT-DRAFT.md",
-  "sha256": "523b9f83b2dfdcf2dd99410c92fa07d84f3b6f7d7714c782fad7a6fef17f72f8"
+  "sha256": "8533b6452cbdedda5341c3ce65261b2fa01dd31c288ff25fea5c37e5d4c3be58"
  },
  {
   "path": "docs/figures/figure1_mutant_fraction_per_study.png",

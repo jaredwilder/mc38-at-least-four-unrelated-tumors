@@ -2,8 +2,12 @@
 
 **Jared Wilder**, independent researcher
 
-Draft 16, 22 December 2026. Working copy for a preprint. Every number is taken from a frozen table or a signed
+Draft 17, 22 December 2026. Working copy for a preprint. Every number is taken from a frozen table or a signed
 receipt in this repository.
+
+![Figure 1](figures/figure1_what_mc38_studies_contain.png)
+
+**Figure 1. What the public studies labelled MC38 contain.** Each bar counts the studies whose reads carry that tumor's defining mutations, which are named under each tumor (final assignment of every study in Supplementary Table 1). Blue is the tumor published as MC38 in 2014; orange is every other tumor found under the name. Of the 380 studies read, 266 have an assignment and are shown; the other 114 had too few reads at the deciding positions or were samples of non-tumor tissue.
 
 ## Abstract
 
@@ -32,10 +36,6 @@ its marker mutations or its assignment of studies to groups, so the claim cannot
 We set out to test the conjecture independently: with published mutation lists instead of the conjecture's markers,
 with a control line of single origin, with every analysis rule fixed before any read was counted, and with each
 result evaluated and signed by a server that holds the registered claim. Figure 1 shows what the studies turned out to contain.
-
-![Figure 1](figures/figure1_what_mc38_studies_contain.png)
-
-**Figure 1. What the public studies labelled MC38 contain.** Each bar counts the studies whose reads carry that tumor's defining mutations, which are named under each tumor (final assignment of every study in Supplementary Table 1). Blue is the tumor published as MC38 in 2014; orange is every other tumor found under the name. Of the 380 studies read, 266 have an assignment and are shown; the other 114 had too few reads at the deciding positions or were samples of non-tumor tissue.
 
 ## Results
 
