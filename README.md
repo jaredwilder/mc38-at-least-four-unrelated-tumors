@@ -7,7 +7,9 @@ An independent, preregistered test of the conjecture
 Jared Wilder, 21 to 22 December 2026. Every number below was computed by a deterministic tool on public data, and
 the verdicts were signed (Ed25519) by the OracleHope server. None was produced by a language model.
 
-The manuscript draft is in [docs/MANUSCRIPT-DRAFT.md](docs/MANUSCRIPT-DRAFT.md).
+The preprint is published with its supplementary tables at
+[doi.org/10.5281/zenodo.25548103](https://doi.org/10.5281/zenodo.25548103) (Zenodo, 22 December 2026, CC BY 4.0).
+Its source is in [docs/MANUSCRIPT-DRAFT.md](docs/MANUSCRIPT-DRAFT.md).
 
 ![What 266 public studies labelled MC38 contain](docs/figures/figure1_what_mc38_studies_contain.png)
 

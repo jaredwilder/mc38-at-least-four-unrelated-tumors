@@ -2,7 +2,7 @@
 
 **Jared Wilder**, independent researcher
 
-Draft 17, 22 December 2026. Working copy for a preprint. Every number is taken from a frozen table or a signed
+Draft 17, 22 December 2026. Published as a preprint at https://doi.org/10.5281/zenodo.25548103. Every number is taken from a frozen table or a signed
 receipt in this repository.
 
 ![Figure 1](figures/figure1_what_mc38_studies_contain.png)

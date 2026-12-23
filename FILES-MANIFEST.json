@@ -9,7 +9,7 @@
  },
  {
   "path": "README.md",
-  "sha256": "f6a97aa729f297a2c4e561f1c73c16916ee924f261773eb2882a223610726add"
+  "sha256": "ad28d70887ee62236581e1313ddac222d8a39e1026928b2cdf3100f8caab5f98"
  },
  {
   "path": "code/align_check.py",
@@ -349,7 +349,7 @@
  },
  {
   "path": "docs/MANUSCRIPT-DRAFT.md",
-  "sha256": "8533b6452cbdedda5341c3ce65261b2fa01dd31c288ff25fea5c37e5d4c3be58"
+  "sha256": "a6d36af13e7d214f63c6b54d9a4b3992e082f3c8c036e14e002bf3abc843b9fe"
  },
  {
   "path": "docs/figures/figure1_mutant_fraction_per_study.png",
